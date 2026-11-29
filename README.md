@@ -84,3 +84,27 @@ Archive verification evaluates evidence for the project’s identity and histori
 [Sources and references](https://www.minecraftforum.net/forums/off-topic/computer-science-and-technology/482296-annoying-c-problem-been-trying-to-solve-this)
 
 ## Linux distributions (6)
+
+**1.[Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
+
+A Gentoo-based distribution described on its project site as easy to install, focused on performance and made for personal use. The BonusSoda account links to the project; its exact role remains unverified.
+
+**2.[Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
+
+An Arch Linux distribution with a customized KDE Plasma 6 desktop, graphical system utilities, and themes inspired by My Little Pony and Equestria Girls.
+
+**3.[GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
+
+An experimental, independent source-based GNU/Linux distribution started in Sweden for My Little Pony fans. Its design drew inspiration from Arch Linux, Gentoo Linux and Source Mage GNU/Linux.
+
+**4.[PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
+
+An early My Little Pony-themed Linux distribution concept started in January 2013 by Jared Allard (RainbowDashDC), based on Ubuntu Server with the GNOME desktop.
+
+**5.[Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
+
+A complete 64-bit Ubuntu 14.04-based Linux distribution with a My Little Pony theme, announced by Brony Lounge in 2016 as a Pre-Alpha release.
+
+**6.[Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
+
+An experimental My Little Pony-themed distribution based on Linux From Scratch, documented in 2012.
