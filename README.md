@@ -71,11 +71,11 @@ A My Little Pony-inspired experimental x86-64 hobby operating system with a text
 
 [K. Lange](https://github.com/klange)’s pony-themed hobby variant of ToaruOS. It uses the ToaruOS kernel and userland lineage instead of a Linux distribution base.
 
-**3.[PonyDOS](https://ahti.space/git/offtopia/ponydos)
+**3.[PonyDOS](https://ahti.space/git/offtopia/ponydos)**
 
 shikhin announced PonyDOS on OSDev on March 31, 2023. The kernel targets 80286-compatible CPUs and applications target the 8086. The repository documents booting a live floppy image in QEMU and describes no installation option. Its latest observed commit is dated May 11, 2023. The original screenshot files ponydos.png and ponydos-viewer.png remain listed in the repository.
 
-**4.BronyOS (P-DOS Prototype) - Verification status · Partially verified**
+**4.BronyOS (P-DOS Prototype)** - **Verification status · Partially verified**
 
 Sources support some claims. Other details remain uncertain.
 
