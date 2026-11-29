@@ -58,3 +58,29 @@ src/
 The catalog and History page are generated from reviewed, source-backed records. A GitHub Issue is a proposal, not an accepted record. Publication occurs after review, merge, build, and deployment.
 
 This is an unofficial, independently maintained fan project. It is not affiliated with, authorized, endorsed by, or sponsored by Hasbro or its subsidiaries. My Little Pony and related protected materials belong to their respective rights holders. See [LICENSE](LICENSE) for the repository license.
+
+# MLP-themed operating systems already included (10)
+
+## Independent operating systems (4)
+
+**1.[HoofTTY](https://hooftty.evanwindproof.top)**
+
+A My Little Pony-inspired experimental x86-64 hobby operating system with a text-first shell, built on the Kernseed OS Phase 7 kernel foundation.
+
+**2.[PonyOS](https://ponyos.org)**
+
+[K. Lange](https://github.com/klange)’s pony-themed hobby variant of ToaruOS. It uses the ToaruOS kernel and userland lineage instead of a Linux distribution base.
+
+**3.[PonyDOS](https://ahti.space/git/offtopia/ponydos)
+
+shikhin announced PonyDOS on OSDev on March 31, 2023. The kernel targets 80286-compatible CPUs and applications target the 8086. The repository documents booting a live floppy image in QEMU and describes no installation option. Its latest observed commit is dated May 11, 2023. The original screenshot files ponydos.png and ponydos-viewer.png remain listed in the repository.
+
+**4.BronyOS (P-DOS Prototype) - Verification status · Partially verified**
+
+Sources support some claims. Other details remain uncertain.
+
+Archive verification evaluates evidence for the project’s identity and historical record. The status does not certify independent testing on physical hardware.
+
+[Sources and references](https://www.minecraftforum.net/forums/off-topic/computer-science-and-technology/482296-annoying-c-problem-been-trying-to-solve-this)
+
+## Linux distributions (6)
