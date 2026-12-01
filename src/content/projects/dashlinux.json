@@ -7,24 +7,24 @@
   "category": "linux-distribution",
   "originalLanguage": "en",
   "description": {
-    "en": "A historical My Little Pony-themed Linux distribution centered on Rainbow Dash. Community records document DashLinux 1.4, while its developer, base distribution, license and release history remain unknown.",
-    "zh-CN": "一款以云宝为主题的历史《小马宝莉》Linux 发行版。社区记录提及 DashLinux 1.4，其开发者、基础发行版、许可证和发布历史仍未知。",
-    "zh-TW": "一款以雲寶為主題的歷史《彩虹小馬》Linux 發行版。社群紀錄提到 DashLinux 1.4，其開發者、基礎發行版、授權和發行歷史仍不明。",
-    "ja": "レインボーダッシュを中心にした『マイリトルポニー』テーマの歴史的な Linux ディストリビューション。コミュニティの記録には DashLinux 1.4 が登場しますが、開発者、ベース、ライセンス、公開履歴は不明です。",
-    "es": "Distribución histórica de Linux ambientada en My Little Pony y centrada en Rainbow Dash. Los registros de la comunidad documentan DashLinux 1.4. Se desconocen su autoría, distribución base, licencia e historial de publicaciones.",
-    "fr": "Distribution Linux historique sur le thème de My Little Pony, centrée sur Rainbow Dash. La communauté a documenté DashLinux 1.4. Son auteur, sa distribution de base, sa licence et son historique de publication restent inconnus."
+    "en": "A verified historical Debian-based My Little Pony Linux distribution focused on lightness and speed, documented in 2014–2015. Its E17 edition integrated ponysay, Desktop Ponies and a pony-themed GRUB menu; official records distinguish an x86/i386 0.x line and an AMD64 1.x project. Version 1.4 was announced on June 11, 2014. No original ISO has yet been recovered by the archive.",
+    "zh-CN": "一款已核实的历史 Debian 系《小马宝莉》Linux 发行版，2014–2015 年有官方活动记录，以轻量和速度为目标。E17 版本集成 ponysay、Desktop Ponies 和小马主题 GRUB；官方资料区分 x86/i386 的 0.x 路线与 AMD64 的 1.x 项目。1.4 于 2014 年 6 月 11 日宣布发布，档案尚未恢复原始 ISO。",
+    "zh-TW": "一款已查證的歷史 Debian 系《彩虹小馬》Linux 發行版，2014–2015 年有官方活動紀錄，以輕量與速度為目標。E17 版本整合 ponysay、Desktop Ponies 與小馬主題 GRUB；官方資料區分 x86/i386 的 0.x 路線及 AMD64 的 1.x 專案。1.4 於 2014 年 6 月 11 日宣布發布，檔案庫尚未找回原始 ISO。",
+    "ja": "2014～2015年に公式活動が記録された、軽量性と速度を重視する Debian ベースの歴史的な MLP テーマ Linux ディストリビューション（確認済み）。E17 版は ponysay、Desktop Ponies、ポニー風 GRUB を統合し、公式資料には x86/i386 の0.x系と AMD64 の1.x系が登場します。1.4 は2014年6月11日に公開が告知されました。元の ISO は未回収です。",
+    "es": "Distribución Linux histórica verificada de temática My Little Pony basada en Debian, documentada en 2014–2015 y orientada a la ligereza y la velocidad. La edición E17 integraba ponysay, Desktop Ponies y GRUB personalizado; las fuentes distinguen la línea 0.x x86/i386 y el proyecto 1.x AMD64. La versión 1.4 se anunció el 11 de junio de 2014. El archivo no ha recuperado la ISO original.",
+    "fr": "Distribution Linux historique vérifiée sur le thème de My Little Pony, basée sur Debian, documentée en 2014–2015 et axée sur la légèreté et la rapidité. L’édition E17 intégrait ponysay, Desktop Ponies et un GRUB personnalisé ; les sources distinguent la branche 0.x x86/i386 et le projet 1.x AMD64. La version 1.4 a été annoncée le 11 juin 2014. L’ISO d’origine n’a pas été retrouvée par l’archive."
   },
   "localizedHistory": {
-    "en": "Around 2014, Tech_Pony linked to an NCBronies review of version 1.4 and confirmed in the Reddit comments that they virtualized Linux on Windows. Reddit preserves the link and a low-resolution thumbnail, but the original review could not be accessed. Around 2019, Prince_Polaris reported having a 1.4 ISO and described Desktop Ponies on the login screen, a custom wallpaper and extensive pony-themed visuals, especially Rainbow Dash. Ubuntu was the user’s guess. The archive has not tested the system or recovered an original ISO. The archive rediscovered the two records on December 1, 2026. No usable Wayback Machine snapshot of the review has been identified. NCBronies separately reported losing forum data, but any connection to this review remains unverified.",
-    "zh-CN": "约 2014 年，Tech_Pony 在 Reddit 链接到 NCBronies 的 1.4 版评测，并在评论中确认自己在 Windows 上虚拟化运行 Linux。Reddit 保留了链接和低分辨率缩略图，原评测正文未能访问。约 2019 年，Prince_Polaris 自述持有 1.4 版 ISO，描述登录界面上的 Desktop Ponies、自定义壁纸和大量小马主题视觉元素，尤其突出云宝。Ubuntu 只是该用户的猜测。档案尚未运行测试，也未找回原始 ISO。两份记录于 2026 年 12 月 1 日重新发现。尚未找到可用的评测 Wayback Machine 快照。NCBronies 曾报告论坛数据丢失，与这篇评测是否有关尚未核实。",
-    "zh-TW": "約 2014 年，Tech_Pony 在 Reddit 連結 NCBronies 的 1.4 版評測，並在留言確認自己在 Windows 上虛擬化執行 Linux。Reddit 保留了連結與低解析度縮圖，原評測正文未能存取。約 2019 年，Prince_Polaris 自述持有 1.4 版 ISO，描述登入畫面上的 Desktop Ponies、自訂桌布和大量小馬主題視覺元素，尤其突出雲寶。Ubuntu 僅為該使用者的推測。檔案庫尚未執行測試，也未找回原始 ISO。這兩份紀錄於 2026 年 12 月 1 日重新發現。尚未找到可用的評測 Wayback Machine 快照。NCBronies 曾回報論壇資料遺失，是否與這篇評測有關尚未查證。",
-    "ja": "2014年ごろ、Tech_Pony は NCBronies のバージョン1.4のレビューにリンクし、Reddit のコメントで Windows 上で Linux を仮想化していたと述べました。Reddit にはリンクと低解像度のサムネイルが残っていますが、元の記事は閲覧できませんでした。2019年ごろ、Prince_Polaris は1.4の ISO を所持していると述べ、ログイン画面の Desktop Ponies、独自の壁紙、レインボーダッシュを中心とする外観を報告しました。Ubuntu は投稿者の推測です。アーカイブでは実行検証や元の ISO の回収は行えていません。2026年12月1日に両方の記録を再発見しました。元レビューの利用可能な Wayback Machine の保存記録は未確認です。NCBronies はフォーラムデータの消失を報告しましたが、レビューとの関連は不明です。",
-    "es": "Hacia 2014, Tech_Pony enlazó en Reddit a una reseña de la versión 1.4 en NCBronies y confirmó en los comentarios que virtualizaba Linux en Windows. Reddit conserva el enlace y una miniatura de baja resolución. No se pudo abrir la reseña original. Hacia 2019, Prince_Polaris dijo tener una ISO de la versión 1.4 y describió Desktop Ponies al iniciar sesión, un fondo personalizado y una estética centrada en Rainbow Dash. Ubuntu fue una suposición del usuario. El archivo no ha probado el sistema ni recuperado la ISO original. Los dos registros se redescubrieron el 1 de diciembre de 2026. No se ha identificado una captura utilizable de la reseña en Wayback Machine. NCBronies informó de una pérdida de datos del foro, cuya relación con la reseña no se ha verificado.",
-    "fr": "Vers 2014, Tech_Pony a partagé sur Reddit un lien vers une critique de la version 1.4 sur NCBronies et a indiqué dans les commentaires qu’il virtualisait Linux sous Windows. Reddit conserve le lien et une vignette basse définition. La critique originale n’a pas pu être consultée. Vers 2019, Prince_Polaris a déclaré posséder une ISO 1.4 et décrit Desktop Ponies sur l’écran de connexion, un fond personnalisé et des visuels axés sur Rainbow Dash. Ubuntu était une hypothèse de l’utilisateur. L’archive n’a ni testé le système ni récupéré l’ISO d’origine. Les deux témoignages ont été redécouverts le 1er décembre 2026. Aucune capture exploitable de la critique n’a été trouvée sur Wayback Machine. NCBronies a signalé une perte de données du forum, sans lien établi avec la disparition de la critique."
+    "en": "Archived official Google+ pages dated November 4, 2014, April 13, 2015 and March 17, 2019 establish the Debian base and describe E17 as already in use, a minimal kernel as not yet implemented and concurrent boot as in progress. On February 27, 2014, the project reported closed beta testing of 0.4 and difficulty building a live ISO; the next day it showed 0.3 Derpy Hooves and described pony-themed GRUB and ponysay. On May 9 it announced collaboration/merger with dashlinux.org and displayed AMD64 1.2 alongside x86 0.4 Screwball. E17 0.5 Pinkie Pie was previewed on May 20, but its public release is unconfirmed. Comments mentioned Qt Ponies, Steam, Minecraft and an office suite; inclusion in any particular released image is not established. The official mirror snapshot of November 4, 2014 lists 1.0–1.4, developer.snap and a changelog; directory modification dates are not release dates. Official announcements confirm 1.3b on May 27 and 1.4 on June 11. In January 2015, the project announced plans for a panel at Brony Fair in Berlin on April 11–12; actual participation is unconfirmed. Official credits name juju2143 for the logo, GuitarXHero for the DashLinux.org wallpaper and MegaSweet for the E17 wallpaper. Public discussions show contributors working on or discussing ISO construction, but the founder and full team remain unknown. The March 2019 snapshot preserves older posts, not evidence of development in 2019.\n\nAround 2014, Tech_Pony linked to an NCBronies review of version 1.4 and confirmed in the Reddit comments that they virtualized Linux on Windows. Reddit preserves the link and a low-resolution thumbnail, but the original review could not be accessed. Around 2019, Prince_Polaris reported having a 1.4 ISO and described Desktop Ponies on the login screen, a custom wallpaper and extensive pony-themed visuals, especially Rainbow Dash. Ubuntu was the user’s guess. The archive has not tested the system or recovered an original ISO. The archive rediscovered the two records on December 1, 2026. No usable Wayback Machine snapshot of the review has been identified. NCBronies separately reported losing forum data, but any connection to this review remains unverified.",
+    "zh-CN": "2014-11-04、2015-04-13 和 2019-03-17 的官方 Google+ 快照确认 Debian 基础；E17 已使用，精简内核尚未完成，并行启动正在开发。2014-02-27 公告称 0.4 正在封闭 Beta 测试，Live ISO 构建遇到困难；次日展示 0.3 Derpy Hooves，并介绍小马主题 GRUB 和 ponysay。5 月 9 日宣布与 dashlinux.org 合作/合并，同时展示 AMD64 1.2 和 x86 0.4 Screwball。5 月 20 日预告 E17 0.5 Pinkie Pie，尚未确认公开发布。评论提到 Qt Ponies、Steam、Minecraft 与办公套件，但不能确认具体发行镜像的实际集成情况。2014-11-04 官方镜像快照列出 1.0–1.4、developer.snap 和 changelog，目录修改日期不等于发布日期。官方分别于 5 月 27 日和 6 月 11 日宣布发布 1.3b 和 1.4。2015 年 1 月宣布计划在柏林 Brony Fair（4 月 11–12 日）举办 Panel，实际举办情况未核实。官方署名：Logo 为 juju2143，DashLinux.org 壁纸为 GuitarXHero，E17 壁纸为 MegaSweet。公开讨论涉及 ISO 构建和合作，但创始人及完整团队仍未知。2019 年快照保存的是旧公告，不代表当年仍在开发。\n\n约 2014 年，Tech_Pony 在 Reddit 链接到 NCBronies 的 1.4 版评测，并在评论中确认自己在 Windows 上虚拟化运行 Linux。Reddit 保留了链接和低分辨率缩略图，原评测正文未能访问。约 2019 年，Prince_Polaris 自述持有 1.4 版 ISO，描述登录界面上的 Desktop Ponies、自定义壁纸和大量小马主题视觉元素，尤其突出云宝。Ubuntu 只是该用户的猜测。档案尚未运行测试，也未找回原始 ISO。两份记录于 2026 年 12 月 1 日重新发现。尚未找到可用的评测 Wayback Machine 快照。NCBronies 曾报告论坛数据丢失，与这篇评测是否有关尚未核实。",
+    "zh-TW": "2014-11-04、2015-04-13 及 2019-03-17 的官方 Google+ 快照確認 Debian 基礎；E17 已使用，精簡核心尚未完成，並行開機正在開發。2014-02-27 公告稱 0.4 正進行封閉 Beta 測試，Live ISO 建置遇到困難；次日展示 0.3 Derpy Hooves，並介紹小馬主題 GRUB 與 ponysay。5 月 9 日宣布與 dashlinux.org 合作／合併，展示 AMD64 1.2 和 x86 0.4 Screwball。5 月 20 日預告 E17 0.5 Pinkie Pie，尚未確認公開發布。留言提到 Qt Ponies、Steam、Minecraft 與辦公套件，但不能確認特定映像檔的實際整合情形。2014-11-04 官方鏡像快照列出 1.0–1.4、developer.snap 與 changelog，目錄修改日期不等於發布日期。官方於 5 月 27 日及 6 月 11 日宣布發布 1.3b 和 1.4。2015 年 1 月宣布計畫在柏林 Brony Fair（4 月 11–12 日）舉辦 Panel，實際舉辦情況未查證。官方署名：Logo 為 juju2143，DashLinux.org 桌布為 GuitarXHero，E17 桌布為 MegaSweet。公開討論涉及 ISO 建置及合作，但創始人及完整團隊仍不明。2019 年快照保存舊公告，不代表當年仍在開發。\n\n約 2014 年，Tech_Pony 在 Reddit 連結 NCBronies 的 1.4 版評測，並在留言確認自己在 Windows 上虛擬化執行 Linux。Reddit 保留了連結與低解析度縮圖，原評測正文未能存取。約 2019 年，Prince_Polaris 自述持有 1.4 版 ISO，描述登入畫面上的 Desktop Ponies、自訂桌布和大量小馬主題視覺元素，尤其突出雲寶。Ubuntu 僅為該使用者的推測。檔案庫尚未執行測試，也未找回原始 ISO。這兩份紀錄於 2026 年 12 月 1 日重新發現。尚未找到可用的評測 Wayback Machine 快照。NCBronies 曾回報論壇資料遺失，是否與這篇評測有關尚未查證。",
+    "ja": "2014年11月4日、2015年4月13日、2019年3月17日の公式 Google+ 保存ページは Debian ベースを確認できる資料です。E17 は使用済み、最小カーネルは未実装、並行起動は開発中でした。2014年2月27日に0.4のクローズドベータとライブ ISO 作成の問題を報告し、翌日に0.3 Derpy Hooves、ポニー風 GRUB と ponysay を紹介しました。5月9日に dashlinux.org との協力・統合を告知し、AMD64 1.2 と x86 0.4 Screwball を紹介しました。5月20日の E17 0.5 Pinkie Pie は予告で、公開は未確認です。コメントには Qt Ponies、Steam、Minecraft、オフィススイートも登場しますが、個別の公開イメージへの収録は未確認です。11月4日の公式ミラーには1.0～1.4、developer.snap、changelog が記録されています。ディレクトリの更新日は公開日とは限りません。1.3b と1.4は5月27日と6月11日に公開告知されました。2015年1月にベルリン Brony Fair（4月11～12日）でのパネル開催予定を告知しましたが、実施は未確認です。公式クレジットはロゴ juju2143、DashLinux.org 壁紙 GuitarXHero、E17 壁紙 MegaSweet です。ISO 作成と協力の議論は残っていますが、創設者と全開発者は不明です。2019年の保存ページは過去の投稿を示すだけで、同年の開発を証明しません。\n\n2014年ごろ、Tech_Pony は NCBronies のバージョン1.4のレビューにリンクし、Reddit のコメントで Windows 上で Linux を仮想化していたと述べました。Reddit にはリンクと低解像度のサムネイルが残っていますが、元の記事は閲覧できませんでした。2019年ごろ、Prince_Polaris は1.4の ISO を所持していると述べ、ログイン画面の Desktop Ponies、独自の壁紙、レインボーダッシュを中心とする外観を報告しました。Ubuntu は投稿者の推測です。アーカイブでは実行検証や元の ISO の回収は行えていません。2026年12月1日に両方の記録を再発見しました。元レビューの利用可能な Wayback Machine の保存記録は未確認です。NCBronies はフォーラムデータの消失を報告しましたが、レビューとの関連は不明です。",
+    "es": "Las capturas oficiales de Google+ del 4-11-2014, 13-4-2015 y 17-3-2019 confirman la base Debian: E17 ya se utilizaba, el núcleo mínimo estaba pendiente y el arranque concurrente en desarrollo. El 27-2-2014 se informó de la beta cerrada 0.4 y problemas al crear la ISO live; al día siguiente se mostró 0.3 Derpy Hooves y se describieron GRUB personalizado y ponysay. El 9 de mayo se anunció la colaboración/fusión con dashlinux.org y se mostraron AMD64 1.2 y x86 0.4 Screwball. El 20 de mayo se anticipó E17 0.5 Pinkie Pie, sin publicación pública confirmada. Los comentarios mencionan Qt Ponies, Steam, Minecraft y una suite ofimática, sin confirmar su presencia en imágenes publicadas concretas. La captura del espejo del 4-11-2014 enumera 1.0–1.4, developer.snap y changelog; las fechas de modificación de directorios no son fechas de lanzamiento. Se anunciaron 1.3b el 27 de mayo y 1.4 el 11 de junio. En enero de 2015 se anunció un panel en Brony Fair de Berlín (11–12 de abril), cuya realización no está confirmada. Los créditos oficiales identifican a juju2143 (logo), GuitarXHero (fondo DashLinux.org) y MegaSweet (fondo E17). Las conversaciones documentan trabajo y colaboración en la ISO, pero se desconoce la identidad del fundador y el equipo completo. La captura de 2019 conserva publicaciones antiguas, no prueba desarrollo en 2019.\n\nHacia 2014, Tech_Pony enlazó en Reddit a una reseña de la versión 1.4 en NCBronies y confirmó en los comentarios que virtualizaba Linux en Windows. Reddit conserva el enlace y una miniatura de baja resolución. No se pudo abrir la reseña original. Hacia 2019, Prince_Polaris dijo tener una ISO de la versión 1.4 y describió Desktop Ponies al iniciar sesión, un fondo personalizado y una estética centrada en Rainbow Dash. Ubuntu fue una suposición del usuario. El archivo no ha probado el sistema ni recuperado la ISO original. Los dos registros se redescubrieron el 1 de diciembre de 2026. No se ha identificado una captura utilizable de la reseña en Wayback Machine. NCBronies informó de una pérdida de datos del foro, cuya relación con la reseña no se ha verificado.",
+    "fr": "Les captures officielles Google+ du 4 novembre 2014, du 13 avril 2015 et du 17 mars 2019 confirment la base Debian : E17 était déjà utilisé, le noyau minimal restait à réaliser et le démarrage concurrent était en cours de développement. Le 27 février 2014, le projet a signalé les tests bêta fermés de la 0.4 et des difficultés de construction d’ISO live ; le lendemain il a montré la 0.3 Derpy Hooves et décrit GRUB personnalisé et ponysay. Le 9 mai, il a annoncé une collaboration/fusion avec dashlinux.org et présenté AMD64 1.2 et x86 0.4 Screwball. Le 20 mai, E17 0.5 Pinkie Pie a été annoncée à venir, sans publication publique confirmée. Les commentaires évoquent Qt Ponies, Steam, Minecraft et une suite bureautique, sans établir leur présence dans une image publiée précise. La capture du miroir du 4 novembre 2014 liste 1.0–1.4, developer.snap et changelog ; les dates de modification des répertoires ne sont pas des dates de publication. Les annonces de 1.3b et 1.4 datent du 27 mai et du 11 juin. En janvier 2015, un panel à la Brony Fair de Berlin (11–12 avril) a été annoncé, sans confirmation de sa tenue. Les crédits officiels citent juju2143 (logo), GuitarXHero (fond DashLinux.org) et MegaSweet (fond E17). Les discussions documentent la construction d’ISO et des propositions de collaboration, mais le fondateur et l’équipe complète restent inconnus. La capture de 2019 conserve d’anciens messages, sans prouver un développement en 2019.\n\nVers 2014, Tech_Pony a partagé sur Reddit un lien vers une critique de la version 1.4 sur NCBronies et a indiqué dans les commentaires qu’il virtualisait Linux sous Windows. Reddit conserve le lien et une vignette basse définition. La critique originale n’a pas pu être consultée. Vers 2019, Prince_Polaris a déclaré posséder une ISO 1.4 et décrit Desktop Ponies sur l’écran de connexion, un fond personnalisé et des visuels axés sur Rainbow Dash. Ubuntu était une hypothèse de l’utilisateur. L’archive n’a ni testé le système ni récupéré l’ISO d’origine. Les deux témoignages ont été redécouverts le 1er décembre 2026. Aucune capture exploitable de la critique n’a été trouvée sur Wayback Machine. NCBronies a signalé une perte de données du forum, sans lien établi avec la disparition de la critique."
   },
   "kernel": "Linux",
   "developmentStatus": "unknown",
-  "verificationStatus": "partially-verified",
+  "verificationStatus": "verified",
   "recordCompleteness": "incomplete",
   "testingStatus": "not-tested",
   "evidenceProvenance": "mixed",
@@ -86,13 +86,109 @@
   ],
   "releases": [
     {
+      "version": "0.3 — Derpy Hooves (E17 line)",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Retrospective screenshot announced on 2014-02-28; release date and public ISO availability unknown.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts"
+      ]
+    },
+    {
+      "version": "0.4 — Screwball (E17 x86)",
+      "type": "pre-release",
+      "availability": "unknown",
+      "notes": "Closed beta reported 2014-02-27; x86 version shown 2014-05-09. No confirmed public ISO recovery.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "version": "0.5 — Pinkie Pie (E17)",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Preview announced 2014-05-20; future ISO mentioned, public release not established.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "version": "1.0",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Official mirror directory last modified 2014-04-13 18:11; not a confirmed release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "version": "1.1",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Official mirror directory last modified 2014-04-22 10:17; not a confirmed release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "version": "1.2",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Official mirror directory last modified 2014-05-04 19:14; not a confirmed release date. AMD64 edition shown 2014-05-09.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts"
+      ]
+    },
+    {
+      "version": "1.3",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Official mirror directory last modified 2014-05-25 14:17; not a confirmed release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "version": "1.3b",
+      "type": "unknown",
+      "availability": "unknown",
+      "notes": "Official release announcement; no file recovered.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ],
+      "date": {
+        "precision": "day",
+        "value": "2014-05-27"
+      },
+      "originalDownloadUrl": "http://repo.dashlinux.org/"
+    },
+    {
       "version": "1.4",
       "type": "unknown",
       "availability": "unknown",
+      "notes": "Official release announcement 2014-06-11; mirror directory last modified 2014-06-09 22:03. Actual image not recovered.",
       "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
         "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
         "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
-      ]
+      ],
+      "date": {
+        "precision": "day",
+        "value": "2014-06-11"
+      },
+      "originalDownloadUrl": "http://repo.dashlinux.org/"
     }
   ],
   "events": [
@@ -110,6 +206,226 @@
       ]
     },
     {
+      "date": {
+        "precision": "day",
+        "value": "2014-02-27"
+      },
+      "category": "development-update",
+      "title": "0.4 closed beta and ISO development",
+      "description": "Closed beta was reported as progressing; live ISO building remained difficult and developers were invited.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-02-28"
+      },
+      "category": "development-update",
+      "title": "Early E17 edition and pony integration",
+      "description": "Project showed 0.3 Derpy Hooves and described E17, ponysay, pony-themed GRUB and lightweight-kernel plans; logo credit went to juju2143.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-04-13"
+      },
+      "category": "other",
+      "title": "Mirror directory 1.0 modification",
+      "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-04-22"
+      },
+      "category": "other",
+      "title": "Mirror directory 1.1 modification",
+      "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-04"
+      },
+      "category": "other",
+      "title": "Mirror directory 1.2 modification",
+      "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-06"
+      },
+      "category": "development-update",
+      "title": "Live ISO build difficulties",
+      "description": "Project reported difficulties constructing the live ISO; later preserved comments explicitly confirm Debian rather than Arch.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-09"
+      },
+      "category": "development-update",
+      "title": "DashLinux.org collaboration and two development lines",
+      "description": "The Google+ page announced cooperation with dashlinux.org and official status; another post presented AMD64 1.2 and x86 Screwball 0.4. Exact code integration remains unknown.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-15"
+      },
+      "category": "other",
+      "title": "DashLinux demonstration video shared",
+      "description": "The official account linked a YouTube demonstration. Current video accessibility is unconfirmed.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://www.youtube.com/watch?v=yMCw-vYB878"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-20"
+      },
+      "category": "development-update",
+      "title": "E17 edition preview and 0.5 Pinkie Pie announcement",
+      "description": "The project previewed a new E17 edition and a forthcoming 0.5 ISO. Comments described pony apps, games and office software without establishing final image contents.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-21"
+      },
+      "category": "other",
+      "title": "Developer snapshot directory",
+      "description": "Mirror lists developer.snap with modification time 09:08; contents not recovered.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-25"
+      },
+      "category": "other",
+      "title": "Mirror directory 1.3 modification",
+      "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-05-27"
+      },
+      "category": "major-release",
+      "title": "DashLinux 1.3b release announced",
+      "description": "Official account announced availability through the mirror.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-06-09"
+      },
+      "category": "other",
+      "title": "Mirror directory 1.4 modification",
+      "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-06-09"
+      },
+      "category": "other",
+      "title": "Changelog modification",
+      "description": "Mirror lists a 3.0 KB changelog modified at 20:48; text not recovered.",
+      "references": [
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2014-06-11"
+      },
+      "category": "major-release",
+      "title": "DashLinux 1.4 release announced",
+      "description": "Official account announced 1.4 and linked the download mirror.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2015-01-02"
+      },
+      "category": "other",
+      "title": "Brony Fair Berlin plans",
+      "description": "Official page announced plans to attend Brony Fair.",
+      "references": [
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2015-01-16"
+      },
+      "category": "other",
+      "title": "Brony Fair panel announced",
+      "description": "Official account announced a panel planned for April 11–12, 2015. Actual delivery remains unconfirmed.",
+      "references": [
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
+      ]
+    },
+    {
       "category": "other",
       "title": "ISO holder’s report",
       "description": "Around 2019, Prince_Polaris described the 1.4 ISO and desktop in a Reddit discussion. The surviving capture documents a user report.",
@@ -119,6 +435,18 @@
       },
       "references": [
         "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+      ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2019-03-17"
+      },
+      "category": "other",
+      "title": "Latest recovered substantive Google+ snapshot",
+      "description": "Snapshot preserves earlier project announcements and comments; not a development date.",
+      "references": [
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
       ]
     },
     {
@@ -133,13 +461,45 @@
         "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
         "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
       ]
+    },
+    {
+      "date": {
+        "precision": "day",
+        "value": "2026-12-01"
+      },
+      "category": "other",
+      "title": "Official project history recovered",
+      "description": "Archive research recovered official Google+ posts, project introduction and mirror listing; verification upgraded without claiming ISO recovery or testing.",
+      "references": [
+        "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+        "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
+        "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
+        "https://www.reddit.com/r/mylittlelinux/comments/2b81g7/dashlinux_a_debian_based_linux_distro_with_pony/"
+      ]
     }
   ],
   "references": [
     "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
     "http://www.ncbronies.com/index.php/topic,1421.0.html",
     "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
-    "https://www.equestriadaily.com/2016/09/nightly-roundup-1362.html"
+    "https://www.equestriadaily.com/2016/09/nightly-roundup-1362.html",
+    "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+    "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+    "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
+    "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
+    "https://www.reddit.com/r/mylittlelinux/comments/2b81g7/dashlinux_a_debian_based_linux_distro_with_pony/",
+    "http://dashlinux.org/",
+    "http://repo.dashlinux.org/",
+    "http://dashlinux.org/dashlinux/",
+    "http://dashlinux.org/forum",
+    "https://www.youtube.com/watch?v=yMCw-vYB878",
+    "http://www.brony-fair.de/",
+    "https://plus.google.com/photos/101708893667023062745/albums/6015624954022669649/6015624958411272530",
+    "https://plus.google.com/photos/101708893667023062745/albums/5985361211045781025",
+    "http://juju2143.deviantart.com/",
+    "http://guitarxhero.deviantart.com/",
+    "http://megasweet.deviantart.com/"
   ],
   "evidence": [
     {
@@ -160,6 +520,83 @@
       "kind": "community",
       "url": "https://www.equestriadaily.com/2016/09/nightly-roundup-1362.html",
       "note": "Context on NCBronies forum disruptions. No established link to the missing review."
+    },
+    {
+      "kind": "archived",
+      "url": "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+      "note": "Recovered official project profile and posts: Debian base, E17, pony software, GRUB, early beta and version history; credits and cooperation."
+    },
+    {
+      "kind": "archived",
+      "url": "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+      "note": "Recovered official profile and 2015 Brony Fair plans; cross-checks 2014 development and release notices."
+    },
+    {
+      "kind": "archived",
+      "url": "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
+      "note": "Recovered official posts and expanded comments, including Debian rather than Arch and intended software selection. Capture date is not activity date."
+    },
+    {
+      "kind": "archived",
+      "url": "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
+      "note": "Official mirror snapshot; visible directory listing preserved in the research screenshot. Versions 1.0–1.4, developer.snap and changelog. Individual files not recovered."
+    },
+    {
+      "kind": "official-release",
+      "url": "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+      "note": "Official posts VhWiDrpkqT8 (2014-06-11, 1.4) and 9PMK5kbZCVN (2014-05-27, 1.3b); IDs preserved in the archived profile."
+    },
+    {
+      "kind": "community",
+      "url": "https://www.reddit.com/r/mylittlelinux/comments/2b81g7/dashlinux_a_debian_based_linux_distro_with_pony/",
+      "note": "Contemporary Reddit link to the Google+ profile; title tentatively identifies Debian, later confirmed by official introduction."
+    },
+    {
+      "kind": "historical-installer",
+      "url": "http://repo.dashlinux.org/",
+      "accessUnconfirmed": true,
+      "note": "Original official mirror; original live address failed during investigation. No binary availability established."
+    },
+    {
+      "kind": "original-source",
+      "url": "http://dashlinux.org/dashlinux/",
+      "accessUnconfirmed": true,
+      "note": "Original image directory linked in archived official posts and mirror fallback."
+    },
+    {
+      "kind": "original-source",
+      "url": "http://dashlinux.org/forum",
+      "accessUnconfirmed": true,
+      "note": "Historical forum link from archived mirror."
+    },
+    {
+      "kind": "original-source",
+      "url": "https://www.youtube.com/watch?v=yMCw-vYB878",
+      "accessUnconfirmed": true,
+      "note": "Video linked by official account on 2014-05-15; playback not verified."
+    },
+    {
+      "kind": "original-source",
+      "url": "https://plus.google.com/photos/101708893667023062745/albums/6015624954022669649/6015624958411272530",
+      "accessUnconfirmed": true,
+      "note": "E17 preview photo link from official post dated 2014-05-20."
+    },
+    {
+      "kind": "original-source",
+      "url": "https://plus.google.com/photos/101708893667023062745/albums/5985361211045781025",
+      "accessUnconfirmed": true,
+      "note": "Photo album linked in official post dated 2014-02-28."
     }
-  ]
+  ],
+  "baseSystem": "Debian",
+  "platform": "AMD64; x86/i386 (E17 edition)",
+  "developmentYear": 2014,
+  "officialWebsite": "http://dashlinux.org/",
+  "documentation": [
+    "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
+    "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
+    "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
+    "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
+  ],
+  "historicalNotes": "The 0.x E17 and 1.x DashLinux.org lines are documented in one record because the official account reported cooperation/merger in May 2014. The precise code lineage and relationship between releases remain unknown. Verified concerns the identity, Debian basis, MLP integration and documented announcements; it does not establish working installation media, full contributor identity, license, end of development, or independently tested features."
 }
