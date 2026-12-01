@@ -1,0 +1,135 @@
+---
+import { projects, projectsByCategory } from '../data/project-records';
+import { projectCategories } from '../data/projects';
+import { projectCategoryLabels, translate, type Locale } from '../i18n';
+import CategoryIcon from './CategoryIcon.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = translate(locale);
+const number = new Intl.NumberFormat(locale);
+
+// Each validated project ID contributes once. Aliases and releases belong to that record.
+const categories = projectCategories.map((category) => ({
+  category,
+  label: t(`${projectCategoryLabels[category]}Name`),
+  count: projectsByCategory[category].length,
+}));
+const metrics = [{ category: null, label: t('statisticsTotalProjects'), count: projects.length }, ...categories];
+---
+
+<section class="statistics" aria-labelledby="statistics-title" data-statistics={locale}>
+  <div class="shell">
+    <h2 id="statistics-title">{t('statisticsTitle')}</h2>
+    <dl class="statistics-grid">
+      {metrics.map(({ category, label, count }) => (
+        <div class="statistic" data-statistic={category ?? 'total'}>
+          <dt>{label}</dt>
+          <dd>
+            <span class="statistic-icon" aria-hidden="true">
+              {category ? <CategoryIcon {category} /> : <span class="total-icon">✦</span>}
+            </span>
+            <span class="visually-hidden">{number.format(count)}</span>
+            <span aria-hidden="true" data-statistic-count={count}>{number.format(count)}</span>
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>
+
+<script>
+  const section = document.querySelector<HTMLElement>('[data-statistics]');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  if (section && 'IntersectionObserver' in window && !motion.matches) {
+    const formatter = new Intl.NumberFormat(section.dataset.statistics);
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      observer.disconnect();
+      if (motion.matches) return;
+
+      const numbers = Array.from(section.querySelectorAll<HTMLElement>('[data-statistic-count]'),
+        (element) => ({ element, total: Number(element.dataset.statisticCount) }));
+      const start = performance.now();
+
+      function update(now: number) {
+        const progress = motion.matches ? 1 : Math.min(1, (now - start) / 550);
+        for (const { element, total } of numbers) {
+          element.textContent = formatter.format(Math.round(total * (1 - (1 - progress) ** 2)));
+        }
+        if (progress < 1) requestAnimationFrame(update);
+      }
+
+      requestAnimationFrame(update);
+    });
+    observer.observe(section);
+  }
+</script>
+
+<style>
+  .statistics {
+    padding-block: clamp(1.8rem, 3vw, 2.7rem);
+    background: linear-gradient(145deg, var(--hero-base), var(--background));
+    border-bottom: 1px solid var(--line);
+  }
+
+  .statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .85rem;
+    margin: 1rem 0 0;
+  }
+
+  .statistic {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    min-width: 0;
+    padding: .9rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: linear-gradient(150deg, var(--lavender), var(--paper) 82%);
+  }
+
+  .statistic dt {
+    color: var(--muted);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  .statistic dd {
+    order: -1;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin: 0;
+    color: var(--ink);
+    font-size: 2rem;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+  }
+
+  .statistic-icon {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    color: var(--color-purple);
+  }
+
+  .total-icon { font-size: 1.5rem; }
+
+  @media (max-width: 58rem) {
+    .statistics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 22rem) {
+    .statistics-grid { grid-template-columns: 1fr; }
+  }
+</style>

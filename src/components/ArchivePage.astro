@@ -4,6 +4,7 @@ import { translate, type Locale } from '../i18n';
 import { pagePath, type Page } from '../i18n/routes';
 import ArchiveTimeline from './ArchiveTimeline.astro';
 import ArchiveIllustration from './ArchiveIllustration.astro';
+import ArchiveStatistics from './ArchiveStatistics.astro';
 import CategoryCards from './CategoryCards.astro';
 
 interface Props {
@@ -38,6 +39,8 @@ const introductions = {
         <ArchiveIllustration {locale} />
       </div>
     </section>
+
+    <ArchiveStatistics {locale} />
 
     <section class="catalog-band" aria-labelledby="collection-title">
       <div class="shell">

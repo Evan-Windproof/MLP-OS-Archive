@@ -20,6 +20,8 @@
   "aboutMeta": "瞭解這個獨立粉絲專案為何致力於保存《彩虹小馬》主題作業系統的歷史。",
   "heroIntro": "這是個獨立檔案庫，致力於收集與保存《彩虹小馬》主題作業系統、Linux 發行版與桌面自訂專案。",
   "exploreCatalog": "瀏覽專案目錄",
+  "statisticsTitle": "統計資料",
+  "statisticsTotalProjects": "專案總數",
   "catalogSection": "收藏範圍",
   "catalogIntro": "從自行開發的核心到桌面主題，檔案庫涵蓋三類專案。",
   "independentName": "獨立作業系統",

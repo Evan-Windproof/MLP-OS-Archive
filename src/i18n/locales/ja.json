@@ -20,6 +20,8 @@
   "aboutMeta": "独立したファンプロジェクトが『マイリトルポニー』をテーマにしたOSの歴史を保存する理由を紹介します。",
   "heroIntro": "『マイリトルポニー』をテーマにしたOS、Linuxディストリビューション、デスクトップのカスタマイズを収集・保存する独立アーカイブです。",
   "exploreCatalog": "カタログを見る",
+  "statisticsTitle": "統計",
+  "statisticsTotalProjects": "プロジェクト総数",
   "catalogSection": "収集対象",
   "catalogIntro": "独自カーネルからデスクトップテーマまで、3つの分野を扱います。",
   "independentName": "独自開発のOS",
