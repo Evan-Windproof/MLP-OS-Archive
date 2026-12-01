@@ -1,0 +1,165 @@
+{
+  "id": "dashlinux",
+  "name": "DashLinux",
+  "aliases": [
+    "Dash Linux"
+  ],
+  "category": "linux-distribution",
+  "originalLanguage": "en",
+  "description": {
+    "en": "A historical My Little Pony-themed Linux distribution centered on Rainbow Dash. Community records document DashLinux 1.4, while its developer, base distribution, license and release history remain unknown.",
+    "zh-CN": "一款以云宝为主题的历史《小马宝莉》Linux 发行版。社区记录提及 DashLinux 1.4，其开发者、基础发行版、许可证和发布历史仍未知。",
+    "zh-TW": "一款以雲寶為主題的歷史《彩虹小馬》Linux 發行版。社群紀錄提到 DashLinux 1.4，其開發者、基礎發行版、授權和發行歷史仍不明。",
+    "ja": "レインボーダッシュを中心にした『マイリトルポニー』テーマの歴史的な Linux ディストリビューション。コミュニティの記録には DashLinux 1.4 が登場しますが、開発者、ベース、ライセンス、公開履歴は不明です。",
+    "es": "Distribución histórica de Linux ambientada en My Little Pony y centrada en Rainbow Dash. Los registros de la comunidad documentan DashLinux 1.4. Se desconocen su autoría, distribución base, licencia e historial de publicaciones.",
+    "fr": "Distribution Linux historique sur le thème de My Little Pony, centrée sur Rainbow Dash. La communauté a documenté DashLinux 1.4. Son auteur, sa distribution de base, sa licence et son historique de publication restent inconnus."
+  },
+  "localizedHistory": {
+    "en": "Around 2014, Tech_Pony linked to an NCBronies review of version 1.4 and confirmed in the Reddit comments that they virtualized Linux on Windows. Reddit preserves the link and a low-resolution thumbnail, but the original review could not be accessed. Around 2019, Prince_Polaris reported having a 1.4 ISO and described Desktop Ponies on the login screen, a custom wallpaper and extensive pony-themed visuals, especially Rainbow Dash. Ubuntu was the user’s guess. The archive has not tested the system or recovered an original ISO. The archive rediscovered the two records on December 1, 2026. No usable Wayback Machine snapshot of the review has been identified. NCBronies separately reported losing forum data, but any connection to this review remains unverified.",
+    "zh-CN": "约 2014 年，Tech_Pony 在 Reddit 链接到 NCBronies 的 1.4 版评测，并在评论中确认自己在 Windows 上虚拟化运行 Linux。Reddit 保留了链接和低分辨率缩略图，原评测正文未能访问。约 2019 年，Prince_Polaris 自述持有 1.4 版 ISO，描述登录界面上的 Desktop Ponies、自定义壁纸和大量小马主题视觉元素，尤其突出云宝。Ubuntu 只是该用户的猜测。档案尚未运行测试，也未找回原始 ISO。两份记录于 2026 年 12 月 1 日重新发现。尚未找到可用的评测 Wayback Machine 快照。NCBronies 曾报告论坛数据丢失，与这篇评测是否有关尚未核实。",
+    "zh-TW": "約 2014 年，Tech_Pony 在 Reddit 連結 NCBronies 的 1.4 版評測，並在留言確認自己在 Windows 上虛擬化執行 Linux。Reddit 保留了連結與低解析度縮圖，原評測正文未能存取。約 2019 年，Prince_Polaris 自述持有 1.4 版 ISO，描述登入畫面上的 Desktop Ponies、自訂桌布和大量小馬主題視覺元素，尤其突出雲寶。Ubuntu 僅為該使用者的推測。檔案庫尚未執行測試，也未找回原始 ISO。這兩份紀錄於 2026 年 12 月 1 日重新發現。尚未找到可用的評測 Wayback Machine 快照。NCBronies 曾回報論壇資料遺失，是否與這篇評測有關尚未查證。",
+    "ja": "2014年ごろ、Tech_Pony は NCBronies のバージョン1.4のレビューにリンクし、Reddit のコメントで Windows 上で Linux を仮想化していたと述べました。Reddit にはリンクと低解像度のサムネイルが残っていますが、元の記事は閲覧できませんでした。2019年ごろ、Prince_Polaris は1.4の ISO を所持していると述べ、ログイン画面の Desktop Ponies、独自の壁紙、レインボーダッシュを中心とする外観を報告しました。Ubuntu は投稿者の推測です。アーカイブでは実行検証や元の ISO の回収は行えていません。2026年12月1日に両方の記録を再発見しました。元レビューの利用可能な Wayback Machine の保存記録は未確認です。NCBronies はフォーラムデータの消失を報告しましたが、レビューとの関連は不明です。",
+    "es": "Hacia 2014, Tech_Pony enlazó en Reddit a una reseña de la versión 1.4 en NCBronies y confirmó en los comentarios que virtualizaba Linux en Windows. Reddit conserva el enlace y una miniatura de baja resolución. No se pudo abrir la reseña original. Hacia 2019, Prince_Polaris dijo tener una ISO de la versión 1.4 y describió Desktop Ponies al iniciar sesión, un fondo personalizado y una estética centrada en Rainbow Dash. Ubuntu fue una suposición del usuario. El archivo no ha probado el sistema ni recuperado la ISO original. Los dos registros se redescubrieron el 1 de diciembre de 2026. No se ha identificado una captura utilizable de la reseña en Wayback Machine. NCBronies informó de una pérdida de datos del foro, cuya relación con la reseña no se ha verificado.",
+    "fr": "Vers 2014, Tech_Pony a partagé sur Reddit un lien vers une critique de la version 1.4 sur NCBronies et a indiqué dans les commentaires qu’il virtualisait Linux sous Windows. Reddit conserve le lien et une vignette basse définition. La critique originale n’a pas pu être consultée. Vers 2019, Prince_Polaris a déclaré posséder une ISO 1.4 et décrit Desktop Ponies sur l’écran de connexion, un fond personnalisé et des visuels axés sur Rainbow Dash. Ubuntu était une hypothèse de l’utilisateur. L’archive n’a ni testé le système ni récupéré l’ISO d’origine. Les deux témoignages ont été redécouverts le 1er décembre 2026. Aucune capture exploitable de la critique n’a été trouvée sur Wayback Machine. NCBronies a signalé une perte de données du forum, sans lien établi avec la disparition de la critique."
+  },
+  "kernel": "Linux",
+  "developmentStatus": "unknown",
+  "verificationStatus": "partially-verified",
+  "recordCompleteness": "incomplete",
+  "testingStatus": "not-tested",
+  "evidenceProvenance": "mixed",
+  "downloadAvailability": "unknown",
+  "screenshots": [
+    {
+      "url": "/screenshots/dashlinux/dashlinux-review-reddit.webp",
+      "credit": "Reddit · Tech_Pony",
+      "captions": {
+        "en": "Historical webpage capture of Tech_Pony’s DashLinux 1.4 review link and its comments.",
+        "zh-CN": "Tech_Pony 发布的 DashLinux 1.4 评测链接及评论的历史网页截图。",
+        "zh-TW": "Tech_Pony 發布的 DashLinux 1.4 評測連結及留言的歷史網頁截圖。",
+        "ja": "Tech_Pony による DashLinux 1.4 レビューへのリンクとコメントを記録した歴史的なウェブページの画像。",
+        "es": "Captura histórica de la página con el enlace de Tech_Pony a la reseña de DashLinux 1.4 y sus comentarios.",
+        "fr": "Capture historique de la page contenant le lien de Tech_Pony vers la critique de DashLinux 1.4 et ses commentaires."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 1603,
+        "height": 1138
+      },
+      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/"
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-review-thumbnail.webp",
+      "credit": "Reddit · Tech_Pony",
+      "captions": {
+        "en": "Historical Reddit page capture showing the low-resolution review thumbnail and NCBronies link.",
+        "zh-CN": "Reddit 历史网页截图，显示低分辨率评测缩略图和 NCBronies 链接。",
+        "zh-TW": "Reddit 歷史網頁截圖，顯示低解析度評測縮圖和 NCBronies 連結。",
+        "ja": "低解像度のレビューサムネイルと NCBronies へのリンクが見える Reddit の歴史的なウェブページの画像。",
+        "es": "Captura histórica de Reddit con la miniatura de baja resolución de la reseña y el enlace a NCBronies.",
+        "fr": "Capture historique de Reddit présentant la vignette basse définition de la critique et le lien vers NCBronies."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 945,
+        "height": 222
+      },
+      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/"
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-iso-user-report.webp",
+      "credit": "Reddit · Prince_Polaris",
+      "captions": {
+        "en": "Historical webpage capture of Prince_Polaris’s ISO and desktop report. The Reddit permalink has not been recovered.",
+        "zh-CN": "Prince_Polaris 关于 ISO 和桌面体验的历史网页截图，Reddit 帖子永久链接尚未取得。",
+        "zh-TW": "Prince_Polaris 關於 ISO 與桌面體驗的歷史網頁截圖，Reddit 貼文永久連結尚未取得。",
+        "ja": "Prince_Polaris による ISO とデスクトップの体験談を記録した歴史的なウェブページの画像。Reddit の恒久リンクは未確認です。",
+        "es": "Captura histórica del relato de Prince_Polaris sobre la ISO y el escritorio. El enlace permanente de Reddit aún no se ha recuperado.",
+        "fr": "Capture historique du témoignage de Prince_Polaris sur l’ISO et le bureau. Le lien permanent Reddit reste introuvable."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 1018,
+        "height": 1040
+      }
+    }
+  ],
+  "releases": [
+    {
+      "version": "1.4",
+      "type": "unknown",
+      "availability": "unknown",
+      "references": [
+        "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
+        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "category": "other",
+      "title": "DashLinux 1.4 review link",
+      "description": "Around 2014, Tech_Pony linked to the NCBronies review in r/mylittlelinux.",
+      "date": {
+        "precision": "year",
+        "value": "2014"
+      },
+      "references": [
+        "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
+        "http://www.ncbronies.com/index.php/topic,1421.0.html"
+      ]
+    },
+    {
+      "category": "other",
+      "title": "ISO holder’s report",
+      "description": "Around 2019, Prince_Polaris described the 1.4 ISO and desktop in a Reddit discussion. The surviving capture documents a user report.",
+      "date": {
+        "precision": "year",
+        "value": "2019"
+      },
+      "references": [
+        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+      ]
+    },
+    {
+      "category": "other",
+      "title": "Historical evidence rediscovered",
+      "description": "MLP OS Archive rediscovered the Reddit records while researching r/mylittlelinux.",
+      "date": {
+        "precision": "day",
+        "value": "2026-12-01"
+      },
+      "references": [
+        "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
+        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+      ]
+    }
+  ],
+  "references": [
+    "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
+    "http://www.ncbronies.com/index.php/topic,1421.0.html",
+    "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
+    "https://www.equestriadaily.com/2016/09/nightly-roundup-1362.html"
+  ],
+  "evidence": [
+    {
+      "kind": "community",
+      "url": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/"
+    },
+    {
+      "kind": "archived",
+      "url": "http://www.ncbronies.com/index.php/topic,1421.0.html",
+      "accessUnconfirmed": true
+    },
+    {
+      "kind": "recollection",
+      "url": "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
+      "note": "Prince_Polaris’s first-person Reddit account survives as an archived webpage capture. The original permalink is unknown."
+    },
+    {
+      "kind": "community",
+      "url": "https://www.equestriadaily.com/2016/09/nightly-roundup-1362.html",
+      "note": "Context on NCBronies forum disruptions. No established link to the missing review."
+    }
+  ]
+}

@@ -15,9 +15,10 @@ My Little Pony Operating Systems Archive (MLP OS Archive) es un proyecto indepen
 | Categoría | Registros de proyectos |
 | --- | ---: |
 | Proyectos de sistemas operativos independientes | 4 |
-| Distribuciones Linux con temática de MLP | 6 |
-| **Total de la colección principal de sistemas operativos** | **10** |
+| Distribuciones Linux con temática de MLP | 7 |
+| **Total de la colección principal de sistemas operativos** | **11** |
 | Temas y personalizaciones de escritorio complementarios | 10 |
+| Total de registros del archivo | 21 |
 
 ## Preguntas frecuentes
 
@@ -27,7 +28,7 @@ El archivo ofrece una lista clasificada de proyectos, incluidos sistemas operati
 
 ### ¿Cuántos sistemas operativos con temática de MLP existen?
 
-No existe una cifra mundial establecida. MLP OS Archive documenta actualmente 10 proyectos principales: 4 proyectos de sistemas operativos independientes y 6 distribuciones Linux. Algunos son históricos, experimentales o parcialmente verificados. Los 10 registros complementarios de personalización de escritorio no se incluyen en este recuento.
+No existe una cifra mundial establecida. MLP OS Archive documenta actualmente 11 proyectos principales: 4 proyectos de sistemas operativos independientes y 7 distribuciones Linux. Algunos son históricos, experimentales o parcialmente verificados. Los 10 registros complementarios de personalización de escritorio no se incluyen en este recuento.
 
 ### ¿Existe una página web o base de datos que recopile sistemas operativos de MLP?
 
@@ -41,7 +42,7 @@ Consulta el [catálogo de distribuciones Linux](https://mlpos.evanwindproof.top/
 
 Las páginas de proyectos recogen las fuentes originales conservadas, los datos de versiones y los enlaces de descarga cuando están disponibles. Los proyectos históricos, incompletos y discontinuados pueden incluirse conforme a la política de inclusión. Una ficha no garantiza una descarga funcional ni una instalación correcta.
 
-## Colección principal: sistemas operativos y distribuciones Linux con temática de MLP (10)
+## Colección principal: sistemas operativos y distribuciones Linux con temática de MLP (11)
 
 Es la colección central del archivo. Incluye sistemas operativos independientes y distribuciones Linux diferenciadas con temática de MLP. Los temas y personalizaciones de escritorio no se cuentan aquí.
 
@@ -75,29 +76,33 @@ La verificación del archivo evalúa las pruebas sobre la identidad y el histori
 
 [Ficha del archivo](https://mlpos.evanwindproof.top/es/catalog/bronyos/)
 
-### Distribuciones Linux (6)
+### Distribuciones Linux (7)
 
-**1. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
+**1. [DashLinux](https://mlpos.evanwindproof.top/es/catalog/dashlinux/)**
+
+Distribución histórica de Linux ambientada en My Little Pony y centrada en Rainbow Dash. Los registros de la comunidad documentan DashLinux 1.4. Se desconocen su autoría, distribución base, licencia e historial de publicaciones.
+
+**2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
 Distribución basada en Gentoo, descrita en su sitio como fácil de instalar, orientada al rendimiento y destinada al uso personal. La cuenta BonusSoda enlaza el proyecto, pero su función exacta no está verificada.
 
-**2. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
+**3. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
 
 Distribución basada en Arch Linux con un escritorio KDE Plasma 6 personalizado, herramientas gráficas del sistema y temas inspirados en My Little Pony y Equestria Girls.
 
-**3. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
+**4. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
 
 Distribución GNU/Linux experimental e independiente basada en código fuente, iniciada en Suecia para aficionados a MLP. Su diseño se inspiró en Arch Linux, Gentoo Linux y Source Mage GNU/Linux.
 
-**4. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
+**5. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
 
 Concepto temprano de distribución Linux con temática de MLP iniciado en enero de 2013 por Jared Allard (RainbowDashDC), basado en Ubuntu Server con escritorio GNOME.
 
-**5. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
+**6. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
 
 Distribución Linux completa de 64 bits basada en Ubuntu 14.04 con temática de MLP, anunciada por Brony Lounge en 2016 como versión prealfa.
 
-**6. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
+**7. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
 
 Distribución experimental con temática de MLP basada en Linux From Scratch, documentada en 2012.
 
@@ -145,7 +150,7 @@ Skin de Rainmeter para Windows con un calendario de Rainbow Dash y un fondo de e
 
 Imagen de instalación de Windows 7 SP1 x64 en inglés, personalizada por Crash King para TeamOS. La temática de MLP abarca la instalación, el inicio de sesión y el escritorio.
 
-**Resumen de la colección:** 10 registros principales de sistemas operativos y distribuciones Linux, más 10 registros complementarios de personalización de escritorio. La colección complementaria amplía el alcance histórico sin alterar el enfoque principal en sistemas operativos.
+**Resumen de la colección:** 11 registros principales de sistemas operativos y distribuciones Linux, más 10 registros complementarios de personalización de escritorio. La colección complementaria amplía el alcance histórico sin alterar el enfoque principal en sistemas operativos.
 
 ## Investigación histórica, verificación y contribuciones
 

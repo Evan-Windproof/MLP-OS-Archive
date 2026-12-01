@@ -113,7 +113,7 @@ export const projectSchema = z.strictObject({
   documentation: z.array(webUrl).optional(),
   license: text.optional(),
   screenshots: z.array(z.strictObject({
-    url: webUrl,
+    url: z.union([webUrl, z.string().regex(/^\/screenshots\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.webp$/)]),
     credit: text,
     license: text.optional(),
     alt: text.optional(),

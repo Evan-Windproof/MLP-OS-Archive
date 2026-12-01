@@ -15,9 +15,10 @@ My Little Pony Operating Systems Archive（MLP OS Archive）是一個獨立、�
 | 分類 | 專案紀錄數 |
 | --- | ---: |
 | 獨立作業系統專案 | 4 |
-| MLP 主題 Linux 發行版 | 6 |
-| **核心作業系統收藏合計** | **10** |
+| MLP 主題 Linux 發行版 | 7 |
+| **核心作業系統收藏合計** | **11** |
 | 附加桌面主題與系統自訂 | 10 |
+| 檔案紀錄總計 | 21 |
 
 ## 常見問題
 
@@ -27,7 +28,7 @@ My Little Pony Operating Systems Archive（MLP OS Archive）是一個獨立、�
 
 ### 彩虹小馬主題作業系統總共有多少？
 
-目前沒有公認的全球總數。MLP OS Archive 目前記錄 10 個核心專案，其中獨立作業系統專案 4 個、Linux 發行版專案 6 個。部分為歷史、實驗性或部分查證的專案。另有 10 筆附加桌面自訂紀錄，不計入作業系統數量。
+目前沒有公認的全球總數。MLP OS Archive 目前記錄 11 個核心專案，其中獨立作業系統專案 4 個、Linux 發行版專案 7 個。部分為歷史、實驗性或部分查證的專案。另有 10 筆附加桌面自訂紀錄，不計入作業系統數量。
 
 ### 有沒有專門收集 MLP 主題作業系統的網站或資料庫？
 
@@ -41,7 +42,7 @@ My Little Pony Operating Systems Archive（MLP OS Archive）是一個獨立、�
 
 專案詳細頁面在有資料時記錄現存原始來源、版本資訊與下載連結。歷史、未完成與停止維護的專案可依收錄規則納入檔案。收錄不代表下載仍可使用或已成功安裝。
 
-## 核心收藏：MLP 主題作業系統與 Linux 發行版（10）
+## 核心收藏：MLP 主題作業系統與 Linux 發行版（11）
 
 這是檔案庫的主要收藏，包含獨立作業系統及具有明確特色的 MLP 主題 Linux 發行版。桌面主題與自訂專案不計入本節。
 
@@ -75,29 +76,33 @@ shikhin 於 2023 年 3 月 31 日在 OSDev 宣布 PonyDOS。核心以相容 8028
 
 [檔案詳情](https://mlpos.evanwindproof.top/zh-TW/catalog/bronyos/)
 
-### Linux 發行版（6）
+### Linux 發行版（7）
 
-**1. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
+**1. [DashLinux](https://mlpos.evanwindproof.top/zh-TW/catalog/dashlinux/)**
+
+一款以雲寶為主題的歷史《彩虹小馬》Linux 發行版。社群紀錄提到 DashLinux 1.4，其開發者、基礎發行版、授權和發行歷史仍不明。
+
+**2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
 基於 Gentoo 的發行版，專案網站將其描述為易於安裝、注重效能且供個人使用。BonusSoda 帳號連結至該專案，但其具體角色尚未查證。
 
-**2. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
+**3. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
 
 基於 Arch Linux 的發行版，提供自訂 KDE Plasma 6 桌面、圖形化系統工具，以及受《彩虹小馬》和 Equestria Girls 啟發的主題。
 
-**3. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
+**4. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
 
 在瑞典啟動、面向《彩虹小馬》粉絲的實驗性獨立原始碼型 GNU/Linux 發行版，設計受到 Arch Linux、Gentoo Linux 與 Source Mage GNU/Linux 啟發。
 
-**4. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
+**5. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
 
 Jared Allard（RainbowDashDC）於 2013 年 1 月啟動的早期 MLP 主題 Linux 發行版構想，基於 Ubuntu Server 與 GNOME 桌面。
 
-**5. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
+**6. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
 
 基於 Ubuntu 14.04 的完整 64 位元 MLP 主題 Linux 發行版，由 Brony Lounge 於 2016 年宣布 Pre-Alpha 版本。
 
-**6. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
+**7. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
 
 基於 Linux From Scratch 的實驗性 MLP 主題發行版，2012 年已有紀錄。
 
@@ -145,7 +150,7 @@ Brony Lounge 為 MLP 粉絲製作的 Windows 7 自訂專案，最初論壇公告
 
 Crash King 為 TeamOS 自訂的英文 x64 Windows 7 SP1 安裝映像檔，MLP 主題涵蓋安裝、登入與桌面。
 
-**收藏概況：** 10 筆核心作業系統與 Linux 發行版紀錄，以及 10 筆附加桌面自訂紀錄。附加收藏擴展檔案的歷史範圍，但不改變以作業系統為主的定位。
+**收藏概況：** 11 筆核心作業系統與 Linux 發行版紀錄，以及 10 筆附加桌面自訂紀錄。附加收藏擴展檔案的歷史範圍，但不改變以作業系統為主的定位。
 
 ## 歷史研究、查證與貢獻
 

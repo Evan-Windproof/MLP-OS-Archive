@@ -4,7 +4,6 @@ Reviewed on 2026-11-26. A lead on this page is not a catalog record.
 
 | Lead | Evidence reviewed | Open question |
 | --- | --- | --- |
-| Dash Linux | Exact-name, Rainbow Dash, Ubuntu, ISO, and archive searches turned up no identifiable original distribution page, repository, release, or screenshot. | Establish the original name and obtain a project announcement or archived download page before attributing an Ubuntu base or calling it discontinued. |
 | Ponix | The reported name, Debian 6 base, XFCE desktop, and 2011–2012 dates lack a reliable primary source. | Find original documentation for the project and its lineage. |
 | Ubuntu Pony Edition | Early Ubuntu desktop customization is documented. | Find a primary source for a distinct Ubuntu 12.04 distribution under this name. |
 | EquiOS | No primary source establishes an MLP-related project under this name or a connection to GNU/Pony. | Verify the project's identity from an original announcement, repository, or release. |
@@ -16,6 +15,8 @@ Reviewed on 2026-11-26. A lead on this page is not a catalog record.
 | Pinkie Pie Rainmeter Skinpack | [Equestria Daily’s November 29, 2011 roundup](https://www.equestriadaily.com/2011/11/nightly-roundup-171-ponies.html) reports the pack and also links to `sonicpants`. The published heading says “Nightly Roundup #172 - Ponies.” | Confirm the creator credit and locate an attributable preview or archive of the original submission. |
 
 ## Gaps in published records
+
+- **DashLinux:** The [Reddit review link](https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/) and archived user report establish a partially verified record. The NCBronies review, the ISO holder’s original Reddit permalink, the base distribution and an original image remain unrecovered.
 
 - **Equestria OS:** The project site and package repository corroborate the Arch
   base. An older May download page survives separately from the November file

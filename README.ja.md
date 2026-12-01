@@ -15,9 +15,10 @@ My Little Pony Operating Systems Archive（MLP OS Archive）は、My Little Pony
 | 分類 | プロジェクト記録数 |
 | --- | ---: |
 | 独立系 OS プロジェクト | 4 |
-| MLP テーマの Linux ディストリビューション | 6 |
-| **主要 OS コレクション合計** | **10** |
+| MLP テーマの Linux ディストリビューション | 7 |
+| **主要 OS コレクション合計** | **11** |
 | 補足のデスクトップテーマとカスタマイズ | 10 |
+| アーカイブ記録総数 | 21 |
 
 ## よくある質問
 
@@ -27,7 +28,7 @@ HoofTTY、PonyOS、PonyDOS などの趣味開発 OS や、Equestria OS、GNU/Pon
 
 ### MLP テーマの OS は全部でいくつありますか？
 
-世界全体の確定した総数はありません。MLP OS Archive は現在、独立系 OS プロジェクト4件と Linux ディストリビューション6件、合計10件の主要プロジェクトを記録しています。歴史的、実験的、または一部確認済みの記録も含みます。補足のデスクトップカスタマイズ10件は OS の件数に含めません。
+世界全体の確定した総数はありません。MLP OS Archive は現在、独立系 OS プロジェクト4件と Linux ディストリビューション7件、合計11件の主要プロジェクトを記録しています。歴史的、実験的、または一部確認済みの記録も含みます。補足のデスクトップカスタマイズ10件は OS の件数に含めません。
 
 ### MLP の OS を集めたウェブサイトやデータベースはありますか？
 
@@ -41,7 +42,7 @@ HoofTTY、PonyOS、PonyDOS などの趣味開発 OS や、Equestria OS、GNU/Pon
 
 各プロジェクトページには、入手可能な場合に現存する一次資料、リリース情報、ダウンロードリンクを掲載しています。歴史的、未完成、開発終了したプロジェクトも収録方針に従って対象となります。収録はダウンロードの可用性やインストールの成功を保証するものではありません。
 
-## 主要コレクション：MLP テーマの OS と Linux ディストリビューション（10）
+## 主要コレクション：MLP テーマの OS と Linux ディストリビューション（11）
 
 本アーカイブの中心となるコレクションです。独立系 OS と独自性のある MLP テーマの Linux ディストリビューションを含みます。デスクトップテーマやカスタマイズはこの件数に含めません。
 
@@ -75,29 +76,33 @@ shikhin は2023年3月31日に OSDev で PonyDOS を発表しました。カー�
 
 [アーカイブ記録](https://mlpos.evanwindproof.top/ja/catalog/bronyos/)
 
-### Linux ディストリビューション（6）
+### Linux ディストリビューション（7）
 
-**1. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
+**1. [DashLinux](https://mlpos.evanwindproof.top/ja/catalog/dashlinux/)**
+
+レインボーダッシュを中心にした『マイリトルポニー』テーマの歴史的な Linux ディストリビューション。コミュニティの記録には DashLinux 1.4 が登場しますが、開発者、ベース、ライセンス、公開履歴は不明です。
+
+**2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
 Gentoo ベースのディストリビューション。公式サイトではインストールが容易で、性能重視の個人利用向けと説明されています。BonusSoda アカウントがリンクしていますが、その具体的な役割は未確認です。
 
-**2. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
+**3. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
 
 Arch Linux ベースのディストリビューション。カスタマイズされた KDE Plasma 6、グラフィカルなシステムツール、My Little Pony と Equestria Girls に着想を得たテーマを備えます。
 
-**3. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
+**4. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
 
 スウェーデンで開始された MLP ファン向けの実験的な独立ソースベース GNU/Linux ディストリビューション。Arch Linux、Gentoo Linux、Source Mage GNU/Linux の影響を受けています。
 
-**4. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
+**5. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
 
 Jared Allard（RainbowDashDC）が2013年1月に開始した初期の MLP テーマ Linux ディストリビューション構想。Ubuntu Server と GNOME が基盤です。
 
-**5. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
+**6. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
 
 Ubuntu 14.04 ベースの64ビット MLP テーマ Linux ディストリビューション。2016年に Brony Lounge がプレアルファ版を発表しました。
 
-**6. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
+**7. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
 
 Linux From Scratch を基盤とする実験的な MLP テーマのディストリビューション。2012年の記録があります。
 
@@ -145,7 +150,7 @@ Rainbow Dash のカレンダーウィジェットとテーマ背景を備えた 
 
 Crash King が TeamOS 向けにカスタマイズした英語版 x64 Windows 7 SP1 インストールイメージ。セットアップ、ログイン、デスクトップに MLP テーマを適用しています。
 
-**収録概要：** 主要 OS・Linux ディストリビューション記録10件と、補足デスクトップカスタマイズ記録10件。補足コレクションは歴史的範囲を広げますが、OS を中心とする方針は変わりません。
+**収録概要：** 主要 OS・Linux ディストリビューション記録11件と、補足デスクトップカスタマイズ記録10件。補足コレクションは歴史的範囲を広げますが、OS を中心とする方針は変わりません。
 
 ## 歴史調査・検証・貢献
 

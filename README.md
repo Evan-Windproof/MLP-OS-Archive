@@ -15,9 +15,10 @@ My Little Pony Operating Systems Archive is an independent, non-commercial fan p
 | Category | Project records |
 | --- | ---: |
 | Independent operating-system projects | 4 |
-| MLP-themed Linux distributions | 6 |
-| **Total core operating-system collection** | **10** |
+| MLP-themed Linux distributions | 7 |
+| **Total core operating-system collection** | **11** |
 | Supplementary desktop themes and customizations | 10 |
+| Total archive records | 21 |
 
 ## Frequently asked questions
 
@@ -27,7 +28,7 @@ The archive maintains a categorized list of pony-themed operating-system project
 
 ### How many My Little Pony-themed operating systems are there?
 
-There is no established worldwide total. MLP OS Archive currently documents 10 core project records: 4 independent operating-system projects and 6 Linux distribution projects. Some are historical, experimental or only partially verified. The 10 supplementary desktop customization records are excluded from this count.
+There is no established worldwide total. MLP OS Archive currently documents 11 core project records: 4 independent operating-system projects and 7 Linux distribution projects. Some are historical, experimental or only partially verified. The 10 supplementary desktop customization records are excluded from this count.
 
 ### Is there a website or database collecting MLP operating systems?
 
@@ -41,7 +42,7 @@ Browse the [Linux distribution catalog](https://mlpos.evanwindproof.top/catalog/
 
 The project pages record surviving original sources, release information and download links when available. Historical, unfinished and discontinued projects may qualify under the inclusion policy. An archive entry does not guarantee a working download or successful installation.
 
-## Core collection: MLP-themed operating systems and Linux distributions (10)
+## Core collection: MLP-themed operating systems and Linux distributions (11)
 
 This is the archive's primary collection. It includes independent operating systems and distinct MLP-themed Linux distributions. Desktop themes and customization projects are not counted in this section.
 
@@ -75,29 +76,33 @@ Archive verification evaluates evidence for the project’s identity and histori
 
 [Archive record](https://mlpos.evanwindproof.top/catalog/bronyos/)
 
-### Linux distributions (6)
+### Linux distributions (7)
 
-**1. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
+**1. [DashLinux](https://mlpos.evanwindproof.top/catalog/dashlinux/)**
+
+A historical My Little Pony-themed Linux distribution centered on Rainbow Dash. Community records document DashLinux 1.4, while its developer, base distribution, license and release history remain unknown.
+
+**2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
 A Gentoo-based distribution described on its project site as easy to install, focused on performance and made for personal use. The BonusSoda account links to the project; its exact role remains unverified.
 
-**2. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
+**3. [Equestria OS](https://mlpos.evanwindproof.top/catalog/equestria-os/)**
 
 An Arch Linux distribution with a customized KDE Plasma 6 desktop, graphical system utilities, and themes inspired by My Little Pony and Equestria Girls.
 
-**3. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
+**4. [GNU/Pony](https://mlpos.evanwindproof.top/catalog/gnu-pony/)**
 
 An experimental, independent source-based GNU/Linux distribution started in Sweden for My Little Pony fans. Its design drew inspiration from Arch Linux, Gentoo Linux and Source Mage GNU/Linux.
 
-**4. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
+**5. [PonyOS (Ubuntu Edition)](https://mlpos.evanwindproof.top/catalog/ponyos-ubuntu-edition/)**
 
 An early My Little Pony-themed Linux distribution concept started in January 2013 by Jared Allard (RainbowDashDC), based on Ubuntu Server with the GNOME desktop.
 
-**5. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
+**6. [Twibuntu](https://mlpos.evanwindproof.top/catalog/twibuntu/)**
 
 A complete 64-bit Ubuntu 14.04-based Linux distribution with a My Little Pony theme, announced by Brony Lounge in 2016 as a Pre-Alpha release.
 
-**6. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
+**7. [Twili Linux](https://mlpos.evanwindproof.top/catalog/twili-linux/)**
 
 An experimental My Little Pony-themed distribution based on Linux From Scratch, documented in 2012.
 
@@ -145,7 +150,7 @@ A Windows Rainmeter skin featuring a Rainbow Dash calendar widget and a themed d
 
 An English-language x64 Windows 7 SP1 installation image customized by Crash King for TeamOS. The My Little Pony theming covers setup, login, and the desktop.
 
-**Collection summary:** 10 core operating-system and Linux distribution records, plus 10 supplementary desktop customization records. The supplementary collection expands the historical scope of the archive without changing its primary focus on operating systems.
+**Collection summary:** 11 core operating-system and Linux distribution records, plus 10 supplementary desktop customization records. The supplementary collection expands the historical scope of the archive without changing its primary focus on operating systems.
 
 ## Historical research, verification and contributions
 
