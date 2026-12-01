@@ -80,7 +80,7 @@ shikhin 于 2023 年 3 月 31 日在 OSDev 宣布 PonyDOS。内核面向兼容 8
 
 **1. [DashLinux](https://mlpos.evanwindproof.top/zh-CN/catalog/dashlinux/)**
 
-一款以云宝为主题的历史《小马宝莉》Linux 发行版。社区记录提及 DashLinux 1.4，其开发者、基础发行版、许可证和发布历史仍未知。
+一款已核实的历史 Debian 系《小马宝莉》Linux 发行版，以轻量和速度为目标。官方资料记录了 E17、小马主题 GRUB、ponysay、x86/i386 与 AMD64 开发路线，以及 2014 年 6 月 11 日的 1.4 发布公告。原始 ISO 尚未恢复，系统也未经测试。
 
 **2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
