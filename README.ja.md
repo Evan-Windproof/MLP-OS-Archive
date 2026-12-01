@@ -80,7 +80,7 @@ shikhin は2023年3月31日に OSDev で PonyDOS を発表しました。カー�
 
 **1. [DashLinux](https://mlpos.evanwindproof.top/ja/catalog/dashlinux/)**
 
-レインボーダッシュを中心にした『マイリトルポニー』テーマの歴史的な Linux ディストリビューション。コミュニティの記録には DashLinux 1.4 が登場しますが、開発者、ベース、ライセンス、公開履歴は不明です。
+軽量性と速度を重視する、歴史的な Debian ベースの My Little Pony Linux ディストリビューション（確認済み）。公式資料には E17、ポニー風 GRUB、ponysay、x86/i386 と AMD64 の開発系列、2014年6月11日の1.4公開告知が記録されています。元の ISO は未回収で、実機・仮想環境での動作確認も未実施です。
 
 **2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
