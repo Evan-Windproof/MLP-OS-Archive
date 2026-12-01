@@ -44,12 +44,15 @@ const highlights = [
         {kind === 'oldest' && oldestOrderUncertain && <p class="highlight-note">{t('statisticsDateOverlap')}</p>}
         {records.length ? (
           <ul class="highlight-records" role="list">
-            {records.map(({ project, date, source }) => {
+            {records.map((record) => {
+              const { project, date, source } = record;
+              const periodic = 'status' in record && record.status === 'periodic';
               const description = projectDescription(project, locale);
               return (
                 <li data-highlight-project={project.id}>
                   <h5><a href={projectPath(locale, project.id)}>{project.name}</a></h5>
                   <p class="record-meta">
+                    {periodic && <>{t('status-periodic')} · </>}
                     {kind === 'oldest' && <>{t(`${projectCategoryLabels[project.category]}Name`)} · </>}
                     {dateLabel} <time datetime={date.value}>{formatArchiveDate(date, locale)}</time>
                   </p>

@@ -4,8 +4,13 @@
   "category": "independent-os",
   "originalLanguage": "en",
   "description": {
-    "en": "K. Lange’s pony-themed hobby variant of ToaruOS. It uses the ToaruOS kernel and userland lineage instead of a Linux distribution base.",
-    "de": "K. Langes Pony-Hobbyvariante von ToaruOS. Kernel und Userland gehen auf ToaruOS zurück."
+    "en": "PonyOS is a standalone Unix-like hobby operating system by K. Lange (klange), made as a pony-themed April Fools’ variant of ToaruOS. It inherits ToaruOS’s user space and its own from-scratch kernel. PonyOS uses no Linux kernel.",
+    "zh-CN": "PonyOS 是 K. Lange（klange）开发的独立类 Unix 爱好操作系统，也是 ToaruOS 的小马主题愚人节变体。它沿用 ToaruOS 的用户空间和从零开发的自有内核，不使用 Linux 内核。",
+    "zh-TW": "PonyOS 是 K. Lange（klange）開發的獨立類 Unix 業餘作業系統，也是 ToaruOS 的小馬主題愚人節變體。它沿用 ToaruOS 的使用者空間與從零開發的自有核心，未使用 Linux 核心。",
+    "ja": "PonyOS は K. Lange（klange）が開発する独立した Unix 系ホビー OS で、ToaruOS をポニー風にアレンジしたエイプリルフール版です。ToaruOS のユーザー空間とゼロから開発された独自カーネルを継承しており、Linux カーネルは使用していません。",
+    "fr": "PonyOS est un système d’exploitation amateur indépendant de type Unix créé par K. Lange (klange). Cette variante de ToaruOS sur le thème des poneys est née comme un poisson d’avril. Elle reprend l’espace utilisateur de ToaruOS et son noyau développé de zéro, sans utiliser le noyau Linux.",
+    "es": "PonyOS es un sistema operativo independiente de tipo Unix desarrollado por K. Lange (klange) como afición. Es una variante de ToaruOS con temática de ponis creada para el Día de las Bromas de Abril. Hereda el espacio de usuario y el núcleo propio de ToaruOS, desarrollado desde cero, y no usa el núcleo de Linux.",
+    "de": "PonyOS ist ein eigenständiges Unix-artiges Hobby-Betriebssystem von K. Lange (klange) und eine Pony-Variante von ToaruOS zum 1. April. Es übernimmt den Userspace und den von Grund auf entwickelten eigenen Kernel von ToaruOS. PonyOS verwendet keinen Linux-Kernel."
   },
   "developer": "K. Lange (klange)",
   "firstConfirmedPublicRecord": {
@@ -15,21 +20,22 @@
     },
     "source": "https://forum.osdev.org/viewtopic.php?p=221347"
   },
-  "developmentStatus": "unknown",
+  "developmentStatus": "periodic",
   "verificationStatus": "verified",
   "references": [
-    "https://ponyos.org/",
+    "https://www.ponyos.org/",
     "https://github.com/klange/ponyos",
+    "https://github.com/klange/ponyos/releases",
+    "https://www.libhunt.com/posts/669960-announcing-ponyos-8",
     "https://forum.osdev.org/viewtopic.php?p=221347",
     "https://github.com/klange/ponyos/releases/tag/v9.0"
   ],
   "baseSystem": "ToaruOS",
   "kernel": "ToaruOS kernel (Misaka in PonyOS 9.0)",
-  "officialWebsite": "https://ponyos.org/",
+  "officialWebsite": "https://www.ponyos.org/",
   "sourceCodeUrl": "https://github.com/klange/ponyos",
   "downloadUrl": "https://github.com/klange/ponyos/releases",
   "lastUpdated": "2026-04-01",
-  "historicalNotes": "The original forum announcement is displayed on 31 March 2013 in the forum’s rendered timezone. The author explained that the April Fools release was timed in UTC, so the timeline records the year rather than choosing a local calendar day. Current maintenance policy is undocumented.",
   "releases": [
     {
       "version": "9.0",
@@ -44,8 +50,55 @@
       "references": [
         "https://github.com/klange/ponyos/releases/tag/v9.0",
         "https://github.com/klange/ponyos/releases/expanded_assets/v9.0"
-      ],
-      "notes": "The original release also lists a separate AArch64 package."
+      ]
+    },
+    {
+      "version": "8.0",
+      "date": {
+        "precision": "day",
+        "value": "2022-03-31"
+      },
+      "type": "stable",
+      "availability": "unknown",
+      "references": [
+        "https://github.com/klange/ponyos/releases/tag/v8.0"
+      ]
+    },
+    {
+      "version": "7.0",
+      "date": {
+        "precision": "day",
+        "value": "2021-04-01"
+      },
+      "type": "stable",
+      "availability": "unknown",
+      "references": [
+        "https://github.com/klange/ponyos/releases/tag/v7.0"
+      ]
+    },
+    {
+      "version": "6.0",
+      "date": {
+        "precision": "day",
+        "value": "2020-04-01"
+      },
+      "type": "stable",
+      "availability": "unknown",
+      "references": [
+        "https://github.com/klange/ponyos/releases/tag/v6.0"
+      ]
+    },
+    {
+      "version": "5.0",
+      "date": {
+        "precision": "day",
+        "value": "2018-04-01"
+      },
+      "type": "stable",
+      "availability": "unknown",
+      "references": [
+        "https://github.com/klange/ponyos/releases/tag/v5.0"
+      ]
     }
   ],
   "events": [
@@ -55,7 +108,7 @@
       "description": "K. Lange announced the first public PonyOS release on the OSDev forum and pointed readers to a QEMU-bootable disk image.",
       "references": [
         "https://forum.osdev.org/viewtopic.php?p=221347",
-        "https://ponyos.org/"
+        "https://www.ponyos.org/"
       ],
       "date": {
         "precision": "year",
@@ -79,6 +132,30 @@
   "developerUrl": "https://github.com/klange",
   "platform": "x86-64 / AArch64",
   "localizedHistory": {
-    "de": "Das Forum zeigt für die ursprüngliche Ankündigung in seiner Zeitzone den 31. März 2013. Der Autor hatte die Veröffentlichung zum 1. April nach UTC geplant. Daher nennt die Zeitleiste nur das Jahr. Wie das Projekt derzeit gepflegt wird, ist nicht dokumentiert."
+    "en": "K. Lange described April 1 as the usual target for new PonyOS releases. The release history includes gaps, and the latest public release is PonyOS 9.0, published April 1, 2026. The 5.0 entry uses the April 1 edition date. GitHub timestamps its release on March 31, 2018 at 23:34 UTC. The original OSDev announcement appears as March 31, 2013 in the forum’s displayed time zone. The author planned that release for April Fools’ Day in UTC, so the timeline records only the year. The 9.0 release also provides a separate AArch64 package.",
+    "zh-CN": "K. Lange 将每年 4 月 1 日定为 PonyOS 新版本的惯常发布节点。实际发布存在间隔，目前最新公开版本为 2026 年 4 月 1 日发布的 PonyOS 9.0。5.0 按愚人节版本日期记为 4 月 1 日，GitHub 的发布时间戳为 2018 年 3 月 31 日 23:34（UTC）。最初的 OSDev 公告在论坛所用时区显示为 2013 年 3 月 31 日，作者说明当时计划按 UTC 在愚人节发布，因此时间线仅记录年份。9.0 另有独立的 AArch64 软件包。",
+    "zh-TW": "K. Lange 將每年 4 月 1 日定為 PonyOS 新版本的慣常發布日期。實際發布存在間隔，目前最新公開版本為 2026 年 4 月 1 日發布的 PonyOS 9.0。5.0 依愚人節版本日期記為 4 月 1 日，GitHub 的發布時間戳記為 2018 年 3 月 31 日 23:34（UTC）。最初的 OSDev 公告在論壇所用時區顯示為 2013 年 3 月 31 日，作者說明當時計畫依 UTC 在愚人節發布，因此時間軸僅記錄年份。9.0 另有獨立的 AArch64 套件。",
+    "ja": "K. Lange は、新版の公開を例年 4 月 1 日の目安で行うと説明しています。公開の間隔は一定ではなく、最新の公開版は 2026 年 4 月 1 日公開の PonyOS 9.0 です。5.0 はエイプリルフール版の日付として 4 月 1 日を記載しています。GitHub の公開時刻は 2018 年 3 月 31 日 23:34 UTC です。最初の OSDev 告知はフォーラムの表示時刻では 2013 年 3 月 31 日ですが、作者は UTC の 4 月 1 日を予定していたため、年表には年のみを記載しています。9.0 には別途 AArch64 向けのパッケージもあります。",
+    "fr": "K. Lange a présenté le 1er avril comme la date habituelle des nouvelles versions. Les sorties sont espacées de façon irrégulière. La dernière version publique est PonyOS 9.0, publiée le 1er avril 2026. La fiche date la version 5.0 du 1er avril, jour du poisson d’avril. GitHub indique une publication le 31 mars 2018 à 23 h 34 UTC. L’annonce initiale sur OSDev s’affiche au 31 mars 2013 dans le fuseau du forum. L’auteur avait prévu une sortie le 1er avril en UTC, d’où l’indication de la seule année dans la chronologie. La version 9.0 propose également un paquet AArch64 distinct.",
+    "es": "K. Lange señaló el 1 de abril como la fecha habitual de publicación de las nuevas versiones. Ha habido intervalos sin lanzamientos. La versión pública más reciente es PonyOS 9.0, publicada el 1 de abril de 2026. La ficha de la versión 5.0 usa el 1 de abril como fecha de la edición. GitHub registra la publicación el 31 de marzo de 2018 a las 23:34 UTC. El anuncio original de OSDev figura como 31 de marzo de 2013 en la zona horaria del foro. El autor había previsto publicarlo el 1 de abril en UTC, por lo que la cronología indica solo el año. La versión 9.0 también ofrece un paquete AArch64 independiente.",
+    "de": "K. Lange nannte den 1. April als üblichen Termin für neue Versionen. Zwischen Veröffentlichungen gab es auch längere Pausen. Die jüngste öffentliche Version ist PonyOS 9.0 vom 1. April 2026. Für Version 5.0 nennt das Archiv den 1. April als Datum der Aprilscherz-Ausgabe. GitHub verzeichnet die Veröffentlichung am 31. März 2018 um 23:34 Uhr UTC. Die erste OSDev-Ankündigung erscheint in der Zeitzone des Forums am 31. März 2013. Der Autor hatte sie für den 1. April nach UTC geplant, daher nennt die Zeitleiste nur das Jahr. Version 9.0 bietet außerdem ein separates AArch64-Paket."
+  },
+  "testingStatus": "vm-tested",
+  "testingNotes": {
+    "en": "The archive’s VMware test of PonyOS 9.0 successfully booted from the ISO, reached the desktop, and ran Doom and Quake. The reboot command failed, so the virtual machine was powered off forcibly through VMware. Basic desktop and application functions worked in this test. Physical hardware compatibility remains unverified.",
+    "zh-CN": "档案馆在 VMware 虚拟机中实测 PonyOS 9.0，成功从 ISO 启动并进入桌面，Doom 和 Quake 均可运行。reboot 指令未能正常工作，最终通过 VMware 强制关机。本次测试中基本桌面和部分应用程序运行正常，实体硬件兼容性尚未验证。",
+    "zh-TW": "檔案庫在 VMware 虛擬機器中實測 PonyOS 9.0，成功從 ISO 開機並進入桌面，Doom 和 Quake 均可執行。reboot 指令未能正常運作，最後透過 VMware 強制關機。本次測試中基本桌面及部分應用程式運作正常，實體硬體相容性尚未驗證。",
+    "ja": "アーカイブでは VMware 仮想マシン上の PonyOS 9.0 が ISO から起動し、デスクトップが表示され、Doom と Quake が動作することを確認しました。reboot コマンドが機能しなかったため、VMware から仮想マシンを強制終了しました。基本的なデスクトップと一部のアプリは動作しましたが、実機での互換性は未検証です。",
+    "fr": "Lors des essais de PonyOS 9.0 menés par les archives dans une machine virtuelle VMware, le système a démarré depuis l’ISO, affiché le bureau et exécuté Doom et Quake. La commande reboot a échoué et la machine virtuelle a dû être arrêtée de force dans VMware. Le bureau et certaines applications ont fonctionné pendant cet essai. La compatibilité avec du matériel physique reste à vérifier.",
+    "es": "El archivo probó PonyOS 9.0 en una máquina virtual de VMware. El sistema arrancó desde la ISO, llegó al escritorio y ejecutó Doom y Quake. El comando reboot falló y fue necesario apagar la máquina virtual a la fuerza desde VMware. El escritorio básico y algunas aplicaciones funcionaron durante la prueba. La compatibilidad con hardware físico sigue sin verificarse.",
+    "de": "Im Archivtest mit PonyOS 9.0 in einer virtuellen VMware-Maschine startete das System vom ISO, zeigte den Desktop an und führte Doom und Quake aus. Der Befehl reboot funktionierte nicht. Die virtuelle Maschine wurde daraufhin in VMware zwangsweise ausgeschaltet. Der Desktop und einige Anwendungen funktionierten im Test. Die Kompatibilität mit physischer Hardware bleibt ungeprüft."
+  },
+  "maintenance": {
+    "status": "periodic",
+    "date": {
+      "precision": "day",
+      "value": "2026-04-01"
+    },
+    "source": "https://github.com/klange/ponyos/releases/tag/v9.0"
   }
 }

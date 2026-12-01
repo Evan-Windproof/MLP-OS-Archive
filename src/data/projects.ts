@@ -9,7 +9,7 @@ export const projectCategories = [
 export type ProjectCategory = (typeof projectCategories)[number];
 
 const developmentStatuses = [
-  'active', 'maintenance', 'discontinued', 'archived', 'experimental', 'unknown',
+  'active', 'maintenance', 'periodic', 'discontinued', 'archived', 'experimental', 'unknown',
 ] as const;
 
 const verificationStatuses = [
@@ -79,7 +79,7 @@ const evidence = z.strictObject({
 const datedSource = z.strictObject({ date, source: webUrl });
 // An explicit editorial status is independent of the development stage (for example, experimental).
 const maintenance = z.discriminatedUnion('status', [
-  datedSource.extend({ status: z.literal('active') }),
+  datedSource.extend({ status: z.enum(['active', 'periodic']) }),
   z.strictObject({ status: z.enum(['inactive', 'archived']), source: webUrl }),
   z.strictObject({ status: z.literal('unknown') }),
 ]);
@@ -113,7 +113,7 @@ export const projectSchema = z.strictObject({
   evidenceProvenance: z.enum([
     'first-party', 'independent-third-party', 'archived-historical', 'community', 'mixed', 'unknown',
   ]).optional(),
-  testingStatus: z.enum(['not-tested', 'emulator-tested', 'physical-hardware-tested', 'unknown']).optional(),
+  testingStatus: z.enum(['not-tested', 'emulator-tested', 'vm-tested', 'physical-hardware-tested', 'unknown']).optional(),
   testingNotes: z.record(languageTag, text).optional(),
   evidence: z.array(evidence).optional(),
   relationshipToArchive: z.enum(['none', 'maintainer-project']).optional(),

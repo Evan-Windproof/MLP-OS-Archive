@@ -25,7 +25,9 @@ const maintenanceCandidates = operatingSystems.filter(({ developmentStatus }) =>
   developmentStatus !== 'discontinued' && developmentStatus !== 'archived',
 );
 export const maintainedOperatingSystems = maintenanceCandidates.flatMap((project) =>
-  project.maintenance?.status === 'active' ? [{ project, ...project.maintenance }] : [],
+  project.maintenance?.status === 'active' || project.maintenance?.status === 'periodic'
+    ? [{ project, ...project.maintenance }]
+    : [],
 ).sort((a, b) => b.date.value.localeCompare(a.date.value, 'en'));
 export const hasUnverifiedMaintenance = maintenanceCandidates.some(({ maintenance }) =>
   !maintenance || maintenance.status === 'unknown',
