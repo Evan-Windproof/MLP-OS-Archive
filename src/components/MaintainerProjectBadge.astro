@@ -1,0 +1,86 @@
+---
+import { translate, type Locale } from '../i18n';
+
+interface Props {
+  projectName: string;
+  locale: Locale;
+}
+
+const { projectName, locale } = Astro.props;
+const t = translate(locale);
+const description = t('maintainerProjectSecretBody').replace('{project}', () => projectName);
+---
+
+<details class="maintainer-project" data-maintainer-project>
+  <summary>
+    <span aria-hidden="true">✦</span>
+    {t('maintainerProjectBadge')}
+  </summary>
+  <div class="secret" role="group" aria-labelledby="maintainer-project-secret-title">
+    <strong id="maintainer-project-secret-title">{t('maintainerProjectSecretTitle')}</strong>
+    <p class="secret-copy">{description}</p>
+  </div>
+</details>
+
+<script>
+  document.querySelectorAll<HTMLDetailsElement>('[data-maintainer-project]').forEach((badge) => {
+    document.addEventListener('click', (event) => {
+      if (!event.composedPath().includes(badge)) badge.open = false;
+    });
+
+    badge.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !badge.open) return;
+      event.preventDefault();
+      badge.open = false;
+      badge.querySelector('summary')?.focus();
+    });
+  });
+</script>
+
+<style>
+  .maintainer-project {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    margin-block-start: .55rem;
+    font-size: .875rem;
+  }
+
+  summary {
+    display: flex;
+    align-items: baseline;
+    gap: .45rem;
+    width: fit-content;
+    padding: .15rem .65rem;
+    border: 1px dashed var(--color-purple);
+    border-radius: 1rem;
+    background: var(--paper);
+    color: var(--color-purple);
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  summary::-webkit-details-marker { display: none; }
+  summary:hover, details[open] summary { background: var(--lavender); }
+
+  .secret {
+    position: absolute;
+    z-index: 1;
+    inset-block-start: calc(100% + .5rem);
+    inset-inline-start: 0;
+    width: min(20rem, calc(100vw - 3rem));
+    padding: .7rem .9rem;
+    border: 1px solid var(--line);
+    border-radius: .75rem;
+    background: var(--paper);
+    box-shadow: 0 .35rem 1.1rem var(--shadow);
+    color: var(--ink);
+  }
+
+  .secret-copy {
+    margin: .25rem 0 0;
+    font-size: inherit;
+    overflow-wrap: anywhere;
+  }
+</style>

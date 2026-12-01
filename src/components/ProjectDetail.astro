@@ -5,6 +5,7 @@ import { archiveSourceText, formatArchiveDate, localizedArchiveText, projectDesc
 import { projectCategoryLabels, translate, type Locale } from '../i18n';
 import { categoryPath, pagePath, projectPath } from '../i18n/routes';
 import ArchiveTimeline from './ArchiveTimeline.astro';
+import MaintainerProjectBadge from './MaintainerProjectBadge.astro';
 import ProjectCreator from './ProjectCreator.astro';
 import ScreenshotRecords from './ScreenshotRecords.astro';
 import SourceLinks from './SourceLinks.astro';
@@ -49,6 +50,9 @@ const projectLinks = [
   <div class="shell">
     <a class="text-link" href={pagePath(locale, 'catalog')}>{t('catalog')}</a>
     <h1>{project.name}</h1>
+    {project.relationshipToArchive === 'maintainer-project' && (
+      <MaintainerProjectBadge projectName={project.name} {locale} />
+    )}
     <p><a class="text-link" href={categoryPath(locale, project.category)}>{t(`${projectCategoryLabels[project.category]}Name`)}</a></p>
   </div>
 </header>

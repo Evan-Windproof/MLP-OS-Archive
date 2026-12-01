@@ -105,6 +105,7 @@ export const projectSchema = z.strictObject({
   testingStatus: z.enum(['not-tested', 'emulator-tested', 'physical-hardware-tested', 'unknown']).optional(),
   testingNotes: z.record(languageTag, text).optional(),
   evidence: z.array(evidence).optional(),
+  relationshipToArchive: z.enum(['none', 'maintainer-project']).optional(),
   sharedMaintainerAccount: text.optional(),
   sourceCodeUrl: webUrl.optional(),
   officialWebsite: webUrl.optional(),
