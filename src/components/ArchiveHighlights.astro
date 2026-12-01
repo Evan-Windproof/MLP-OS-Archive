@@ -1,0 +1,106 @@
+---
+import {
+  hasUnverifiedMaintenance,
+  maintainedOperatingSystems,
+  oldestOperatingSystems,
+  oldestOrderUncertain,
+} from '../data/archive-statistics';
+import { projectCategoryLabels, translate, type Locale } from '../i18n';
+import { formatArchiveDate, projectDescription } from '../i18n/archive';
+import { projectPath } from '../i18n/routes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = translate(locale);
+const highlights = [
+  {
+    kind: 'oldest',
+    title: t('statisticsOldestOS'),
+    records: oldestOperatingSystems,
+    dateLabel: t('statisticsFirstEvidence'),
+    sourceLabel: t('statisticsHistoricalSource'),
+  },
+  {
+    kind: 'maintained',
+    title: t('statisticsMaintainedOS'),
+    records: maintainedOperatingSystems,
+    dateLabel: t('statisticsLatestUpdate'),
+    sourceLabel: t('statisticsMaintenanceSource'),
+  },
+] as const;
+---
+
+<section class="archive-highlights" aria-labelledby="archive-highlights-title">
+  <h3 id="archive-highlights-title">{t('statisticsHighlights')}</h3>
+  <div class="highlight-grid">
+    {highlights.map(({ kind, title, records, dateLabel, sourceLabel }) => (
+      <article class="highlight" data-highlight={kind}>
+        <h4>{title}</h4>
+        {kind === 'oldest' ? <p class="highlight-note">{t('statisticsOldestScope')}</p> :
+          <p class="maintenance-count">{new Intl.NumberFormat(locale).format(records.length)}</p>}
+        {kind === 'oldest' && oldestOrderUncertain && <p class="highlight-note">{t('statisticsDateOverlap')}</p>}
+        {records.length ? (
+          <ul class="highlight-records" role="list">
+            {records.map(({ project, date, source }) => {
+              const description = projectDescription(project, locale);
+              return (
+                <li data-highlight-project={project.id}>
+                  <h5><a href={projectPath(locale, project.id)}>{project.name}</a></h5>
+                  <p class="record-meta">
+                    {kind === 'oldest' && <>{t(`${projectCategoryLabels[project.category]}Name`)} · </>}
+                    {dateLabel} <time datetime={date.value}>{formatArchiveDate(date, locale)}</time>
+                  </p>
+                  <p lang={description.language}>{description.text}</p>
+                  <a href={source}>{sourceLabel}</a>
+                </li>
+              );
+            })}
+          </ul>
+        ) : <p class="highlight-note">{t('statisticsNotVerified')}</p>}
+        {kind === 'maintained' && hasUnverifiedMaintenance && <p class="highlight-note">{t('statisticsMaintenanceUnknown')}</p>}
+      </article>
+    ))}
+  </div>
+</section>
+
+<style>
+  .archive-highlights { margin-top: 1.6rem; }
+
+  .highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .85rem;
+    margin-top: .85rem;
+  }
+
+  .highlight {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-top: 2px solid var(--color-purple);
+    border-radius: var(--radius);
+    background: linear-gradient(150deg, var(--lavender), var(--paper) 82%);
+    overflow-wrap: anywhere;
+  }
+
+  .highlight[data-highlight="maintained"] {
+    border-top-color: var(--accent);
+    background: linear-gradient(150deg, var(--hero-base), var(--paper) 82%);
+  }
+
+  .highlight h4 { margin: 0; font-size: 1.1rem; }
+  .highlight h5 { margin: 0; font-size: 1.05rem; }
+  .highlight p { margin: .35rem 0; }
+  .highlight .maintenance-count { font-size: 2rem; font-weight: 750; line-height: 1.2; }
+  .highlight-note, .record-meta { color: var(--muted); }
+
+  .highlight-records { margin: .65rem 0; padding: 0; list-style: none; }
+  .highlight-records li { padding: .65rem 0; border-top: 1px solid var(--line); }
+
+  @media (max-width: 45rem) {
+    .highlight-grid { grid-template-columns: 1fr; }
+  }
+</style>

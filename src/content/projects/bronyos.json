@@ -36,5 +36,12 @@
   ],
   "developer": "jmm98",
   "developmentYear": 2012,
+  "firstConfirmedPublicRecord": {
+    "date": {
+      "precision": "day",
+      "value": "2012-03-12"
+    },
+    "source": "https://www.minecraftforum.net/forums/off-topic/computer-science-and-technology/482296-annoying-c-problem-been-trying-to-solve-this"
+  },
   "developmentStatus": "experimental"
 }

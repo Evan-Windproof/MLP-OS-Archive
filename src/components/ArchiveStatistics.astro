@@ -1,7 +1,8 @@
 ---
-import { projects, projectsByCategory } from '../data/project-records';
+import { categoryTotals, projectTotal } from '../data/archive-statistics';
 import { projectCategories } from '../data/projects';
 import { projectCategoryLabels, translate, type Locale } from '../i18n';
+import ArchiveHighlights from './ArchiveHighlights.astro';
 import CategoryIcon from './CategoryIcon.astro';
 
 interface Props {
@@ -16,9 +17,9 @@ const number = new Intl.NumberFormat(locale);
 const categories = projectCategories.map((category) => ({
   category,
   label: t(`${projectCategoryLabels[category]}Name`),
-  count: projectsByCategory[category].length,
+  count: categoryTotals[category],
 }));
-const metrics = [{ category: null, label: t('statisticsTotalProjects'), count: projects.length }, ...categories];
+const metrics = [{ category: null, label: t('statisticsTotalProjects'), count: projectTotal }, ...categories];
 ---
 
 <section class="statistics" aria-labelledby="statistics-title" data-statistics={locale}>
@@ -38,14 +39,16 @@ const metrics = [{ category: null, label: t('statisticsTotalProjects'), count: p
         </div>
       ))}
     </dl>
+    <ArchiveHighlights {locale} />
   </div>
 </section>
 
 <script>
   const section = document.querySelector<HTMLElement>('[data-statistics]');
+  const grid = section?.querySelector('.statistics-grid');
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  if (section && 'IntersectionObserver' in window && !motion.matches) {
+  if (section && grid && 'IntersectionObserver' in window && !motion.matches) {
     const formatter = new Intl.NumberFormat(section.dataset.statistics);
     const observer = new IntersectionObserver((entries) => {
       if (!entries.some((entry) => entry.isIntersecting)) return;
@@ -66,7 +69,7 @@ const metrics = [{ category: null, label: t('statisticsTotalProjects'), count: p
 
       requestAnimationFrame(update);
     });
-    observer.observe(section);
+    observer.observe(grid);
   }
 </script>
 

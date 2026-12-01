@@ -75,6 +75,15 @@ const evidence = z.strictObject({
   message: 'Include a source URL or an explicitly unverified recollection.',
 });
 
+// These dates describe evidenced public activity. Generic catalog dates and account registration are insufficient.
+const datedSource = z.strictObject({ date, source: webUrl });
+// An explicit editorial status is independent of the development stage (for example, experimental).
+const maintenance = z.discriminatedUnion('status', [
+  datedSource.extend({ status: z.literal('active') }),
+  z.strictObject({ status: z.enum(['inactive', 'archived']), source: webUrl }),
+  z.strictObject({ status: z.literal('unknown') }),
+]);
+
 export type ArchiveDate = z.infer<typeof date>;
 
 export const projectSchema = z.strictObject({
@@ -96,6 +105,8 @@ export const projectSchema = z.strictObject({
   kernel: text.optional(),
   developmentYear: z.number().int().min(1).max(9999).optional(),
   lastUpdated: z.iso.date().optional(),
+  firstConfirmedPublicRecord: datedSource.optional(),
+  maintenance: maintenance.optional(),
   developmentStatus: z.enum(developmentStatuses),
   verificationStatus: z.enum(verificationStatuses),
   recordCompleteness: z.enum(['documented', 'incomplete', 'unknown']).optional(),

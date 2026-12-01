@@ -29,6 +29,13 @@
   "platform": "x86-64",
   "baseSystem": "Ubuntu 14.04",
   "kernel": "Linux",
+  "firstConfirmedPublicRecord": {
+    "date": {
+      "precision": "day",
+      "value": "2016-04-13"
+    },
+    "source": "https://mlpforums.com/topic/150381-twibuntu-mlp-linux-pre-alpha-download/"
+  },
   "developmentStatus": "unknown",
   "verificationStatus": "verified",
   "recordCompleteness": "incomplete",

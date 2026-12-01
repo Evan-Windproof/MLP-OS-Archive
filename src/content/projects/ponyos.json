@@ -8,6 +8,13 @@
     "de": "K. Langes Pony-Hobbyvariante von ToaruOS. Kernel und Userland gehen auf ToaruOS zurück."
   },
   "developer": "K. Lange (klange)",
+  "firstConfirmedPublicRecord": {
+    "date": {
+      "precision": "year",
+      "value": "2013"
+    },
+    "source": "https://forum.osdev.org/viewtopic.php?p=221347"
+  },
   "developmentStatus": "unknown",
   "verificationStatus": "verified",
   "references": [

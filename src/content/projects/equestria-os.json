@@ -5,9 +5,29 @@
   "originalLanguage": "en",
   "description": {
     "en": "An Arch Linux distribution with a customized KDE Plasma 6 desktop, graphical system utilities, and themes inspired by My Little Pony and Equestria Girls.",
-    "de": "Eine Arch-Linux-Distribution mit angepasstem KDE-Plasma-6-Desktop, grafischen Systemwerkzeugen und Themen nach My Little Pony und Equestria Girls."
+    "de": "Eine Arch-Linux-Distribution mit angepasstem KDE-Plasma-6-Desktop, grafischen Systemwerkzeugen und Themen nach My Little Pony und Equestria Girls.",
+    "zh-CN": "一个基于 Arch Linux 的发行版，配有定制的 KDE Plasma 6 桌面、图形化系统工具，以及受《小马宝莉》和《小马国女孩》启发的主题。官网将其描述为个人项目，并链接到包含软件包和安装器相关资料的仓库。档案中核查的 SourceForge 文件索引列出了 11 月的 ISO。",
+    "zh-TW": "一個基於 Arch Linux 的發行版，提供自訂的 KDE Plasma 6 桌面、圖形化系統工具，以及受《彩虹小馬》和《彩虹小馬：魔法公主》啟發的主題。官網將其描述為個人專案，並連結至包含套件與安裝程式相關資料的儲存庫。檔案庫查閱的 SourceForge 檔案索引列有 11 月的 ISO。",
+    "ja": "カスタマイズされた KDE Plasma 6 デスクトップとグラフィカルなシステムツールを備え、『マイリトルポニー』と『エクエストリア・ガールズ』を題材にしたテーマを収録する Arch Linux ベースのディストリビューションです。公式サイトでは個人開発とされ、パッケージとインストーラー関連資料を公開するリポジトリにリンクしています。アーカイブが確認した SourceForge のファイル一覧には、11月の ISO が掲載されています。",
+    "es": "Distribución basada en Arch Linux con un escritorio KDE Plasma 6 personalizado, utilidades gráficas del sistema y temas inspirados en My Little Pony y Equestria Girls. El sitio oficial la describe como un proyecto individual y enlaza a un repositorio con los paquetes y material del instalador. El índice de SourceForge consultado por el archivo incluye la imagen ISO de noviembre.",
+    "fr": "Distribution basée sur Arch Linux avec un bureau KDE Plasma 6 personnalisé, des outils système graphiques et des thèmes inspirés de My Little Pony et d’Equestria Girls. Le site officiel présente le projet comme une initiative individuelle et renvoie vers le dépôt des paquets et des ressources de l’installateur. L’index SourceForge consulté par les archives répertorie l’image ISO de novembre."
   },
   "developer": "Lucia7Lunadottir (lucia7lokidottr on SourceForge)",
+  "firstConfirmedPublicRecord": {
+    "date": {
+      "precision": "day",
+      "value": "2026-05-26"
+    },
+    "source": "https://www.linuxlinks.com/equestria-os-arch-linux-based-distribution/"
+  },
+  "maintenance": {
+    "status": "active",
+    "date": {
+      "precision": "day",
+      "value": "2026-11-29"
+    },
+    "source": "https://github.com/Lucia7Lunadottir/equestria-os-packages/commit/8e22f76c652008591b9ed20f2515b24b0fd6f37f"
+  },
   "developmentStatus": "active",
   "verificationStatus": "verified",
   "references": [

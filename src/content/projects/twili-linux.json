@@ -17,6 +17,13 @@
   "kernel": "Linux",
   "developmentYear": 2012,
   "lastUpdated": "2012-07-13",
+  "firstConfirmedPublicRecord": {
+    "date": {
+      "precision": "month",
+      "value": "2012-04"
+    },
+    "source": "https://www.equestriadaily.com/2012/04/nightly-roundup-295.html"
+  },
   "developmentStatus": "experimental",
   "verificationStatus": "verified",
   "recordCompleteness": "incomplete",

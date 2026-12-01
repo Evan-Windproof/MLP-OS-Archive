@@ -69,6 +69,13 @@
   "sourceCodeUrl": "https://ahti.space/git/offtopia/ponydos",
   "license": "CC0-1.0",
   "lastUpdated": "2023-05-11",
+  "firstConfirmedPublicRecord": {
+    "date": {
+      "precision": "day",
+      "value": "2023-03-31"
+    },
+    "source": "https://forum.osdev.org/viewtopic.php?t=38635"
+  },
   "developmentStatus": "unknown",
   "verificationStatus": "verified",
   "recordCompleteness": "documented",
