@@ -4,7 +4,8 @@
   "category": "independent-os",
   "originalLanguage": "en",
   "description": {
-    "en": "A My Little Pony-inspired experimental x86-64 hobby operating system with a text-first shell, built on the Kernseed OS Phase 7 kernel foundation."
+    "en": "A My Little Pony-inspired experimental x86-64 hobby operating system with a text-first shell, built on the Kernseed OS Phase 7 kernel foundation.",
+    "de": "Ein von My Little Pony inspiriertes experimentelles x86-64-Hobbybetriebssystem mit textorientierter Shell auf Grundlage des Kernels von Kernseed OS Phase 7."
   },
   "developer": "Evan Windproof",
   "developmentStatus": "experimental",
@@ -92,7 +93,8 @@
     "zh-TW": "開發者記錄了開發期間在 QEMU 中進行的展示。實體硬體相容性尚未經過獨立測試。",
     "ja": "開発者は、開発中に QEMU で動作を実演したと報告しています。実機での互換性は独立した第三者によってテストされていません。",
     "es": "El desarrollador documenta demostraciones en QEMU durante el desarrollo. La compatibilidad con hardware físico no ha sido probada de forma independiente.",
-    "fr": "Le développeur signale des démonstrations sous QEMU pendant le développement. La compatibilité avec le matériel physique n’a pas fait l’objet d’essais indépendants."
+    "fr": "Le développeur signale des démonstrations sous QEMU pendant le développement. La compatibilité avec le matériel physique n’a pas fait l’objet d’essais indépendants.",
+    "de": "Der Entwickler dokumentiert Vorführungen in QEMU während der Entwicklung. Die Kompatibilität mit physischer Hardware wurde nicht unabhängig getestet."
   },
   "evidence": [
     {

@@ -9,7 +9,8 @@
     "zh-TW": "一個以 Linux From Scratch 為基礎的《彩虹小馬》主題實驗性發行版，相關記錄見於 2012 年。",
     "ja": "2012 年に記録された、Linux From Scratch ベースの『マイリトルポニー』を題材とした実験的なディストリビューション。",
     "es": "Distribución experimental de temática My Little Pony basada en Linux From Scratch y documentada en 2012.",
-    "fr": "Distribution expérimentale sur le thème de My Little Pony, basée sur Linux From Scratch et documentée en 2012."
+    "fr": "Distribution expérimentale sur le thème de My Little Pony, basée sur Linux From Scratch et documentée en 2012.",
+    "de": "Eine experimentelle Distribution im Stil von My Little Pony auf Basis von Linux From Scratch, dokumentiert im Jahr 2012."
   },
   "developer": "Adrian \"asie\" Siekierka",
   "baseSystem": "Linux From Scratch (LFS)",
@@ -129,6 +130,7 @@
     "zh-TW": "公開儲存庫中可見的活動日期為 2012 年 7 月 10 日至 13 日。開發者在回顧中將專案列在 2013 年名下。儲存庫包含打包與安裝工具，README 說明了透過 chroot 安裝的方法，也記錄了尚未完成的 X 伺服器支援。GitHub 未列出正式發行版，歷史安裝連結是否可用仍待查證。",
     "ja": "公開リポジトリで確認できる活動は 2012 年 7 月 10 日から 13 日までです。開発者による回顧では 2013 年に分類されています。リポジトリにはパッケージ作成とインストールのツールがあり、README には chroot を使う導入手順と未完成の X サーバー対応が記録されています。GitHub に公式リリースはなく、当時のインストール用リンクの利用可否は未確認です。",
     "es": "La actividad visible del repositorio abarca del 10 al 13 de julio de 2012. El desarrollador agrupó el proyecto bajo 2013 en su retrospectiva. El repositorio contiene herramientas de empaquetado e instalación y el README describe el uso de chroot y el soporte incompleto del servidor X. GitHub no registra publicaciones oficiales. Los enlaces de instalación históricos siguen sin verificarse.",
-    "fr": "L’activité visible dans le dépôt va du 10 au 13 juillet 2012. Le développeur classe le projet sous 2013 dans sa rétrospective. Le dépôt contient des outils de création de paquets et d’installation. Le README décrit l’installation par chroot et le travail inachevé sur le serveur X. GitHub ne répertorie aucune version officielle. La disponibilité des liens d’installation historiques reste à vérifier."
+    "fr": "L’activité visible dans le dépôt va du 10 au 13 juillet 2012. Le développeur classe le projet sous 2013 dans sa rétrospective. Le dépôt contient des outils de création de paquets et d’installation. Le README décrit l’installation par chroot et le travail inachevé sur le serveur X. GitHub ne répertorie aucune version officielle. La disponibilité des liens d’installation historiques reste à vérifier.",
+    "de": "Die verfügbaren Unterlagen stammen etwa aus den Jahren 2012–2013. Die früheste und letzte sichtbare Aktivität im Repository datieren auf den 10. und 13. Juli 2012. Siekierka ordnet das Projekt rückblickend 2013 zu. Daraus ergeben sich weder ein späterer Commit noch ein Einstellungsdatum. Das Repository enthält Paketierungs- und Installationswerkzeuge. Die README beschreibt eine chroot-Installation und bezeichnet die Unterstützung für X-Server ohne kdrive als unfertig. Auf GitHub sind keine offiziellen Releases gelistet. Die Links zum chroot-Archiv und Installer sind als historische Verweise mit ungeklärter Verfügbarkeit erhalten."
   }
 }

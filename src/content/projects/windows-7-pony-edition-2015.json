@@ -9,7 +9,8 @@
     "zh-TW": "Crash King 為 TeamOS 製作的英文 x64 Windows 7 SP1 自訂安裝映像。《彩虹小馬》主題涵蓋安裝程式、登入畫面和桌面。",
     "ja": "Crash KingがTeamOS向けに作成した英語版x64 Windows 7 SP1の改変インストールイメージ。セットアップ、ログイン、デスクトップが『マイリトルポニー』仕様です。",
     "es": "Imagen de instalación de Windows 7 SP1 x64 en inglés, personalizada por Crash King para TeamOS. La temática de My Little Pony abarca la instalación, el inicio de sesión y el escritorio.",
-    "fr": "Image d’installation personnalisée de Windows 7 SP1 x64 en anglais, créée par Crash King pour TeamOS. Le thème My Little Pony couvre l’installation, la connexion et le bureau."
+    "fr": "Image d’installation personnalisée de Windows 7 SP1 x64 en anglais, créée par Crash King pour TeamOS. Le thème My Little Pony couvre l’installation, la connexion et le bureau.",
+    "de": "Ein englischsprachiges Installationsabbild für Windows 7 SP1 x64, das Crash King für TeamOS angepasst hat. Die My-Little-Pony-Gestaltung umfasst Setup, Anmeldung und Desktop."
   },
   "localizedHistory": {
     "en": "The secondary archive CrustyWindows gives May 10, 2015 as the release date and reports an ISO size of 6.5 GiB. It documents changes to setup, pre-OOBE, OOBE and login, plus a new default theme and wallpaper, 43 themes, new icons, interface changes and bundled software. It lists RT 7 Lite and WinToolkit as the tools used. The original TeamOS download and an author profile remain unverified.",
@@ -17,7 +18,8 @@
     "zh-TW": "二手檔案 CrustyWindows 將發布日期記為 2015 年 5 月 10 日，報告 ISO 約為 6.5 GiB。檔案記錄了安裝、首次開機設定前與設定期間（pre-OOBE 和 OOBE）及登入畫面的修改，以及新預設主題與桌布、43 套主題、新圖示、介面改動和隨附軟體。列出的製作工具為 RT 7 Lite 和 WinToolkit。TeamOS 原始下載連結及作者個人頁面仍未查證。",
     "ja": "二次資料のCrustyWindowsでは、公開日は2015年5月10日、ISOの容量は6.5 GiBとされています。セットアップ、pre-OOBE、OOBE、ログイン画面のほか、既定のテーマと壁紙、43種類のテーマ、新しいアイコン、変更されたUI、同梱ソフトが記録されています。使用ツールはRT 7 LiteとWinToolkitです。TeamOSの元のダウンロード先と作者のプロフィールは未確認です。",
     "es": "El archivo secundario CrustyWindows sitúa el lanzamiento el 10 de mayo de 2015 e indica un tamaño de 6.5 GiB para la ISO. Documenta cambios en la instalación, pre-OOBE, OOBE e inicio de sesión, un nuevo tema y fondo predeterminados, 43 temas, nuevos iconos, cambios de interfaz y software incluido. Cita RT 7 Lite y WinToolkit como herramientas de creación. La descarga original de TeamOS y el perfil del autor siguen sin verificarse.",
-    "fr": "L’archive secondaire CrustyWindows date la sortie du 10 mai 2015 et indique une taille d’ISO de 6.5 GiB. Elle décrit les changements apportés à l’installation, au pré-OOBE, à l’OOBE et à la connexion, ainsi qu’un nouveau thème et fond d’écran par défaut, 43 thèmes, de nouvelles icônes, une interface remaniée et des logiciels intégrés. Elle cite RT 7 Lite et WinToolkit comme outils de création. Le téléchargement TeamOS d’origine et le profil de l’auteur restent à vérifier."
+    "fr": "L’archive secondaire CrustyWindows date la sortie du 10 mai 2015 et indique une taille d’ISO de 6.5 GiB. Elle décrit les changements apportés à l’installation, au pré-OOBE, à l’OOBE et à la connexion, ainsi qu’un nouveau thème et fond d’écran par défaut, 43 thèmes, de nouvelles icônes, une interface remaniée et des logiciels intégrés. Elle cite RT 7 Lite et WinToolkit comme outils de création. Le téléchargement TeamOS d’origine et le profil de l’auteur restent à vérifier.",
+    "de": "Das Sekundärarchiv CrustyWindows nennt den 10. Mai 2015 als Veröffentlichungsdatum und 6,5 GiB als ISO-Größe. Es beschreibt Änderungen an Setup, pre-OOBE, OOBE und Anmeldung sowie ein neues Standardthema und Hintergrundbild, 43 Themen, neue Symbole, Änderungen an der Oberfläche und mitgelieferte Software. Als Werkzeuge nennt es RT 7 Lite und WinToolkit. Der ursprüngliche TeamOS-Download und ein Profil des Autors bleiben unbestätigt."
   },
   "evidence": [
     {

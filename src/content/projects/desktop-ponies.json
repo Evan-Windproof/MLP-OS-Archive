@@ -4,7 +4,8 @@
   "category": "desktop-customization",
   "originalLanguage": "en",
   "description": {
-    "en": "A desktop customization application that places animated My Little Pony characters on the desktop. The .NET project documents support for Windows, macOS, and Linux."
+    "en": "A desktop customization application that places animated My Little Pony characters on the desktop. The .NET project documents support for Windows, macOS, and Linux.",
+    "de": "Eine Desktop-Anwendung, die animierte Figuren aus My Little Pony auf dem Desktop anzeigt. Das .NET-Projekt dokumentiert Unterstützung für Windows, macOS und Linux."
   },
   "developer": "Desktop Ponies team",
   "developmentStatus": "unknown",
@@ -64,5 +65,8 @@
     }
   ],
   "developerIsGroup": true,
-  "platform": "Windows / macOS / Linux"
+  "platform": "Windows / macOS / Linux",
+  "localizedHistory": {
+    "de": "SourceForge dokumentiert 2012 einen frühen Windows-Build. Das spätere, von RoosterDragon betreute Repository beschreibt die plattformübergreifende Unterstützung. Dieser Eintrag behandelt die Desktop-Anwendung. Die Browser- und Linux-Neuimplementierungen werden separat gepflegt."
+  }
 }

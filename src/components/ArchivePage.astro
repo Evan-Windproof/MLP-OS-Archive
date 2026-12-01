@@ -92,7 +92,7 @@ const introductions = {
             </ul>
             <p>{t('eligibilitySummary')}</p>
             <p>{t('copyrightSummary')}</p>
-            <a class="text-link" href={`${repositoryUrl}/blob/main/docs/INCLUSION_POLICY.md`} hreflang="en">
+            <a class="text-link" href={`${repositoryUrl}/blob/main/docs/INCLUSION_POLICY${locale === 'de' ? '.de' : ''}.md`} hreflang={locale === 'de' ? 'de' : 'en'}>
               {t('policyLink')}
             </a>
           </section>
@@ -107,7 +107,7 @@ const introductions = {
             <section class="feature-panel">
               <h2>{t('pullRequestTitle')}</h2>
               <p>{t('pullRequestBody')}</p>
-              <a class="button button-secondary" href={`${repositoryUrl}/blob/main/docs/PROJECT_SUBMISSION_GUIDE.md`} hreflang="en">
+              <a class="button button-secondary" href={`${repositoryUrl}/blob/main/docs/PROJECT_SUBMISSION_GUIDE${locale === 'de' ? '.de' : ''}.md`} hreflang={locale === 'de' ? 'de' : 'en'}>
                 {t('pullRequestLink')}
               </a>
             </section>

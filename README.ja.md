@@ -1,6 +1,6 @@
 # MLP OS Archive
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
 ## マイリトルポニー（My Little Pony）テーマの OS 一覧と歴史アーカイブ
 
@@ -180,6 +180,7 @@ Crash King が TeamOS 向けにカスタマイズした英語版 x64 Windows 7 S
 | 日本語 | `ja` | `/ja/` |
 | Español | `es` | `/es/` |
 | Français | `fr` | `/fr/` |
+| Deutsch | `de` | `/de/` |
 
 各言語にホーム、カタログ、歴史、貢献、概要ページがあります。翻訳がない場合は英語を使用します。
 

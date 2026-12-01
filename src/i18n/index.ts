@@ -5,6 +5,7 @@ import zhTW from './locales/zh-TW.json';
 import ja from './locales/ja.json';
 import es from './locales/es.json';
 import fr from './locales/fr.json';
+import de from './locales/de.json';
 
 export const languages = {
   en: 'English',
@@ -13,6 +14,7 @@ export const languages = {
   ja: '日本語',
   es: 'Español',
   fr: 'Français',
+  de: 'Deutsch',
 } as const;
 
 export type Locale = keyof typeof languages;
@@ -35,6 +37,7 @@ const messages = {
   ja,
   es,
   fr,
+  de,
 } satisfies Record<Locale, Messages>;
 
 export function translate(locale: Locale) {

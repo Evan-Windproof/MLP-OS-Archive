@@ -1,6 +1,6 @@
 # MLP OS Archive
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
 ## 彩虹小馬主題作業系統列表與歷史資料庫
 
@@ -180,6 +180,7 @@ Crash King 為 TeamOS 自訂的英文 x64 Windows 7 SP1 安裝映像檔，MLP �
 | 日本語 | `ja` | `/ja/` |
 | Español | `es` | `/es/` |
 | Français | `fr` | `/fr/` |
+| Deutsch | `de` | `/de/` |
 
 各語言均有首頁、目錄、歷史、貢獻及關於頁面。缺少譯文時使用英文。
 

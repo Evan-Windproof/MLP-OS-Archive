@@ -4,7 +4,8 @@
   "category": "linux-distribution",
   "originalLanguage": "en",
   "description": {
-    "en": "An Arch Linux distribution with a customized KDE Plasma 6 desktop, graphical system utilities, and themes inspired by My Little Pony and Equestria Girls."
+    "en": "An Arch Linux distribution with a customized KDE Plasma 6 desktop, graphical system utilities, and themes inspired by My Little Pony and Equestria Girls.",
+    "de": "Eine Arch-Linux-Distribution mit angepasstem KDE-Plasma-6-Desktop, grafischen Systemwerkzeugen und Themen nach My Little Pony und Equestria Girls."
   },
   "developer": "Lucia7Lunadottir (lucia7lokidottr on SourceForge)",
   "developmentStatus": "active",
@@ -164,5 +165,8 @@
     }
   ],
   "developerUrl": "https://github.com/Lucia7Lunadottir",
-  "platform": "Linux / KDE Plasma 6"
+  "platform": "Linux / KDE Plasma 6",
+  "localizedHistory": {
+    "de": "Die Projektseite beschreibt ein Einzelprojekt. Das dort verlinkte Repository enthält Pakete und Material zum Installationsprogramm. Das November-ISO ist das neueste Abbild im für diesen Eintrag geprüften SourceForge-Dateiverzeichnis."
+  }
 }

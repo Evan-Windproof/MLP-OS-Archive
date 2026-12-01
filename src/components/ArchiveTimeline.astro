@@ -1,6 +1,6 @@
 ---
 import { historicalEvents } from '../data/project-records';
-import { formatArchiveDate } from '../i18n/archive';
+import { archiveSourceText, formatArchiveDate } from '../i18n/archive';
 import { translate, type Locale } from '../i18n';
 import { projectPath } from '../i18n/routes';
 import SourceLinks from './SourceLinks.astro';
@@ -25,18 +25,22 @@ const groups = [
     <Heading id={title}>{t(title)}</Heading>
     {events.length ? (
       <ol class="archive-timeline">
-        {events.map((event) => (
-          <li class="feature-panel">
-            <p>
-              {event.date && <><time datetime={event.date.value}>{formatArchiveDate(event.date, locale)}</time> · </>}
-              {t(`event-${event.category}`)}
-            </p>
-            <EventHeading lang={event.language}>{event.title}</EventHeading>
-            <p lang={event.language}>{event.description}</p>
-            {!projectId && <p><a class="text-link" href={projectPath(locale, event.projectId)}>{event.projectName}</a></p>}
-            <SourceLinks {locale} urls={event.references} />
-          </li>
-        ))}
+        {events.map((event) => {
+          const title = archiveSourceText(event.title, locale, event.language);
+          const description = archiveSourceText(event.description, locale, event.language);
+          return (
+            <li class="feature-panel">
+              <p>
+                {event.date && <><time datetime={event.date.value}>{formatArchiveDate(event.date, locale)}</time> · </>}
+                {t(`event-${event.category}`)}
+              </p>
+              <EventHeading lang={title.language}>{title.text}</EventHeading>
+              <p lang={description.language}>{description.text}</p>
+              {!projectId && <p><a class="text-link" href={projectPath(locale, event.projectId)}>{event.projectName}</a></p>}
+              <SourceLinks {locale} urls={event.references} />
+            </li>
+          );
+        })}
       </ol>
     ) : <p>{t('timelineEmpty')}</p>}
   </section>

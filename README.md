@@ -1,6 +1,6 @@
 # MLP OS Archive
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
 ## My Little Pony-themed operating systems — list and archive
 
@@ -180,6 +180,7 @@ The catalog and History page are generated from reviewed, source-backed records.
 | 日本語 | `ja` | `/ja/` |
 | Español | `es` | `/es/` |
 | Français | `fr` | `/fr/` |
+| Deutsch | `de` | `/de/` |
 
 Each language has Home, Catalog, History, Contribute, and About pages. English is the fallback for missing copy.
 

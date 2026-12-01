@@ -1,7 +1,7 @@
 ---
 import type { Project } from '../data/projects';
 import { projects } from '../data/project-records';
-import { formatArchiveDate, localizedArchiveText, projectDescription } from '../i18n/archive';
+import { archiveSourceText, formatArchiveDate, localizedArchiveText, projectDescription } from '../i18n/archive';
 import { projectCategoryLabels, translate, type Locale } from '../i18n';
 import { categoryPath, pagePath, projectPath } from '../i18n/routes';
 import ArchiveTimeline from './ArchiveTimeline.astro';
@@ -96,7 +96,7 @@ const projectLinks = [
         <dt>{t(historicalDate.kind)}</dt>
         <dd><time datetime={historicalDate.date.value}>{formatArchiveDate(historicalDate.date, locale)}</time></dd>
       </>}
-      {technical.map(({ label, value }) => <><dt>{label}</dt><dd>{value ?? t('status-unknown')}</dd></>)}
+      {technical.map(({ label, value }) => <><dt>{label}</dt><dd>{value ? archiveSourceText(value, locale, project.originalLanguage).text : t('status-unknown')}</dd></>)}
     </dl>
   </section>
 
@@ -114,26 +114,29 @@ const projectLinks = [
     <h2>{t('projectReleases')}</h2>
     {project.releases?.length ? (
       <ul class="archive-items">
-        {project.releases.map((release) => (
-          <li>
-            <h3>{release.version}</h3>
-            <p>
-              {release.date ? <time datetime={release.date.value}>{formatArchiveDate(release.date, locale)}</time> : t('timelineUndated')}
-              {' · '}{t(`release-${release.type}`)}{' · '}{t(`availability-${release.availability}`)}
-            </p>
-            {release.notes && <p lang={project.originalLanguage}>{release.notes}</p>}
-            <dl class="archive-facts">
-              {release.fileName && <><dt>{t('releaseFile')}</dt><dd>{release.fileName}</dd></>}
-              {release.fileSizeBytes && <><dt>{t('releaseSize')}</dt><dd>{new Intl.NumberFormat(locale, { style: 'unit', unit: 'byte' }).format(release.fileSizeBytes)}</dd></>}
-              {release.sha256 && <><dt>SHA-256</dt><dd><code>{release.sha256}</code></dd></>}
-            </dl>
-            <ul class="record-links">
-              {release.originalDownloadUrl && <li><a href={release.originalDownloadUrl}>{t('originalDownload')}</a></li>}
-              {release.archivedDownloadUrl && <li><a href={release.archivedDownloadUrl}>{t('archivedDownload')}</a></li>}
-            </ul>
-            <SourceLinks {locale} urls={release.references} />
-          </li>
-        ))}
+        {project.releases.map((release) => {
+          const note = release.notes && archiveSourceText(release.notes, locale, project.originalLanguage);
+          return (
+            <li>
+              <h3>{release.version}</h3>
+              <p>
+                {release.date ? <time datetime={release.date.value}>{formatArchiveDate(release.date, locale)}</time> : t('timelineUndated')}
+                {' · '}{t(`release-${release.type}`)}{' · '}{t(`availability-${release.availability}`)}
+              </p>
+              {note && <p lang={note.language}>{note.text}</p>}
+              <dl class="archive-facts">
+                {release.fileName && <><dt>{t('releaseFile')}</dt><dd>{release.fileName}</dd></>}
+                {release.fileSizeBytes && <><dt>{t('releaseSize')}</dt><dd>{new Intl.NumberFormat(locale, { style: 'unit', unit: 'byte' }).format(release.fileSizeBytes)}</dd></>}
+                {release.sha256 && <><dt>SHA-256</dt><dd><code>{release.sha256}</code></dd></>}
+              </dl>
+              <ul class="record-links">
+                {release.originalDownloadUrl && <li><a href={release.originalDownloadUrl}>{t('originalDownload')}</a></li>}
+                {release.archivedDownloadUrl && <li><a href={release.archivedDownloadUrl}>{t('archivedDownload')}</a></li>}
+              </ul>
+              <SourceLinks {locale} urls={release.references} />
+            </li>
+          );
+        })}
       </ul>
     ) : <p>{project.downloadAvailability ? t(`download-${project.downloadAvailability}`) : t('archiveEmpty')}</p>}
   </section>
@@ -142,15 +145,18 @@ const projectLinks = [
     <h2>{t('projectReferences')}</h2>
     {evidence.length > 0 && (
       <ul class="archive-items">
-        {evidence.map(({ kind, url, note, language, accessUnconfirmed }) => (
-          <li>
-            {url
-              ? <a href={url}>{t(`evidence-${kind}`)} <small>({new URL(url).hostname})</small></a>
-              : <strong>{t(`evidence-${kind}`)}</strong>}
-            {accessUnconfirmed && <small> · {t('sourceAccessUnconfirmed')}</small>}
-            {note && <p lang={language ?? project.originalLanguage}>{note}</p>}
-          </li>
-        ))}
+        {evidence.map(({ kind, url, note, language, accessUnconfirmed }) => {
+          const localized = note && archiveSourceText(note, locale, language ?? project.originalLanguage);
+          return (
+            <li>
+              {url
+                ? <a href={url}>{t(`evidence-${kind}`)} <small>({new URL(url).hostname})</small></a>
+                : <strong>{t(`evidence-${kind}`)}</strong>}
+              {accessUnconfirmed && <small> · {t('sourceAccessUnconfirmed')}</small>}
+              {localized && <p lang={localized.language}>{localized.text}</p>}
+            </li>
+          );
+        })}
       </ul>
     )}
     {remainingReferences.length > 0 && <SourceLinks {locale} urls={remainingReferences} />}

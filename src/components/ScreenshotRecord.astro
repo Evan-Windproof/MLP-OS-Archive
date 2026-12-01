@@ -1,7 +1,7 @@
 ---
 import type { Project } from '../data/projects';
 import { translate, type Locale } from '../i18n';
-import { formatArchiveDate, localizedArchiveText } from '../i18n/archive';
+import { archiveSourceText, formatArchiveDate, localizedArchiveText } from '../i18n/archive';
 
 interface Props {
   item: NonNullable<Project['screenshots']>[number];
@@ -11,10 +11,14 @@ interface Props {
 
 const { item, locale, originalLanguage } = Astro.props;
 const t = translate(locale);
-const caption = localizedArchiveText(item.captions ?? {}, locale, originalLanguage) ?? {
-  text: item.alt ?? t('projectScreenshot'),
-  language: item.alt ? item.language ?? originalLanguage : locale,
-};
+const language = item.language ?? originalLanguage;
+const originalCaption = localizedArchiveText(item.captions ?? {}, locale, originalLanguage);
+const alt = item.alt && archiveSourceText(item.alt, locale, language);
+const caption = originalCaption
+  ? archiveSourceText(originalCaption.text, locale, originalCaption.language)
+  : alt || { text: t('projectScreenshot'), language: locale };
+const description = item.description && archiveSourceText(item.description, locale, language);
+const credit = archiveSourceText(item.credit, locale, language);
 const Heading = item.embed ? 'h3' : 'h4';
 const originalLinkLabel = t(item.embedUnavailable === 'page-only' ? 'projectSource' : 'screenshotOpen');
 ---
@@ -26,15 +30,15 @@ const originalLinkLabel = t(item.embedUnavailable === 'page-only' ? 'projectSour
         aria-label={`${t('screenshotOpen')} · ${caption.text}`}>
         <img src={item.url} width={item.imageSize?.width} height={item.imageSize?.height}
           loading="lazy" decoding="async" referrerpolicy="no-referrer"
-          alt={item.alt ?? caption.text} lang={item.alt ? item.language ?? originalLanguage : caption.language} />
+          alt={(alt || caption).text} lang={(alt || caption).language} />
       </a>
       <p data-image-error role="status" hidden>{t('screenshotLoadError')}</p>
     </>
   )}
   <Heading lang={caption.language}>{caption.text}</Heading>
   {!item.embed && item.embedUnavailable && <p>{t(`screenshot-${item.embedUnavailable}`)}</p>}
-  {item.description && <p lang={item.language ?? originalLanguage}>{item.description}</p>}
-  <p>{t('screenshotCredit')} {item.credit}</p>
+  {description && <p lang={description.language}>{description.text}</p>}
+  <p>{t('screenshotCredit')} <span lang={credit.language}>{credit.text}</span></p>
   {item.license && <p>{t('projectLicense')} {item.license}</p>}
   {item.capturedAt && <p><time datetime={item.capturedAt.value}>{formatArchiveDate(item.capturedAt, locale)}</time></p>}
   <ul class="record-links">

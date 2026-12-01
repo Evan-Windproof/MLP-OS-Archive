@@ -2,6 +2,8 @@
 
 MLP OS Archive is an independent, non-commercial fan archive for MLP-related operating systems, Linux distributions, and desktop themes or customizations. Historical, discontinued, unfinished, and experimental third-party projects may qualify.
 
+[Deutscher Leitfaden zur Mitwirkung](../docs/PROJECT_SUBMISSION_GUIDE.de.md)
+
 **Read the [Project Inclusion Policy](../docs/INCLUSION_POLICY.md) before contributing.** It is the authoritative source for scope, MLP relevance, development requirements, evidence, duplicates, copyright, and review states.
 
 - To suggest a project, open the [issue form chooser](https://github.com/Evan-Windproof/MLP-OS-Archive/issues/new/choose) and choose your language. A project name, category, short description, and at least one public source URL are required to begin review.

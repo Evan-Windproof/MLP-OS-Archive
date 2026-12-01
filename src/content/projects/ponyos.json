@@ -4,7 +4,8 @@
   "category": "independent-os",
   "originalLanguage": "en",
   "description": {
-    "en": "K. Lange’s pony-themed hobby variant of ToaruOS. It uses the ToaruOS kernel and userland lineage instead of a Linux distribution base."
+    "en": "K. Lange’s pony-themed hobby variant of ToaruOS. It uses the ToaruOS kernel and userland lineage instead of a Linux distribution base.",
+    "de": "K. Langes Pony-Hobbyvariante von ToaruOS. Kernel und Userland gehen auf ToaruOS zurück."
   },
   "developer": "K. Lange (klange)",
   "developmentStatus": "unknown",
@@ -69,5 +70,8 @@
     }
   ],
   "developerUrl": "https://github.com/klange",
-  "platform": "x86-64 / AArch64"
+  "platform": "x86-64 / AArch64",
+  "localizedHistory": {
+    "de": "Das Forum zeigt für die ursprüngliche Ankündigung in seiner Zeitzone den 31. März 2013. Der Autor hatte die Veröffentlichung zum 1. April nach UTC geplant. Daher nennt die Zeitleiste nur das Jahr. Wie das Projekt derzeit gepflegt wird, ist nicht dokumentiert."
+  }
 }

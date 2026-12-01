@@ -1,0 +1,102 @@
+name: "Projekt einreichen"
+description: "Schlage ein Projekt rund um My Little Pony für das Archiv vor."
+body:
+  - type: markdown
+    attributes:
+      value: "Historische, eingestellte, unfertige und experimentelle Projekte sind willkommen. Du kannst in der Originalsprache schreiben und optionale Felder bei unklaren Angaben freilassen. Issues sind öffentlich. Teile nur Material, das du öffentlich weitergeben darfst. Für Korrekturen oder neue historische Belege gib den Namen des vorhandenen Projekts an und beschreibe die gewünschte Änderung."
+  - type: markdown
+    attributes:
+      value: "Vollständige Aufnahmerichtlinie: https://github.com/Evan-Windproof/MLP-OS-Archive/blob/main/docs/INCLUSION_POLICY.de.md\n\nAufnahme: Das Betriebssystem oder die Desktop-Anpassung muss wesentliche MLP-Elemente enthalten. Ein Hintergrundbild oder ein MLP-Name allein reicht nicht. Historische Projekte Dritter dürfen unfertig oder eingestellt sein. Eigene Betriebssystemprojekte müssen konkrete Entwicklungsarbeit vorweisen. Desktop-Themenpakete können eigenständig aufgenommen werden.\n\nBelege: Gib nachvollziehbare öffentliche Quellen an und prüfe, ob das Projekt bereits oder unter anderem Namen erfasst ist. Lass unklare Angaben offen.\n\nUrheberrecht: Dies ist ein inoffizielles, nicht kommerzielles Fanarchiv. Nenne die Urheber. Lade Dateien, Screenshots, Bilder, ISO-Abbilder und Themenpakete Dritter nur hoch oder verbreite sie weiter, wenn die Lizenz oder eine ausdrückliche Erlaubnis das gestattet."
+  - type: input
+    id: name
+    attributes:
+      label: "Projektname"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Projektkategorie"
+      options:
+        - "Unabhängige Betriebssysteme"
+        - "Linux-Distributionen"
+        - "Betriebssystem-Themen und Anpassungen"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Kurze Projektbeschreibung"
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: "Quell- oder Referenz-URLs"
+      description: "Gib mindestens eine öffentliche HTTP- oder HTTPS-Adresse an. Archivierte Seiten, Veröffentlichungen und zeitgenössische Dokumente sind willkommen."
+    validations:
+      required: true
+  - type: input
+    id: aliases
+    attributes:
+      label: "Weitere Namen"
+  - type: input
+    id: developer
+    attributes:
+      label: "Entwickler oder Team"
+  - type: input
+    id: developmentYear
+    attributes:
+      label: "Jahr des Entwicklungsbeginns"
+  - type: input
+    id: lastUpdated
+    attributes:
+      label: "Letzte bekannte Aktualisierung"
+  - type: input
+    id: baseSystem
+    attributes:
+      label: "Basisbetriebssystem"
+  - type: input
+    id: kernel
+    attributes:
+      label: "Angaben zum Kernel"
+  - type: input
+    id: sourceCodeUrl
+    attributes:
+      label: "GitHub- oder GitLab-Repository"
+  - type: input
+    id: officialWebsite
+    attributes:
+      label: "Offizielle Website"
+  - type: textarea
+    id: downloadUrl
+    attributes:
+      label: "Downloadlinks"
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Historische Screenshots"
+      description: "Gib Bild- oder Quell-URLs, Urheber und bekannte Nutzungsbedingungen an."
+  - type: textarea
+    id: documentation
+    attributes:
+      label: "Dokumentation"
+  - type: input
+    id: license
+    attributes:
+      label: "Lizenz"
+  - type: dropdown
+    id: developmentStatus
+    attributes:
+      label: "Entwicklungsstatus"
+      options:
+        - "Aktiv"
+        - "In Wartung"
+        - "Eingestellt"
+        - "Archiviert"
+        - "Experimentell"
+        - "Unbekannt"
+  - type: textarea
+    id: historicalNotes
+    attributes:
+      label: "Weitere historische Angaben"

@@ -1,4 +1,5 @@
 import type { ArchiveDate, Project } from '../data/projects';
+import deArchive from './locales/de-archive.json';
 import { translate, type Locale } from './index';
 
 export function localizedArchiveText(values: Record<string, string>, locale: Locale, originalLanguage: string) {
@@ -8,6 +9,14 @@ export function localizedArchiveText(values: Record<string, string>, locale: Loc
 
 export function projectDescription(project: Project, locale: Locale) {
   return localizedArchiveText(project.description, locale, project.originalLanguage)!;
+}
+
+// Preserve archival wording and its language when no translation is available.
+export function archiveSourceText(text: string, locale: Locale, language: string) {
+  const translations: Record<string, string> = deArchive;
+  return locale === 'de' && Object.hasOwn(translations, text)
+    ? { text: translations[text], language: 'de' }
+    : { text, language };
 }
 
 export function formatArchiveDate(date: ArchiveDate, locale: Locale) {

@@ -31,7 +31,7 @@ const alternates = publicRoutes.filter((route) =>
   route.page === (notFound ? 'home' : page) && route.project?.id === project?.id && route.category === category);
 const navCurrent = (item: Page) => item === page ? (project || category ? 'location' : 'page') : undefined;
 const openGraphLocales = {
-  en: 'en_US', 'zh-CN': 'zh_CN', 'zh-TW': 'zh_TW', ja: 'ja_JP', es: 'es_ES', fr: 'fr_FR',
+  en: 'en_US', 'zh-CN': 'zh_CN', 'zh-TW': 'zh_TW', ja: 'ja_JP', es: 'es_ES', fr: 'fr_FR', de: 'de_DE',
 } satisfies Record<Locale, string>;
 ---
 
