@@ -80,7 +80,7 @@ La vérification de l’archive évalue les preuves relatives à l’identité e
 
 **1. [DashLinux](https://mlpos.evanwindproof.top/fr/catalog/dashlinux/)**
 
-Distribution Linux historique sur le thème de My Little Pony, centrée sur Rainbow Dash. La communauté a documenté DashLinux 1.4. Son auteur, sa distribution de base, sa licence et son historique de publication restent inconnus.
+Distribution historique vérifiée sur le thème de My Little Pony, basée sur Debian et axée sur la légèreté et la rapidité. Les sources officielles documentent E17, GRUB personnalisé, ponysay, les branches x86/i386 et AMD64, ainsi que l’annonce de la version 1.4 le 11 juin 2014. L’ISO d’origine n’a pas été retrouvée et le système n’a pas été testé.
 
 **2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 
