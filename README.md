@@ -2,70 +2,44 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md)
 
+## My Little Pony-themed operating systems — list and archive
+
 My Little Pony Operating Systems Archive is an independent, non-commercial fan project dedicated primarily to discovering, documenting, and preserving My Little Pony (MLP)-related operating systems and Linux distributions.
 
-The archive separates its core operating-system collection from a supplementary collection:
+**Official website:** <https://mlpos.evanwindproof.top/>
 
-**Core collection — MLP-themed operating systems**
-- Independent operating systems
-- MLP-themed Linux distributions
+**Full archive catalog:** <https://mlpos.evanwindproof.top/catalog/>
 
-**Supplementary collection — Desktop Themes & Customizations**
-- Desktop themes, icon sets, Rainmeter skins, and other OS-integrated customizations related to MLP.
-- These entries are supplementary historical and cultural records. They are **not operating systems or Linux distributions** and are kept separate from the core operating-system collection.
+### Current collection
 
-Projects must contain substantive MLP elements in their actual system or desktop experience. Historical, discontinued, unfinished, and experimental third-party projects may qualify when their identity and relevance are supported by traceable evidence. A submitter's own OS project must have actual development work; a plan alone is not enough. A standard Linux distribution with only an MLP wallpaper or superficial changes does not qualify as a distinct distribution.
+| Category | Project records |
+| --- | ---: |
+| Independent operating-system projects | 4 |
+| MLP-themed Linux distributions | 6 |
+| **Total core operating-system collection** | **10** |
+| Supplementary desktop themes and customizations | 10 |
 
-Read the [Project Inclusion Policy](docs/INCLUSION_POLICY.md) for the complete eligibility, evidence, duplicate, copyright, and review rules. The [contribution guide](.github/CONTRIBUTING.md) explains how to submit through GitHub Issues or pull requests. Historical sources, release records, screenshots, and download provenance are documented in the [historical archive guide](docs/HISTORICAL_ARCHIVE_GUIDE.md).
+## Frequently asked questions
 
-## Languages and routes
+### What My Little Pony-themed operating systems exist?
 
-| Language | Locale | Home |
-| --- | --- | --- |
-| English | `en` | `/` |
-| 简体中文 | `zh-CN` | `/zh-CN/` |
-| 繁體中文 | `zh-TW` | `/zh-TW/` |
-| 日本語 | `ja` | `/ja/` |
-| Español | `es` | `/es/` |
-| Français | `fr` | `/fr/` |
+The archive maintains a categorized list of pony-themed operating-system projects, including hobby systems such as HoofTTY, PonyOS and PonyDOS, and Brony Linux distributions such as Equestria OS, GNU/Pony and Twibuntu. See the core collection below for all currently documented records.
 
-Each language has Home, Catalog, History, Contribute, and About pages. English is the fallback for missing copy.
+### How many My Little Pony-themed operating systems are there?
 
-## Local development
+There is no established worldwide total. MLP OS Archive currently documents 10 core project records: 4 independent operating-system projects and 6 Linux distribution projects. Some are historical, experimental or only partially verified. The 10 supplementary desktop customization records are excluded from this count.
 
-The site uses Astro static site generation, strict TypeScript, CSS, and npm. Use Node.js 24 LTS or a version supported by Astro and the package manifest.
+### Is there a website or database collecting MLP operating systems?
 
-```bash
-npm ci
-npm run dev
-npm run check
-npm run build
-npm run preview
-```
+Yes. MLP OS Archive is an independent, non-commercial historical archive and directory of My Little Pony-themed operating-system projects, with source references, development histories and verification information.
 
-## Production deployment
+### Where can I find a list of MLP-themed Linux distributions or alternatives to PonyOS?
 
-The production site is hosted at <https://mlpos.evanwindproof.top/>. The pull-request validation workflow checks and builds the site. Deploy using the existing authorized production workflow.
+Browse the [Linux distribution catalog](https://mlpos.evanwindproof.top/catalog/category/linux-distribution/) and the [independent OS catalog](https://mlpos.evanwindproof.top/catalog/category/independent-os/). These distinguish Linux-based systems from independent OS projects.
 
-## Repository structure
+### Can I find old releases, downloads and discontinued pony operating systems?
 
-```text
-docs/               Inclusion policy, submission guide, and historical research guidance
-.github/            Contribution instructions and localized issue forms
-public/             Static assets
-src/
-  components/       Page content and shared components
-  content/projects/ Reviewed project records as JSON
-  data/             Site constants, project validation, and record loading
-  i18n/             Locale registry, dictionaries, and localized routes
-  layouts/          Shared navigation, footer, and metadata
-  pages/            Prerendered pages, localized 404s, robots.txt, and sitemap.xml
-  styles/           Shared responsive styles
-```
-
-The catalog and History page are generated from reviewed, source-backed records. A GitHub Issue is a proposal, not an accepted record. Publication occurs after review, merge, build, and deployment.
-
-This is an unofficial, independently maintained fan project. It is not affiliated with, authorized, endorsed by, or sponsored by Hasbro or its subsidiaries. My Little Pony and related protected materials belong to their respective rights holders. See [LICENSE](LICENSE) for the repository license.
+The project pages record surviving original sources, release information and download links when available. Historical, unfinished and discontinued projects may qualify under the inclusion policy. An archive entry does not guarantee a working download or successful installation.
 
 ## Core collection: MLP-themed operating systems and Linux distributions (10)
 
@@ -77,13 +51,19 @@ This is the archive's primary collection. It includes independent operating syst
 
 A My Little Pony-inspired experimental x86-64 hobby operating system with a text-first shell, built on the Kernseed OS Phase 7 kernel foundation.
 
+[Archive record](https://mlpos.evanwindproof.top/catalog/hooftty/)
+
 **2. [PonyOS](https://ponyos.org)**
 
 [K. Lange](https://github.com/klange)’s pony-themed hobby variant of ToaruOS. It uses the ToaruOS kernel and userland lineage instead of a Linux distribution base.
 
+[Archive record](https://mlpos.evanwindproof.top/catalog/ponyos/)
+
 **3. [PonyDOS](https://ahti.space/git/offtopia/ponydos)**
 
 shikhin announced PonyDOS on OSDev on March 31, 2023. The kernel targets 80286-compatible CPUs and applications target the 8086. The repository documents booting a live floppy image in QEMU and describes no installation option. Its latest observed commit is dated May 11, 2023. The original screenshot files ponydos.png and ponydos-viewer.png remain listed in the repository.
+
+[Archive record](https://mlpos.evanwindproof.top/catalog/ponydos/)
 
 **4. BronyOS (P-DOS Prototype)** — **Verification status: Partially verified**
 
@@ -92,6 +72,8 @@ Sources support some claims. Other details remain uncertain.
 Archive verification evaluates evidence for the project’s identity and historical record. The status does not certify independent testing on physical hardware.
 
 [Sources and references](https://www.minecraftforum.net/forums/off-topic/computer-science-and-technology/482296-annoying-c-problem-been-trying-to-solve-this)
+
+[Archive record](https://mlpos.evanwindproof.top/catalog/bronyos/)
 
 ### Linux distributions (6)
 
@@ -163,6 +145,73 @@ A Windows Rainmeter skin featuring a Rainbow Dash calendar widget and a themed d
 
 An English-language x64 Windows 7 SP1 installation image customized by Crash King for TeamOS. The My Little Pony theming covers setup, login, and the desktop.
 
----
-
 **Collection summary:** 10 core operating-system and Linux distribution records, plus 10 supplementary desktop customization records. The supplementary collection expands the historical scope of the archive without changing its primary focus on operating systems.
+
+## Historical research, verification and contributions
+
+The archive separates its core operating-system collection from a supplementary collection:
+
+**Core collection — MLP-themed operating systems**
+- Independent operating systems
+- MLP-themed Linux distributions
+
+**Supplementary collection — Desktop Themes & Customizations**
+- Desktop themes, icon sets, Rainmeter skins, and other OS-integrated customizations related to MLP.
+- These entries are supplementary historical and cultural records. They are **not operating systems or Linux distributions** and are kept separate from the core operating-system collection.
+
+Projects must contain substantive MLP elements in their actual system or desktop experience. Historical, discontinued, unfinished, and experimental third-party projects may qualify when their identity and relevance are supported by traceable evidence. A submitter's own OS project must have actual development work; a plan alone is not enough. A standard Linux distribution with only an MLP wallpaper or superficial changes does not qualify as a distinct distribution.
+
+Read the [Project Inclusion Policy](docs/INCLUSION_POLICY.md) for the complete eligibility, evidence, duplicate, copyright, and review rules. The [contribution guide](.github/CONTRIBUTING.md) explains how to submit through GitHub Issues or pull requests. Historical sources, release records, screenshots, and download provenance are documented in the [historical archive guide](docs/HISTORICAL_ARCHIVE_GUIDE.md).
+
+The catalog and History page are generated from reviewed, source-backed records. A GitHub Issue is a proposal, not an accepted record. Publication occurs after review, merge, build, and deployment.
+
+## Languages and routes
+
+| Language | Locale | Home |
+| --- | --- | --- |
+| English | `en` | `/` |
+| 简体中文 | `zh-CN` | `/zh-CN/` |
+| 繁體中文 | `zh-TW` | `/zh-TW/` |
+| 日本語 | `ja` | `/ja/` |
+| Español | `es` | `/es/` |
+| Français | `fr` | `/fr/` |
+
+Each language has Home, Catalog, History, Contribute, and About pages. English is the fallback for missing copy.
+
+## Development documentation
+
+### Local development
+
+The site uses Astro static site generation, strict TypeScript, CSS, and npm. Use Node.js 24 LTS or a version supported by Astro and the package manifest.
+
+```bash
+npm ci
+npm run dev
+npm run check
+npm run build
+npm run preview
+```
+
+### Production deployment
+
+The production site is hosted at <https://mlpos.evanwindproof.top/>. The pull-request validation workflow checks and builds the site. Deploy using the existing authorized production workflow.
+
+### Repository structure
+
+```text
+docs/               Inclusion policy, submission guide, and historical research guidance
+.github/            Contribution instructions and localized issue forms
+public/             Static assets
+src/
+  components/       Page content and shared components
+  content/projects/ Reviewed project records as JSON
+  data/             Site constants, project validation, and record loading
+  i18n/             Locale registry, dictionaries, and localized routes
+  layouts/          Shared navigation, footer, and metadata
+  pages/            Prerendered pages, localized 404s, robots.txt, and sitemap.xml
+  styles/           Shared responsive styles
+```
+
+## License and disclaimer
+
+This is an unofficial, independently maintained fan project. It is not affiliated with, authorized, endorsed by, or sponsored by Hasbro or its subsidiaries. My Little Pony and related protected materials belong to their respective rights holders. See [LICENSE](LICENSE) for the repository license.
