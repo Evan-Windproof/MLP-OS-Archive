@@ -1,5 +1,7 @@
 # MLP OS Archive
 
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Français](README.fr.md)
+
 My Little Pony Operating Systems Archive is an independent, non-commercial fan project dedicated primarily to discovering, documenting, and preserving My Little Pony (MLP)-related operating systems and Linux distributions.
 
 The archive separates its core operating-system collection from a supplementary collection:
