@@ -1,20 +1,56 @@
 ---
-import { translate, type Locale } from '../i18n';
+import type { Locale } from '../i18n';
 
 interface Props {
   locale: Locale;
 }
 
-const t = translate(Astro.props.locale);
+const statements = [
+  { lang: 'zh-CN', text: '记住这些历史，才是最有意义的。' },
+  { lang: 'zh-TW', text: '記住這些歷史，才是最有意義的。' },
+  { lang: 'en', text: 'Remembering this history is what truly matters.' },
+  { lang: 'ja', text: 'この歴史を記憶に残すことこそ、本当に大切なことです。' },
+  { lang: 'es', text: 'Recordar esta historia es lo que realmente importa.' },
+  { lang: 'fr', text: 'Se souvenir de cette histoire, voilà ce qui compte vraiment.' },
+  { lang: 'de', text: 'Die Erinnerung an diese Geschichte ist das, was wirklich zählt.' },
+];
 ---
 
-<img
-  class="archive-art"
-  src="/evan-archive.webp"
-  srcset="/evan-archive-480.webp 480w, /evan-archive-880.webp 880w, /evan-archive.webp 1448w"
-  sizes="(max-width: 34rem) calc(100vw - 2rem), (max-width: 47rem) min(100vw - 3rem, 36rem), (max-width: 81rem) 50vw, 42rem"
-  width="1448"
-  height="1086"
-  alt={t('heroImageAlt')}
-  fetchpriority="high"
-/>
+<div class="archive-art archive-statement">
+  {statements.map(({ lang, text }) => (
+    <p lang={lang}>{text}</p>
+  ))}
+  <span class="statement-signature" lang="en">MLP OS Archive</span>
+</div>
+
+<style>
+  .archive-statement {
+    box-sizing: border-box;
+    min-width: 0;
+    display: grid;
+    align-content: center;
+    gap: clamp(.8rem, 1.5vw, 1.3rem);
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    min-height: clamp(22rem, 34vw, 30rem);
+    border: 1px solid var(--line);
+    text-align: center;
+    background: linear-gradient(145deg, #302341, #21192f);
+    color: #efe2ff;
+  }
+  .archive-statement p {
+    margin: 0;
+    max-width: none;
+    font-size: clamp(1rem, 1.6vw, 1.35rem);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  .statement-signature {
+    display: block;
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+    margin-top: .4rem;
+    font-size: .8rem;
+    letter-spacing: .12em;
+    color: #c9b6df;
+  }
+</style>
