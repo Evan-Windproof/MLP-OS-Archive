@@ -48,6 +48,32 @@
       "date": {
         "precision": "month",
         "value": "2012-05"
+      },
+      "translations": {
+        "ja": {
+          "title": "Desktop Ponies の初期テスト版",
+          "description": "プロジェクトの SourceForge ファイル一覧には、2012年5月の Windows 向けテスト版 1.42 TEST 1 が掲載されています。"
+        },
+        "fr": {
+          "title": "Première version de test de Desktop Ponies",
+          "description": "L’index des fichiers du projet sur SourceForge répertorie la version de test Windows 1.42 TEST 1 en mai 2012."
+        },
+        "es": {
+          "title": "Primera versión de prueba de Desktop Ponies",
+          "description": "El índice de archivos del proyecto en SourceForge recoge la versión de prueba para Windows 1.42 TEST 1 en mayo de 2012."
+        },
+        "zh-CN": {
+          "title": "Desktop Ponies 的早期测试版本",
+          "description": "项目的 SourceForge 文件索引在 2012 年 5 月列出了 Windows 测试版本 1.42 TEST 1。"
+        },
+        "zh-TW": {
+          "title": "Desktop Ponies 的早期測試版本",
+          "description": "專案的 SourceForge 檔案索引在 2012 年 5 月列出了 Windows 測試版本 1.42 TEST 1。"
+        },
+        "de": {
+          "title": "Früher Test-Build von Desktop Ponies",
+          "description": "Das SourceForge-Dateiverzeichnis des Projekts führt den Windows-Test-Build 1.42 TEST 1 im Mai 2012 auf."
+        }
       }
     },
     {
@@ -61,6 +87,32 @@
       "date": {
         "precision": "day",
         "value": "2025-03-22"
+      },
+      "translations": {
+        "ja": {
+          "title": "Desktop Ponies 1.69",
+          "description": "プロジェクトの GitHub リポジトリで 1.69 の ZIP パッケージが公開されました。"
+        },
+        "fr": {
+          "title": "Desktop Ponies 1.69",
+          "description": "Le projet a publié le paquet ZIP de la version 1.69 dans son dépôt GitHub."
+        },
+        "es": {
+          "title": "Desktop Ponies 1.69",
+          "description": "El proyecto publicó el paquete ZIP de la versión 1.69 en su repositorio de GitHub."
+        },
+        "zh-CN": {
+          "title": "Desktop Ponies 1.69",
+          "description": "项目在 GitHub 仓库发布了 1.69 的 ZIP 压缩包。"
+        },
+        "zh-TW": {
+          "title": "Desktop Ponies 1.69",
+          "description": "專案在 GitHub 儲存庫發布了 1.69 的 ZIP 壓縮檔。"
+        },
+        "de": {
+          "title": "Desktop Ponies 1.69",
+          "description": "Das GitHub-Repository des Projekts veröffentlichte das ZIP-Paket 1.69."
+        }
       }
     }
   ],

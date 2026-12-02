@@ -65,7 +65,33 @@
       },
       "references": [
         "https://crustywindo.ws/Windows_7_Pony_Edition_2015"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "CrustyWindows が記録したリリース日",
+          "description": "二次資料である同アーカイブでは、この版の日付を2015年5月10日としています。"
+        },
+        "fr": {
+          "title": "Date de sortie indiquée par CrustyWindows",
+          "description": "Cette archive secondaire date l’édition du 10 mai 2015."
+        },
+        "es": {
+          "title": "Fecha de lanzamiento registrada por CrustyWindows",
+          "description": "Este archivo secundario fecha la edición el 10 de mayo de 2015."
+        },
+        "zh-CN": {
+          "title": "CrustyWindows 记载的发布日期",
+          "description": "这一二手档案将此版本的日期记为 2015 年 5 月 10 日。"
+        },
+        "zh-TW": {
+          "title": "CrustyWindows 記載的發布日期",
+          "description": "該二手檔案將此版本的日期記為 2015 年 5 月 10 日。"
+        },
+        "de": {
+          "title": "Von CrustyWindows genanntes Veröffentlichungsdatum",
+          "description": "Das Sekundärarchiv datiert diese Ausgabe auf den 10. Mai 2015."
+        }
+      }
     }
   ]
 }

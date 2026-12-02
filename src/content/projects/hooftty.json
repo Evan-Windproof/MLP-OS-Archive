@@ -89,6 +89,32 @@
       "date": {
         "precision": "day",
         "value": "2026-11-14"
+      },
+      "translations": {
+        "ja": {
+          "title": "first タグのリリース",
+          "description": "公開元は first タグのリリースページに ISO を掲載しています。"
+        },
+        "fr": {
+          "title": "Version portant le tag first",
+          "description": "L’éditeur répertorie une ISO sur la page de la version portant le tag first."
+        },
+        "es": {
+          "title": "Versión con la etiqueta first",
+          "description": "El editor incluye una ISO en la página de la versión etiquetada como first."
+        },
+        "zh-CN": {
+          "title": "标记为 first 的发行版",
+          "description": "发布者在标签为 first 的发行页面列出了一个 ISO。"
+        },
+        "zh-TW": {
+          "title": "標記為 first 的發行版",
+          "description": "發布者在標籤為 first 的發行頁面列出了一個 ISO。"
+        },
+        "de": {
+          "title": "Veröffentlichung mit dem Tag first",
+          "description": "Der Herausgeber führt ein ISO auf der Releaseseite mit dem Tag first auf."
+        }
       }
     },
     {
@@ -102,6 +128,32 @@
       "date": {
         "precision": "day",
         "value": "2026-11-18"
+      },
+      "translations": {
+        "ja": {
+          "title": "HoofTTY Beta 0.4.0",
+          "description": "リリースノートには端末操作の変更と表示モードの追加が記載されています。"
+        },
+        "fr": {
+          "title": "HoofTTY Beta 0.4.0",
+          "description": "Les notes de version décrivent des changements dans l’utilisation du terminal et des modes d’affichage supplémentaires."
+        },
+        "es": {
+          "title": "HoofTTY Beta 0.4.0",
+          "description": "Las notas de la versión describen cambios en el manejo de la terminal y nuevos modos de visualización."
+        },
+        "zh-CN": {
+          "title": "HoofTTY Beta 0.4.0",
+          "description": "发行说明介绍了终端交互更新和新增的显示模式。"
+        },
+        "zh-TW": {
+          "title": "HoofTTY Beta 0.4.0",
+          "description": "發行說明介紹了終端機操作更新與新增的顯示模式。"
+        },
+        "de": {
+          "title": "HoofTTY Beta 0.4.0",
+          "description": "Die Versionshinweise beschreiben Verbesserungen an der Terminalbedienung und zusätzliche Anzeigemodi."
+        }
       }
     }
   ],

@@ -113,6 +113,32 @@
       "date": {
         "precision": "year",
         "value": "2013"
+      },
+      "translations": {
+        "ja": {
+          "title": "PonyOS 初公開の告知",
+          "description": "K. Lange は OSDev フォーラムで PonyOS の初公開を発表し、QEMU で起動できるディスクイメージを案内しました。"
+        },
+        "fr": {
+          "title": "Annonce de la première version de PonyOS",
+          "description": "K. Lange a annoncé sur le forum OSDev la première version publique de PonyOS et indiqué où trouver une image disque amorçable avec QEMU."
+        },
+        "es": {
+          "title": "Anuncio de la primera versión de PonyOS",
+          "description": "K. Lange anunció la primera versión pública de PonyOS en el foro OSDev e indicó dónde obtener una imagen de disco que se podía arrancar con QEMU."
+        },
+        "zh-CN": {
+          "title": "PonyOS 首次发布公告",
+          "description": "K. Lange 在 OSDev 论坛宣布 PonyOS 首次公开发布，并提供了可用 QEMU 启动的磁盘镜像。"
+        },
+        "zh-TW": {
+          "title": "PonyOS 首次發布公告",
+          "description": "K. Lange 在 OSDev 論壇宣布 PonyOS 首次公開發布，並提供了可用 QEMU 開機的磁碟映像檔。"
+        },
+        "de": {
+          "title": "Erste Veröffentlichung von PonyOS angekündigt",
+          "description": "K. Lange kündigte die erste öffentliche Ausgabe von PonyOS im OSDev-Forum an und verlinkte ein in QEMU startfähiges Datenträgerabbild."
+        }
       }
     },
     {
@@ -126,6 +152,32 @@
       "date": {
         "precision": "day",
         "value": "2026-04-01"
+      },
+      "translations": {
+        "ja": {
+          "title": "PonyOS 9.0",
+          "description": "公開元は v9.0 をリリースし、AArch64 対応と NetSurf ブラウザーの移植について説明しました。"
+        },
+        "fr": {
+          "title": "PonyOS 9.0",
+          "description": "L’éditeur a publié la v9.0 et documenté la prise en charge d’AArch64 ainsi que le portage du navigateur NetSurf."
+        },
+        "es": {
+          "title": "PonyOS 9.0",
+          "description": "El editor publicó la v9.0 y documentó la compatibilidad con AArch64 y la adaptación del navegador NetSurf."
+        },
+        "zh-CN": {
+          "title": "PonyOS 9.0",
+          "description": "发布者推出了 v9.0，并说明了 AArch64 支持及 NetSurf 浏览器移植。"
+        },
+        "zh-TW": {
+          "title": "PonyOS 9.0",
+          "description": "發布者推出了 v9.0，並說明了 AArch64 支援及 NetSurf 瀏覽器移植。"
+        },
+        "de": {
+          "title": "PonyOS 9.0",
+          "description": "Der Herausgeber veröffentlichte v9.0 und dokumentierte AArch64-Unterstützung und eine Portierung des Browsers NetSurf."
+        }
       }
     }
   ],

@@ -53,11 +53,21 @@ const release = z.strictObject({
   references: z.array(webUrl).min(1),
 });
 
+const eventTranslation = z.strictObject({ title: text, description: text });
+
 const event = z.strictObject({
   category: z.enum(eventCategories),
   title: text,
   description: text,
   language: languageTag.optional(),
+  translations: z.strictObject({
+    'zh-CN': eventTranslation,
+    'zh-TW': eventTranslation,
+    ja: eventTranslation,
+    fr: eventTranslation,
+    es: eventTranslation,
+    de: eventTranslation,
+  }).optional(),
   date: date.optional(),
   references: z.array(webUrl).min(1),
 });

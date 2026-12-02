@@ -169,6 +169,32 @@
       "date": {
         "precision": "day",
         "value": "2026-05-26"
+      },
+      "translations": {
+        "ja": {
+          "title": "Equestria OS に関する公開記事",
+          "description": "ISO がまだダウンロードできなかった時期に、LinuxLinks が Arch Linux ベースであることと、カスタマイズされた KDE Plasma デスクトップを紹介しました。"
+        },
+        "fr": {
+          "title": "Article public sur Equestria OS",
+          "description": "LinuxLinks a présenté la base Arch Linux et le bureau KDE Plasma personnalisé alors que l’ISO n’était pas encore disponible au téléchargement."
+        },
+        "es": {
+          "title": "Artículo sobre Equestria OS",
+          "description": "LinuxLinks describió la base Arch Linux y el escritorio KDE Plasma personalizado cuando la ISO aún no estaba disponible para descargar."
+        },
+        "zh-CN": {
+          "title": "Equestria OS 的公开报道",
+          "description": "在 ISO 尚未开放下载时，LinuxLinks 介绍了其 Arch Linux 基础和定制 KDE Plasma 桌面。"
+        },
+        "zh-TW": {
+          "title": "Equestria OS 的公開報導",
+          "description": "在 ISO 尚未開放下載時，LinuxLinks 介紹了其 Arch Linux 基礎與自訂 KDE Plasma 桌面。"
+        },
+        "de": {
+          "title": "Öffentlicher Bericht über Equestria OS",
+          "description": "LinuxLinks beschrieb die Arch-Linux-Basis und den angepassten KDE-Plasma-Desktop, als der ISO-Download noch ausstand."
+        }
       }
     },
     {
@@ -181,6 +207,32 @@
       "date": {
         "precision": "day",
         "value": "2026-11-05"
+      },
+      "translations": {
+        "ja": {
+          "title": "2026年11月の ISO",
+          "description": "プロジェクトは 2026.11.05 の x86-64 ISO を公開し、インストーラー、ソフトウェアセンター、言語対応の変更点を記録しました。"
+        },
+        "fr": {
+          "title": "ISO de novembre 2026",
+          "description": "Le projet a publié l’ISO x86-64 2026.11.05 et documenté les changements apportés au programme d’installation, à la logithèque et à la prise en charge des langues."
+        },
+        "es": {
+          "title": "ISO de noviembre de 2026",
+          "description": "El proyecto publicó la ISO x86-64 2026.11.05 y documentó cambios en el instalador, el centro de software y la compatibilidad con distintos idiomas."
+        },
+        "zh-CN": {
+          "title": "2026 年 11 月 ISO",
+          "description": "项目发布了 2026.11.05 x86-64 ISO，并记录了安装器、软件中心和语言支持方面的变更。"
+        },
+        "zh-TW": {
+          "title": "2026 年 11 月 ISO",
+          "description": "專案發布了 2026.11.05 x86-64 ISO，並記錄了安裝程式、軟體中心與語言支援的變更。"
+        },
+        "de": {
+          "title": "ISO vom November 2026",
+          "description": "Das Projekt veröffentlichte das x86-64-ISO 2026.11.05 und dokumentierte Änderungen an Installer, Software Center und Sprachunterstützung."
+        }
       }
     }
   ],

@@ -391,6 +391,7 @@ img { display: block; max-width: 100%; }
 }
 .page-banner p { margin-top: .8rem; max-width: 67ch; font-size: clamp(1rem, 2vw, 1.16rem); }
 .page-content { display: grid; gap: 1.35rem; }
+.content-history { overflow-wrap: anywhere; }
 .catalog-empty {
   background: var(--lavender);
   border-inline-start: 4px solid var(--gold);

@@ -41,7 +41,33 @@
       },
       "references": [
         "https://www.equestriadaily.com/2012/04/nightly-roundup-295.html"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "Twili Linux に関するコミュニティの記事",
+          "description": "Equestria Daily は Twili Linux を開発中の Linux ディストリビューションとして紹介し、別名として「TwiLinux」を提案しました。"
+        },
+        "fr": {
+          "title": "Article de la communauté sur Twili Linux",
+          "description": "Equestria Daily a présenté Twili Linux comme une distribution Linux en cours de développement et suggéré « TwiLinux » comme autre nom possible."
+        },
+        "es": {
+          "title": "Artículo de la comunidad sobre Twili Linux",
+          "description": "Equestria Daily describió Twili Linux como una distribución de Linux que estaba en desarrollo y sugirió «TwiLinux» como nombre alternativo."
+        },
+        "zh-CN": {
+          "title": "社区对 Twili Linux 的报道",
+          "description": "Equestria Daily 介绍了正在开发的 Linux 发行版 Twili Linux，并建议将「TwiLinux」作为备选名称。"
+        },
+        "zh-TW": {
+          "title": "社群對 Twili Linux 的報導",
+          "description": "Equestria Daily 介紹了正在開發的 Linux 發行版 Twili Linux，並建議將「TwiLinux」作為備選名稱。"
+        },
+        "de": {
+          "title": "Community-Bericht über Twili Linux",
+          "description": "Equestria Daily beschrieb Twili Linux als Linux-Distribution in Entwicklung und schlug „TwiLinux“ als weiteren Namen vor."
+        }
+      }
     },
     {
       "category": "development-update",
@@ -54,7 +80,33 @@
       "references": [
         "https://github.com/asiekierka/twili",
         "https://github.com/asiekierka/twili/commit/2ac423a192ea5d5845237b316caf7dd04a6a8037"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "公開ソースリポジトリの作成",
+          "description": "リポジトリの作成日は7月10日です。確認できる最も古いコミットも同日です。"
+        },
+        "fr": {
+          "title": "Création du dépôt de code public",
+          "description": "Le dépôt date du 10 juillet. Le plus ancien commit visible date aussi de ce jour."
+        },
+        "es": {
+          "title": "Creación del repositorio público de código",
+          "description": "El repositorio data del 10 de julio. El commit más antiguo que se puede consultar es del mismo día."
+        },
+        "zh-CN": {
+          "title": "创建公开源码仓库",
+          "description": "仓库创建于 7 月 10 日。最早可见的提交也在同一天。"
+        },
+        "zh-TW": {
+          "title": "建立公開原始碼儲存庫",
+          "description": "儲存庫建立於 7 月 10 日。最早可見的提交也在同一天。"
+        },
+        "de": {
+          "title": "Öffentliches Quellcode-Repository angelegt",
+          "description": "Das Repository geht auf den 10. Juli zurück. Auch der früheste sichtbare Commit stammt von diesem Tag."
+        }
+      }
     },
     {
       "category": "development-update",
@@ -67,7 +119,33 @@
       "references": [
         "https://github.com/asiekierka/twili",
         "https://github.com/asiekierka/twili/commit/251be2a6206d05b814115159ef9c58a087629708"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "確認できる最後のリポジトリ更新",
+          "description": "確認できる最後のプッシュと公開ブランチの先端のコミットは、いずれも7月13日付です。"
+        },
+        "fr": {
+          "title": "Dernière mise à jour visible du dépôt",
+          "description": "Le dernier envoi de code visible et le commit en tête de la branche publique datent du 13 juillet."
+        },
+        "es": {
+          "title": "Última actualización visible del repositorio",
+          "description": "El último envío de código visible y el commit más reciente de la rama pública datan del 13 de julio."
+        },
+        "zh-CN": {
+          "title": "仓库最后一次可见更新",
+          "description": "最后一次可见的代码推送和公开分支的最新提交均记录于 7 月 13 日。"
+        },
+        "zh-TW": {
+          "title": "儲存庫最後一次可見更新",
+          "description": "最後一次可見的程式碼推送和公開分支的最新提交均記錄於 7 月 13 日。"
+        },
+        "de": {
+          "title": "Letzte sichtbare Aktualisierung des Repositorys",
+          "description": "Der letzte sichtbare Push und der jüngste Commit des öffentlichen Branchs datieren auf den 13. Juli."
+        }
+      }
     },
     {
       "category": "other",
@@ -79,7 +157,33 @@
       },
       "references": [
         "https://asie.pl/projects.html"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "開発者の回顧に記載された年",
+          "description": "Siekierka はプロジェクトの回顧で Twili Linux を2013年に分類し、初めての Linux From Scratch の試みだったと説明しています。この年は後年の回顧に基づくもので、リリース年を示すものではありません。"
+        },
+        "fr": {
+          "title": "Année indiquée dans la rétrospective du développeur",
+          "description": "Dans son historique des projets, Siekierka classe Twili Linux en 2013 et le décrit comme son premier essai avec Linux From Scratch. Cette année est issue d’un classement rétrospectif et ne constitue pas une date de sortie."
+        },
+        "es": {
+          "title": "Año indicado en la retrospectiva del desarrollador",
+          "description": "Siekierka sitúa Twili Linux en 2013 en su historial de proyectos y lo describe como su primer experimento con Linux From Scratch. Es una atribución retrospectiva y no una fecha de lanzamiento."
+        },
+        "zh-CN": {
+          "title": "开发者回顾中所列的年份",
+          "description": "Siekierka 在项目回顾中将 Twili Linux 归入 2013 年，并称其为自己首次尝试 Linux From Scratch。该年份来自事后回顾，尚不能据此确认发布日期。"
+        },
+        "zh-TW": {
+          "title": "開發者回顧所列的年份",
+          "description": "Siekierka 在專案回顧中將 Twili Linux 歸於 2013 年，並稱其為自己首次嘗試 Linux From Scratch。該年份來自事後回顧，尚不能據此確認發布日期。"
+        },
+        "de": {
+          "title": "Jahresangabe im Rückblick des Entwicklers",
+          "description": "Siekierka ordnet Twili Linux in seiner Projektrückschau dem Jahr 2013 zu und bezeichnet es als sein erstes Linux-From-Scratch-Experiment. Die rückblickende Jahresangabe belegt keinen Veröffentlichungstermin."
+        }
+      }
     }
   ],
   "references": [

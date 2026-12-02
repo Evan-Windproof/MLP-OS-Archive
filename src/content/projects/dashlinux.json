@@ -242,7 +242,33 @@
       "references": [
         "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
         "http://www.ncbronies.com/index.php/topic,1421.0.html"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "DashLinux 1.4 のレビューへのリンク",
+          "description": "2014年頃、Tech_Pony が r/mylittlelinux で NCBronies のレビューへのリンクを紹介しました。"
+        },
+        "fr": {
+          "title": "Lien vers un article sur DashLinux 1.4",
+          "description": "Vers 2014, Tech_Pony a partagé sur r/mylittlelinux un lien vers l’article de NCBronies."
+        },
+        "es": {
+          "title": "Enlace a una reseña de DashLinux 1.4",
+          "description": "Hacia 2014, Tech_Pony enlazó en r/mylittlelinux a la reseña de NCBronies."
+        },
+        "zh-CN": {
+          "title": "DashLinux 1.4 评测链接",
+          "description": "约 2014 年，Tech_Pony 在 r/mylittlelinux 分享了 NCBronies 评测的链接。"
+        },
+        "zh-TW": {
+          "title": "DashLinux 1.4 評測連結",
+          "description": "約 2014 年，Tech_Pony 在 r/mylittlelinux 分享了 NCBronies 評測的連結。"
+        },
+        "de": {
+          "title": "Link zur Rezension von DashLinux 1.4",
+          "description": "Um 2014 verlinkte Tech_Pony die Rezension auf NCBronies in r/mylittlelinux."
+        }
+      }
     },
     {
       "date": {
@@ -255,7 +281,33 @@
       "references": [
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "0.4 のクローズドベータと ISO の開発",
+          "description": "クローズドベータは進行中と報告されましたが、ライブ ISO の作成は難航し、開発者の参加が呼びかけられました。"
+        },
+        "fr": {
+          "title": "Bêta fermée de la version 0.4 et développement de l’ISO",
+          "description": "La bêta fermée progressait, d’après le projet. La création de l’ISO live restait difficile et un appel à contribution a été lancé auprès des développeurs."
+        },
+        "es": {
+          "title": "Beta cerrada de la versión 0.4 y desarrollo de la ISO",
+          "description": "Se informó de que la beta cerrada avanzaba. Crear la ISO en vivo seguía siendo difícil y se invitó a colaborar a más desarrolladores."
+        },
+        "zh-CN": {
+          "title": "0.4 封闭测试与 ISO 开发",
+          "description": "据项目报告，封闭测试正在推进，但 Live ISO 仍难以构建，项目因此邀请开发者参与。"
+        },
+        "zh-TW": {
+          "title": "0.4 封閉測試與 ISO 開發",
+          "description": "據專案報告，封閉測試正在推進，但 Live ISO 仍難以建置，專案因此邀請開發者參與。"
+        },
+        "de": {
+          "title": "Geschlossene Beta 0.4 und ISO-Entwicklung",
+          "description": "Das Projekt meldete Fortschritte bei der geschlossenen Beta, Schwierigkeiten beim Bau eines Live-ISO und bat um Hilfe bei der Entwicklung."
+        }
+      }
     },
     {
       "date": {
@@ -268,7 +320,33 @@
       "references": [
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "初期 E17 版とポニー要素の統合",
+          "description": "プロジェクトは 0.3 Derpy Hooves を紹介し、E17、ponysay、ポニーをテーマにした GRUB、軽量カーネルの計画について説明しました。ロゴの作者は juju2143 と記載されています。"
+        },
+        "fr": {
+          "title": "Première édition E17 et intégration du thème des poneys",
+          "description": "Le projet a présenté 0.3 Derpy Hooves et décrit E17, ponysay, un GRUB sur le thème des poneys et un projet de noyau léger. Le logo est attribué à juju2143."
+        },
+        "es": {
+          "title": "Primera edición E17 e integración de elementos de ponis",
+          "description": "El proyecto presentó 0.3 Derpy Hooves y describió E17, ponysay, un GRUB tematizado y los planes para un núcleo ligero. El logotipo se atribuyó a juju2143."
+        },
+        "zh-CN": {
+          "title": "早期 E17 版本与小马元素整合",
+          "description": "项目展示了 0.3 Derpy Hooves，介绍了 E17、ponysay、小马主题 GRUB 与轻量内核计划，并注明标志由 juju2143 创作。"
+        },
+        "zh-TW": {
+          "title": "早期 E17 版本與小馬元素整合",
+          "description": "專案展示了 0.3 Derpy Hooves，介紹了 E17、ponysay、小馬主題 GRUB 與輕量核心計畫，並註明標誌由 juju2143 創作。"
+        },
+        "de": {
+          "title": "Frühe E17-Ausgabe und Pony-Integration",
+          "description": "Das Projekt zeigte 0.3 Derpy Hooves und beschrieb E17, ponysay, ein Pony-Design für GRUB und Pläne für einen schlanken Kernel. Das Logo stammte von juju2143."
+        }
+      }
     },
     {
       "date": {
@@ -280,7 +358,33 @@
       "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ミラーの 1.0 ディレクトリの更新",
+          "description": "保存された公式ミラーにはディレクトリの更新日が記載されています。この日がリリース日であることは、独立した資料では確認されていません。"
+        },
+        "fr": {
+          "title": "Modification du répertoire 1.0 sur le miroir",
+          "description": "La copie archivée du miroir officiel indique la date de modification du répertoire. Aucune source indépendante ne confirme une date de sortie correspondante."
+        },
+        "es": {
+          "title": "Modificación del directorio 1.0 en el espejo",
+          "description": "La copia archivada del espejo oficial indica la fecha de modificación del directorio. Ninguna fuente independiente confirma que fuera la fecha de lanzamiento."
+        },
+        "zh-CN": {
+          "title": "镜像站 1.0 目录修改",
+          "description": "官方镜像站的存档显示了目录修改日期，发布日期尚无独立证据证实。"
+        },
+        "zh-TW": {
+          "title": "鏡像站 1.0 目錄修改",
+          "description": "官方鏡像站的存檔顯示了目錄修改日期，發布日期尚無獨立證據證實。"
+        },
+        "de": {
+          "title": "Änderung am Spiegelverzeichnis 1.0",
+          "description": "Der archivierte offizielle Spiegel nennt diesen Änderungszeitpunkt des Verzeichnisses. Ein Veröffentlichungstermin ist damit nicht belegt."
+        }
+      }
     },
     {
       "category": "major-release",
@@ -293,7 +397,33 @@
       },
       "references": [
         "https://www.bronies.de/showthread.php?tid=18013&highlight=DashLinux"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "Bronies.de での DashLinux 1.4 の紹介",
+          "description": "Dashlinux が 2014-04-19 22:15 に投稿したスレッドの最初の記事（#1）で DashLinux 1.4 が紹介されています。以前の Arch Linux プロジェクトを引き継いだと記し、Debian、Ubuntu、Mint、SteamOS の構成要素と同梱アプリを挙げています。デスクトップは Cinnamon とされ、AMD64 Live DVD のダウンロード先ディレクトリと FTP ミラーが示されています。2014-06-11 の公式な 1.4 発表との関係は不明です。"
+        },
+        "fr": {
+          "title": "Présentation de DashLinux 1.4 sur Bronies.de",
+          "description": "Dans le premier message du fil (#1), daté du 2014-04-19 à 22:15, Dashlinux présente DashLinux 1.4. Il indique que le projet reprend des travaux antérieurs sur Arch Linux, cite des composants de Debian, Ubuntu, Mint et SteamOS et des applications incluses, et précise que le bureau utilise Cinnamon. Il donne aussi un répertoire de téléchargement du DVD live AMD64 et un miroir FTP. Le lien avec l’annonce officielle de la version 1.4 du 2014-06-11 reste indéterminé."
+        },
+        "es": {
+          "title": "Presentación de DashLinux 1.4 en Bronies.de",
+          "description": "En el primer mensaje del hilo (#1), fechado el 2014-04-19 a las 22:15, Dashlinux presenta DashLinux 1.4. Dice que el proyecto continúa un trabajo anterior con Arch Linux, enumera componentes de Debian, Ubuntu, Mint y SteamOS y las aplicaciones incluidas, e identifica Cinnamon como entorno de escritorio. También ofrece un directorio de descarga del DVD en vivo para AMD64 y un espejo FTP. Se desconoce su relación con el anuncio oficial posterior de la versión 1.4 del 2014-06-11."
+        },
+        "zh-CN": {
+          "title": "Bronies.de 上的 DashLinux 1.4 介绍",
+          "description": "Dashlinux 于 2014-04-19 22:15 发布的首帖（#1）介绍了 DashLinux 1.4。帖子称项目接续早期的 Arch Linux 项目，列出来自 Debian、Ubuntu、Mint 和 SteamOS 的组件及随附应用，注明桌面环境为 Cinnamon，并提供 AMD64 Live DVD 下载目录和 FTP 镜像。它与 2014-06-11 官方 1.4 公告的关系尚未查明。"
+        },
+        "zh-TW": {
+          "title": "Bronies.de 上的 DashLinux 1.4 介紹",
+          "description": "Dashlinux 於 2014-04-19 22:15 發布的首篇貼文（#1）介紹了 DashLinux 1.4。貼文稱專案延續早期的 Arch Linux 專案，列出來自 Debian、Ubuntu、Mint 和 SteamOS 的元件及隨附應用程式，註明桌面環境為 Cinnamon，並提供 AMD64 Live DVD 下載目錄與 FTP 鏡像。它與 2014-06-11 官方 1.4 公告的關係尚未查明。"
+        },
+        "de": {
+          "title": "Vorstellung von DashLinux 1.4 auf Bronies.de",
+          "description": "Im ersten Beitrag (Nr. 1) vom 19. April 2014 um 22:15 stellt Dashlinux Version 1.4 vor. Der Beitrag beschreibt die Fortführung eines früheren Arch-Linux-Projekts, nennt Komponenten aus Debian, Ubuntu, Mint und SteamOS, Cinnamon und mitgelieferte Anwendungen und verlinkt ein Downloadverzeichnis für die AMD64-Live-DVD sowie einen FTP-Spiegel. Der Zusammenhang mit der späteren offiziellen Ankündigung vom 11. Juni 2014 bleibt ungeklärt."
+        }
+      }
     },
     {
       "date": {
@@ -305,7 +435,33 @@
       "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ミラーの 1.1 ディレクトリの更新",
+          "description": "保存された公式ミラーにはディレクトリの更新日が記載されています。この日がリリース日であることは、独立した資料では確認されていません。"
+        },
+        "fr": {
+          "title": "Modification du répertoire 1.1 sur le miroir",
+          "description": "La copie archivée du miroir officiel indique la date de modification du répertoire. Aucune source indépendante ne confirme une date de sortie correspondante."
+        },
+        "es": {
+          "title": "Modificación del directorio 1.1 en el espejo",
+          "description": "La copia archivada del espejo oficial indica la fecha de modificación del directorio. Ninguna fuente independiente confirma que fuera la fecha de lanzamiento."
+        },
+        "zh-CN": {
+          "title": "镜像站 1.1 目录修改",
+          "description": "官方镜像站的存档显示了目录修改日期，发布日期尚无独立证据证实。"
+        },
+        "zh-TW": {
+          "title": "鏡像站 1.1 目錄修改",
+          "description": "官方鏡像站的存檔顯示了目錄修改日期，發布日期尚無獨立證據證實。"
+        },
+        "de": {
+          "title": "Änderung am Spiegelverzeichnis 1.1",
+          "description": "Der archivierte offizielle Spiegel nennt diesen Änderungszeitpunkt des Verzeichnisses. Ein Veröffentlichungstermin ist damit nicht belegt."
+        }
+      }
     },
     {
       "date": {
@@ -317,7 +473,33 @@
       "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ミラーの 1.2 ディレクトリの更新",
+          "description": "保存された公式ミラーにはディレクトリの更新日が記載されています。この日がリリース日であることは、独立した資料では確認されていません。"
+        },
+        "fr": {
+          "title": "Modification du répertoire 1.2 sur le miroir",
+          "description": "La copie archivée du miroir officiel indique la date de modification du répertoire. Aucune source indépendante ne confirme une date de sortie correspondante."
+        },
+        "es": {
+          "title": "Modificación del directorio 1.2 en el espejo",
+          "description": "La copia archivada del espejo oficial indica la fecha de modificación del directorio. Ninguna fuente independiente confirma que fuera la fecha de lanzamiento."
+        },
+        "zh-CN": {
+          "title": "镜像站 1.2 目录修改",
+          "description": "官方镜像站的存档显示了目录修改日期，发布日期尚无独立证据证实。"
+        },
+        "zh-TW": {
+          "title": "鏡像站 1.2 目錄修改",
+          "description": "官方鏡像站的存檔顯示了目錄修改日期，發布日期尚無獨立證據證實。"
+        },
+        "de": {
+          "title": "Änderung am Spiegelverzeichnis 1.2",
+          "description": "Der archivierte offizielle Spiegel nennt diesen Änderungszeitpunkt des Verzeichnisses. Ein Veröffentlichungstermin ist damit nicht belegt."
+        }
+      }
     },
     {
       "date": {
@@ -330,7 +512,33 @@
       "references": [
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ライブ ISO の作成が難航",
+          "description": "プロジェクトはライブ ISO の作成が難航していると報告しました。その後の保存コメントでは、ベースが Arch ではなく Debian であることが明記されています。"
+        },
+        "fr": {
+          "title": "Difficultés de création de l’ISO live",
+          "description": "Le projet a signalé des difficultés à créer l’ISO live. Des commentaires ultérieurs conservés confirment explicitement que le système repose sur Debian plutôt que sur Arch."
+        },
+        "es": {
+          "title": "Dificultades para crear la ISO en vivo",
+          "description": "El proyecto informó de dificultades al crear la ISO en vivo. Comentarios posteriores que se han conservado confirman explícitamente que la base era Debian y no Arch."
+        },
+        "zh-CN": {
+          "title": "Live ISO 构建困难",
+          "description": "项目报告了构建 Live ISO 的困难。后来留存的评论明确指出基础系统为 Debian，而非 Arch。"
+        },
+        "zh-TW": {
+          "title": "Live ISO 建置困難",
+          "description": "專案報告了建置 Live ISO 的困難。後來留存的留言明確指出基礎系統是 Debian，而非 Arch。"
+        },
+        "de": {
+          "title": "Schwierigkeiten beim Bau des Live-ISO",
+          "description": "Das Projekt meldete Probleme beim Erstellen des Live-ISO. Später archivierte Kommentare bestätigen Debian als Basis und schließen Arch als Basis dieses Entwicklungsstands aus."
+        }
+      }
     },
     {
       "date": {
@@ -344,7 +552,33 @@
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "DashLinux.org との協力と二つの開発系列",
+          "description": "Google+ ページで dashlinux.org との協力と公式としての位置づけが発表されました。別の投稿では AMD64 1.2 と x86 Screwball 0.4 が紹介されました。コードがどのように統合されたかは不明です。"
+        },
+        "fr": {
+          "title": "Collaboration avec DashLinux.org et deux branches de développement",
+          "description": "La page Google+ a annoncé une collaboration avec dashlinux.org et un statut officiel. Une autre publication a présenté AMD64 1.2 et x86 Screwball 0.4. La manière exacte dont le code a été intégré reste inconnue."
+        },
+        "es": {
+          "title": "Colaboración con DashLinux.org y dos líneas de desarrollo",
+          "description": "La página de Google+ anunció la colaboración con dashlinux.org y su condición oficial. Otra publicación presentó AMD64 1.2 y x86 Screwball 0.4. Se desconoce cómo se integró el código."
+        },
+        "zh-CN": {
+          "title": "与 DashLinux.org 合作及两条开发路线",
+          "description": "Google+ 页面公布了与 dashlinux.org 的合作及官方地位。另一篇帖子介绍了 AMD64 1.2 和 x86 Screwball 0.4。代码具体如何整合仍不清楚。"
+        },
+        "zh-TW": {
+          "title": "與 DashLinux.org 合作及兩條開發路線",
+          "description": "Google+ 頁面公布了與 dashlinux.org 的合作及官方地位。另一篇貼文介紹了 AMD64 1.2 和 x86 Screwball 0.4。程式碼如何整合仍不清楚。"
+        },
+        "de": {
+          "title": "Zusammenarbeit mit DashLinux.org und zwei Entwicklungslinien",
+          "description": "Auf Google+ kündigte das Projekt die Zusammenarbeit mit dashlinux.org und den offiziellen Status an. Ein weiterer Beitrag zeigte AMD64 1.2 und x86 Screwball 0.4. Die genaue Zusammenführung des Codes ist unbekannt."
+        }
+      }
     },
     {
       "date": {
@@ -358,7 +592,33 @@
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://www.youtube.com/watch?v=yMCw-vYB878"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "DashLinux のデモ動画の共有",
+          "description": "公式アカウントが YouTube のデモ動画へのリンクを掲載しました。現在も視聴できるかは未確認です。"
+        },
+        "fr": {
+          "title": "Partage d’une vidéo de démonstration de DashLinux",
+          "description": "Le compte officiel a partagé un lien vers une démonstration sur YouTube. La disponibilité actuelle de la vidéo reste à confirmer."
+        },
+        "es": {
+          "title": "Difusión de un vídeo de demostración de DashLinux",
+          "description": "La cuenta oficial enlazó a una demostración en YouTube. No se ha confirmado si el vídeo sigue accesible."
+        },
+        "zh-CN": {
+          "title": "分享 DashLinux 演示视频",
+          "description": "官方账号分享了一段 YouTube 演示视频的链接。目前尚未确认该视频能否访问。"
+        },
+        "zh-TW": {
+          "title": "分享 DashLinux 示範影片",
+          "description": "官方帳號分享了一段 YouTube 示範影片的連結。目前尚未確認能否觀看。"
+        },
+        "de": {
+          "title": "Vorführvideo zu DashLinux geteilt",
+          "description": "Das offizielle Konto verlinkte eine Vorführung auf YouTube. Ob das Video heute abrufbar ist, wurde nicht bestätigt."
+        }
+      }
     },
     {
       "date": {
@@ -372,7 +632,33 @@
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "E17 版のプレビューと 0.5 Pinkie Pie の予告",
+          "description": "プロジェクトは新しい E17 版と公開予定の 0.5 ISO を紹介しました。コメントではポニー関連アプリ、ゲーム、オフィスソフトが言及されていますが、最終的なイメージの内容は確認されていません。"
+        },
+        "fr": {
+          "title": "Présentation de l’édition E17 et annonce de 0.5 Pinkie Pie",
+          "description": "Le projet a donné un aperçu d’une nouvelle édition E17 et d’une prochaine ISO 0.5. Des commentaires évoquaient des applications sur le thème des poneys, des jeux et des logiciels de bureautique. Le contenu final de l’image reste à confirmer."
+        },
+        "es": {
+          "title": "Vista previa de la edición E17 y anuncio de 0.5 Pinkie Pie",
+          "description": "El proyecto mostró una nueva edición E17 y adelantó una próxima ISO 0.5. En los comentarios se mencionaron aplicaciones de ponis, juegos y programas de oficina, sin confirmar el contenido final de la imagen."
+        },
+        "zh-CN": {
+          "title": "E17 版本预览与 0.5 Pinkie Pie 公告",
+          "description": "项目预览了新的 E17 版本和即将推出的 0.5 ISO。评论提到了小马主题应用、游戏和办公软件，最终镜像内容仍未确认。"
+        },
+        "zh-TW": {
+          "title": "E17 版本預覽與 0.5 Pinkie Pie 公告",
+          "description": "專案預覽了新的 E17 版本和即將推出的 0.5 ISO。留言提到了小馬主題應用程式、遊戲和辦公軟體，最終映像檔的內容仍未確認。"
+        },
+        "de": {
+          "title": "Vorschau der E17-Ausgabe und Ankündigung von 0.5 Pinkie Pie",
+          "description": "Das Projekt zeigte eine neue E17-Ausgabe und kündigte ein späteres ISO für 0.5 an. Kommentare erwähnten Pony-Anwendungen, Spiele und Bürosoftware. Der endgültige Inhalt des Abbilds ist nicht belegt."
+        }
+      }
     },
     {
       "date": {
@@ -384,7 +670,33 @@
       "description": "Mirror lists developer.snap with modification time 09:08; contents not recovered.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "開発者向けスナップショットのディレクトリ",
+          "description": "ミラーには更新時刻が 09:08 の developer.snap が掲載されています。内容は回収されていません。"
+        },
+        "fr": {
+          "title": "Répertoire des instantanés de développement",
+          "description": "Le miroir liste developer.snap avec une heure de modification de 09:08. Son contenu n’a pas été retrouvé."
+        },
+        "es": {
+          "title": "Directorio de instantáneas de desarrollo",
+          "description": "El espejo enumera developer.snap con una hora de modificación de 09:08. Su contenido no se ha recuperado."
+        },
+        "zh-CN": {
+          "title": "开发者快照目录",
+          "description": "镜像站列有 developer.snap，修改时间为 09:08。目录内容尚未找回。"
+        },
+        "zh-TW": {
+          "title": "開發者快照目錄",
+          "description": "鏡像站列有 developer.snap，修改時間為 09:08。目錄內容尚未找回。"
+        },
+        "de": {
+          "title": "Verzeichnis der Entwicklervorschau",
+          "description": "Der Spiegel listet developer.snap mit Änderungszeit 09:08. Der Inhalt wurde nicht wiedergefunden."
+        }
+      }
     },
     {
       "date": {
@@ -396,7 +708,33 @@
       "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ミラーの 1.3 ディレクトリの更新",
+          "description": "保存された公式ミラーにはディレクトリの更新日が記載されています。この日がリリース日であることは、独立した資料では確認されていません。"
+        },
+        "fr": {
+          "title": "Modification du répertoire 1.3 sur le miroir",
+          "description": "La copie archivée du miroir officiel indique la date de modification du répertoire. Aucune source indépendante ne confirme une date de sortie correspondante."
+        },
+        "es": {
+          "title": "Modificación del directorio 1.3 en el espejo",
+          "description": "La copia archivada del espejo oficial indica la fecha de modificación del directorio. Ninguna fuente independiente confirma que fuera la fecha de lanzamiento."
+        },
+        "zh-CN": {
+          "title": "镜像站 1.3 目录修改",
+          "description": "官方镜像站的存档显示了目录修改日期，发布日期尚无独立证据证实。"
+        },
+        "zh-TW": {
+          "title": "鏡像站 1.3 目錄修改",
+          "description": "官方鏡像站的存檔顯示了目錄修改日期，發布日期尚無獨立證據證實。"
+        },
+        "de": {
+          "title": "Änderung am Spiegelverzeichnis 1.3",
+          "description": "Der archivierte offizielle Spiegel nennt diesen Änderungszeitpunkt des Verzeichnisses. Ein Veröffentlichungstermin ist damit nicht belegt."
+        }
+      }
     },
     {
       "date": {
@@ -410,7 +748,33 @@
         "https://web.archive.org/web/20141104135417/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "DashLinux 1.3b のリリース発表",
+          "description": "公式アカウントがミラーから入手可能になったと発表しました。"
+        },
+        "fr": {
+          "title": "Annonce de la sortie de DashLinux 1.3b",
+          "description": "Le compte officiel a annoncé la mise à disposition de cette version sur le miroir."
+        },
+        "es": {
+          "title": "Anuncio del lanzamiento de DashLinux 1.3b",
+          "description": "La cuenta oficial anunció que la versión ya estaba disponible en el espejo."
+        },
+        "zh-CN": {
+          "title": "DashLinux 1.3b 发布公告",
+          "description": "官方账号宣布可通过镜像站获取该版本。"
+        },
+        "zh-TW": {
+          "title": "DashLinux 1.3b 發布公告",
+          "description": "官方帳號宣布可透過鏡像站取得該版本。"
+        },
+        "de": {
+          "title": "DashLinux 1.3b angekündigt",
+          "description": "Das offizielle Konto kündigte die Verfügbarkeit über den Spiegel an."
+        }
+      }
     },
     {
       "date": {
@@ -422,7 +786,33 @@
       "description": "The archived official mirror lists this directory modification date; it is not an independently established release date.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ミラーの 1.4 ディレクトリの更新",
+          "description": "保存された公式ミラーにはディレクトリの更新日が記載されています。この日がリリース日であることは、独立した資料では確認されていません。"
+        },
+        "fr": {
+          "title": "Modification du répertoire 1.4 sur le miroir",
+          "description": "La copie archivée du miroir officiel indique la date de modification du répertoire. Aucune source indépendante ne confirme une date de sortie correspondante."
+        },
+        "es": {
+          "title": "Modificación del directorio 1.4 en el espejo",
+          "description": "La copia archivada del espejo oficial indica la fecha de modificación del directorio. Ninguna fuente independiente confirma que fuera la fecha de lanzamiento."
+        },
+        "zh-CN": {
+          "title": "镜像站 1.4 目录修改",
+          "description": "官方镜像站的存档显示了目录修改日期，发布日期尚无独立证据证实。"
+        },
+        "zh-TW": {
+          "title": "鏡像站 1.4 目錄修改",
+          "description": "官方鏡像站的存檔顯示了目錄修改日期，發布日期尚無獨立證據證實。"
+        },
+        "de": {
+          "title": "Änderung am Spiegelverzeichnis 1.4",
+          "description": "Der archivierte offizielle Spiegel nennt diesen Änderungszeitpunkt des Verzeichnisses. Ein Veröffentlichungstermin ist damit nicht belegt."
+        }
+      }
     },
     {
       "date": {
@@ -434,7 +824,33 @@
       "description": "Mirror lists a 3.0 KB changelog modified at 20:48; text not recovered.",
       "references": [
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "変更履歴の更新",
+          "description": "ミラーには 20:48 に更新された 3.0 KB の変更履歴が掲載されています。本文は回収されていません。"
+        },
+        "fr": {
+          "title": "Modification du journal des changements",
+          "description": "Le miroir liste un journal des changements de 3,0 Ko modifié à 20:48. Son texte n’a pas été retrouvé."
+        },
+        "es": {
+          "title": "Modificación del registro de cambios",
+          "description": "El espejo enumera un registro de cambios de 3,0 KB modificado a las 20:48. No se ha recuperado su texto."
+        },
+        "zh-CN": {
+          "title": "变更日志修改",
+          "description": "镜像站列有一份 3.0 KB 的变更日志，修改时间为 20:48。正文尚未找回。"
+        },
+        "zh-TW": {
+          "title": "變更記錄修改",
+          "description": "鏡像站列有一份 3.0 KB 的變更記錄，修改時間為 20:48。正文尚未找回。"
+        },
+        "de": {
+          "title": "Änderung am Änderungsprotokoll",
+          "description": "Der Spiegel listet ein Änderungsprotokoll von 3,0 KB mit Änderungszeit 20:48. Der Text wurde nicht wiedergefunden."
+        }
+      }
     },
     {
       "date": {
@@ -449,7 +865,33 @@
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "DashLinux 1.4 のリリース発表",
+          "description": "公式アカウントが 1.4 のリリースを発表し、ダウンロード用ミラーへのリンクを掲載しました。"
+        },
+        "fr": {
+          "title": "Annonce de la sortie de DashLinux 1.4",
+          "description": "Le compte officiel a annoncé la version 1.4 et fourni un lien vers le miroir de téléchargement."
+        },
+        "es": {
+          "title": "Anuncio del lanzamiento de DashLinux 1.4",
+          "description": "La cuenta oficial anunció la versión 1.4 y enlazó al espejo de descarga."
+        },
+        "zh-CN": {
+          "title": "DashLinux 1.4 发布公告",
+          "description": "官方账号宣布发布 1.4，并提供了下载镜像站的链接。"
+        },
+        "zh-TW": {
+          "title": "DashLinux 1.4 發布公告",
+          "description": "官方帳號宣布發布 1.4，並提供下載鏡像站的連結。"
+        },
+        "de": {
+          "title": "DashLinux 1.4 angekündigt",
+          "description": "Das offizielle Konto kündigte 1.4 an und verlinkte den Downloadspiegel."
+        }
+      }
     },
     {
       "date": {
@@ -462,7 +904,33 @@
       "references": [
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ベルリンの Brony Fair への参加予定",
+          "description": "公式ページが Brony Fair への参加予定を発表しました。"
+        },
+        "fr": {
+          "title": "Projet de participation à la Brony Fair de Berlin",
+          "description": "La page officielle a annoncé une participation prévue à la Brony Fair."
+        },
+        "es": {
+          "title": "Planes para asistir a la Brony Fair de Berlín",
+          "description": "La página oficial anunció que se preveía asistir a la Brony Fair."
+        },
+        "zh-CN": {
+          "title": "计划参加柏林 Brony Fair",
+          "description": "官方页面公布了参加 Brony Fair 的计划。"
+        },
+        "zh-TW": {
+          "title": "計畫參加柏林 Brony Fair",
+          "description": "官方頁面公布了參加 Brony Fair 的計畫。"
+        },
+        "de": {
+          "title": "Pläne für die Brony Fair in Berlin",
+          "description": "Die offizielle Seite kündigte Pläne für einen Besuch der Brony Fair an."
+        }
+      }
     },
     {
       "date": {
@@ -475,7 +943,33 @@
       "references": [
         "https://web.archive.org/web/20150413144948/https://plus.google.com/101708893667023062745/posts",
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "Brony Fair のパネル企画の告知",
+          "description": "公式アカウントが 2015年4月11日から12日に予定されたパネル企画を告知しました。実際に開催されたかは未確認です。"
+        },
+        "fr": {
+          "title": "Annonce d’une table ronde à la Brony Fair",
+          "description": "Le compte officiel a annoncé une table ronde prévue les 11 et 12 avril 2015. Sa tenue reste à confirmer."
+        },
+        "es": {
+          "title": "Anuncio de una mesa redonda en la Brony Fair",
+          "description": "La cuenta oficial anunció una mesa redonda prevista para el 11 y el 12 de abril de 2015. No se ha confirmado que se celebrara."
+        },
+        "zh-CN": {
+          "title": "Brony Fair 座谈会公告",
+          "description": "官方账号宣布计划在 2015 年 4 月 11 至 12 日举办座谈会，实际是否举行尚未确认。"
+        },
+        "zh-TW": {
+          "title": "Brony Fair 座談會公告",
+          "description": "官方帳號宣布計畫在 2015 年 4 月 11 至 12 日舉辦座談會，實際是否舉行尚未確認。"
+        },
+        "de": {
+          "title": "Panel auf der Brony Fair angekündigt",
+          "description": "Das offizielle Konto kündigte ein Panel für den 11.–12. April 2015 an. Ob es stattfand, ist unbestätigt."
+        }
+      }
     },
     {
       "category": "other",
@@ -487,7 +981,33 @@
       },
       "references": [
         "https://web.archive.org/web/20170125/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "Wayback の保存記録に公式ミラーの一覧が残る",
+          "description": "2017-01-25 の保存記録には 1.0–1.4、developer.snap、changelog の各ディレクトリが残っています。更新日は大半が 2014-05-22 で、1.4 は 2016-05-22 です。これらはディレクトリのメタデータで、リリース日や開発日を確定するものではありません。"
+        },
+        "fr": {
+          "title": "Liste du miroir officiel encore présente dans une capture Wayback",
+          "description": "La capture du 2017-01-25 montre encore les répertoires 1.0–1.4, developer.snap et changelog. La plupart des dates de modification affichées sont du 2014-05-22, sauf celle du répertoire 1.4, datée du 2016-05-22. Il s’agit de métadonnées de répertoire qui ne permettent de confirmer ni une date de sortie ni une date de développement."
+        },
+        "es": {
+          "title": "El espejo oficial aún figuraba en una captura de Wayback",
+          "description": "La captura del 2017-01-25 aún muestra los directorios 1.0–1.4, developer.snap y changelog. La mayoría de las fechas de modificación indicadas corresponden al 2014-05-22. El directorio 1.4 muestra el 2016-05-22. Son metadatos de directorios y no confirman fechas de lanzamiento ni de desarrollo."
+        },
+        "zh-CN": {
+          "title": "Wayback 快照仍列有官方镜像内容",
+          "description": "2017-01-25 的快照仍显示 1.0–1.4、developer.snap 和 changelog 目录。大多目录的修改日期为 2014-05-22，1.4 目录显示 2016-05-22。这些是目录元数据，尚无法确认发布日期或开发日期。"
+        },
+        "zh-TW": {
+          "title": "Wayback 快照仍列有官方鏡像內容",
+          "description": "2017-01-25 的快照仍顯示 1.0–1.4、developer.snap 與 changelog 目錄。大多數目錄的修改日期為 2014-05-22，1.4 目錄顯示 2016-05-22。這些是目錄中繼資料，尚無法確認發布日期或開發日期。"
+        },
+        "de": {
+          "title": "Offizieller Spiegel im Wayback-Archiv noch sichtbar",
+          "description": "Die Aufnahme vom 25. Januar 2017 zeigt noch die Verzeichnisse 1.0–1.4, developer.snap und das Änderungsprotokoll. Die meisten angezeigten Änderungszeiten lauten 2014-05-22, im Verzeichnis 1.4 steht 2016-05-22. Das sind Metadaten der Verzeichnisse, keine bestätigten Veröffentlichungs- oder Entwicklungsdaten."
+        }
+      }
     },
     {
       "category": "other",
@@ -499,7 +1019,33 @@
       },
       "references": [
         "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ISO 所有者の報告",
+          "description": "2019年頃、Prince_Polaris は Reddit で 1.4 の ISO とデスクトップについて述べました。現存する画像はこの利用者の報告を記録したものです。"
+        },
+        "fr": {
+          "title": "Témoignage d’un détenteur de l’ISO",
+          "description": "Vers 2019, Prince_Polaris a décrit l’ISO 1.4 et le bureau sur Reddit. La capture conservée documente ce témoignage."
+        },
+        "es": {
+          "title": "Testimonio de un usuario que tenía la ISO",
+          "description": "Hacia 2019, Prince_Polaris describió en Reddit la ISO 1.4 y el escritorio. La captura que se conserva documenta ese testimonio."
+        },
+        "zh-CN": {
+          "title": "ISO 持有者自述",
+          "description": "约 2019 年，Prince_Polaris 在 Reddit 讨论中描述了 1.4 ISO 和桌面。留存的网页截图记录了该用户的自述。"
+        },
+        "zh-TW": {
+          "title": "ISO 持有者自述",
+          "description": "約 2019 年，Prince_Polaris 在 Reddit 討論中描述了 1.4 ISO 和桌面。留存的網頁截圖記錄了該使用者的自述。"
+        },
+        "de": {
+          "title": "Bericht zum erhaltenen ISO",
+          "description": "Um 2019 beschrieb Prince_Polaris das ISO der Version 1.4 und den Desktop in einer Reddit-Diskussion. Die erhaltene Aufnahme dokumentiert einen Nutzerbericht."
+        }
+      }
     },
     {
       "date": {
@@ -511,7 +1057,33 @@
       "description": "Snapshot preserves earlier project announcements and comments; not a development date.",
       "references": [
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "内容を確認できる最新の Google+ 保存記録",
+          "description": "以前のプロジェクト告知やコメントが保存されています。保存日は開発日を示すものではありません。"
+        },
+        "fr": {
+          "title": "Dernière capture retrouvée de Google+ contenant des informations sur le projet",
+          "description": "La capture conserve des annonces et commentaires antérieurs. Sa date ne correspond pas à une date de développement."
+        },
+        "es": {
+          "title": "Última captura recuperada de Google+ con información sobre el proyecto",
+          "description": "La captura conserva anuncios y comentarios anteriores. Su fecha no corresponde a una fecha de desarrollo."
+        },
+        "zh-CN": {
+          "title": "已找回的最新一份含实质内容的 Google+ 快照",
+          "description": "该快照保存了更早的项目公告和评论，快照日期并非开发日期。"
+        },
+        "zh-TW": {
+          "title": "已找回的最新一份含實質內容的 Google+ 快照",
+          "description": "該快照保存了更早的專案公告和留言，快照日期並非開發日期。"
+        },
+        "de": {
+          "title": "Neueste erhaltene inhaltliche Google+-Aufnahme",
+          "description": "Die Aufnahme bewahrt frühere Ankündigungen und Kommentare. Sie datiert keine Entwicklungsaktivität."
+        }
+      }
     },
     {
       "category": "other",
@@ -523,7 +1095,33 @@
       },
       "references": [
         "https://web.archive.org/web/20190322/http://repo.dashlinux.org/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "公式ミラーが Plesk の既定ページに変わる",
+          "description": "2019-03-22 の Wayback の保存記録では、当該アドレスにウェブサイトが設定されていないことを示す Plesk の既定ページが表示されています。この日までにミラーの内容はそのアドレスで提供されなくなりました。停止日は特定されておらず、プロジェクトの状況も不明です。"
+        },
+        "fr": {
+          "title": "Miroir officiel remplacé par la page par défaut de Plesk",
+          "description": "La capture Wayback du 2019-03-22 montre une page Plesk indiquant qu’aucun site n’est configuré à cette adresse. Le contenu du miroir n’y était plus servi à cette date. La date exacte d’arrêt et l’état du projet restent inconnus."
+        },
+        "es": {
+          "title": "El espejo oficial da paso a la página predeterminada de Plesk",
+          "description": "La captura de Wayback del 2019-03-22 muestra la página predeterminada de Plesk, que indica que no hay un sitio web configurado en esa dirección. Para esa fecha, el contenido del espejo ya no se servía allí. Se desconoce la fecha exacta del cierre y el estado del proyecto."
+        },
+        "zh-CN": {
+          "title": "官方镜像站显示 Plesk 默认页",
+          "description": "2019-03-22 的 Wayback 快照显示 Plesk 默认页面，提示该地址未配置网站。截至该日，此地址已不再提供镜像站的网页内容。具体停运日期及项目状态仍未知。"
+        },
+        "zh-TW": {
+          "title": "官方鏡像站顯示 Plesk 預設頁",
+          "description": "2019-03-22 的 Wayback 快照顯示 Plesk 預設頁面，提示該位址未設定網站。截至該日，此位址已不再提供鏡像站的網頁內容。確切停運日期及專案狀態仍不明。"
+        },
+        "de": {
+          "title": "Offizieller Spiegel durch Plesk-Standardseite ersetzt",
+          "description": "Am 22. März 2019 zeigt die Wayback-Aufnahme eine Plesk-Standardseite ohne eingerichtete Website. Der Spiegelinhalt war dort zu diesem Zeitpunkt nicht mehr sichtbar. Abschaltdatum und Projektstatus bleiben unbekannt."
+        }
+      }
     },
     {
       "category": "other",
@@ -536,7 +1134,33 @@
       "references": [
         "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
         "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "歴史資料の再発見",
+          "description": "MLP OS Archive は r/mylittlelinux の調査中に Reddit の記録を再発見しました。"
+        },
+        "fr": {
+          "title": "Redécouverte de sources historiques",
+          "description": "MLP OS Archive a retrouvé les publications Reddit en étudiant r/mylittlelinux."
+        },
+        "es": {
+          "title": "Redescubrimiento de fuentes históricas",
+          "description": "MLP OS Archive volvió a encontrar las publicaciones de Reddit mientras investigaba r/mylittlelinux."
+        },
+        "zh-CN": {
+          "title": "重新发现历史证据",
+          "description": "MLP OS Archive 在调查 r/mylittlelinux 时重新发现了这些 Reddit 记录。"
+        },
+        "zh-TW": {
+          "title": "重新發現歷史證據",
+          "description": "MLP OS Archive 在調查 r/mylittlelinux 時重新發現了這些 Reddit 紀錄。"
+        },
+        "de": {
+          "title": "Historische Belege wiederentdeckt",
+          "description": "MLP OS Archive fand die Reddit-Aufzeichnungen bei der Recherche in r/mylittlelinux wieder."
+        }
+      }
     },
     {
       "date": {
@@ -552,7 +1176,33 @@
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
         "https://www.reddit.com/r/mylittlelinux/comments/2b81g7/dashlinux_a_debian_based_linux_distro_with_pony/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "公式のプロジェクト資料を回収",
+          "description": "調査で Google+ の公式投稿、プロジェクト紹介、ミラーの一覧が見つかり、検証状況が引き上げられました。ISO の回収や動作検証を確認したわけではありません。"
+        },
+        "fr": {
+          "title": "Récupération de sources officielles sur le projet",
+          "description": "Les recherches ont permis de retrouver des publications officielles sur Google+, une présentation du projet et la liste du miroir. Le niveau de vérification a été relevé sans conclure à la récupération ou à l’essai de l’ISO."
+        },
+        "es": {
+          "title": "Recuperación de fuentes oficiales sobre el proyecto",
+          "description": "La investigación recuperó publicaciones oficiales de Google+, una presentación del proyecto y el listado del espejo. Se aumentó el nivel de verificación sin dar por recuperada o probada la ISO."
+        },
+        "zh-CN": {
+          "title": "找回官方项目史料",
+          "description": "档案调查找回了官方 Google+ 帖子、项目介绍和镜像目录，据此提升了核实等级。ISO 是否找回或经过测试未获证实。"
+        },
+        "zh-TW": {
+          "title": "找回官方專案史料",
+          "description": "檔案調查找回了官方 Google+ 貼文、專案介紹和鏡像目錄，據此提升了查證等級。ISO 是否找回或經過測試尚未證實。"
+        },
+        "de": {
+          "title": "Offizielle Projektgeschichte wiedergefunden",
+          "description": "Bei der Archivrecherche wurden offizielle Google+-Beiträge, die Projektvorstellung und das Spiegelverzeichnis wiedergefunden. Der Verifizierungsstatus wurde angehoben. Ein wiedergefundenes ISO oder durchgeführte Tests sind damit nicht belegt."
+        }
+      }
     }
   ],
   "references": [

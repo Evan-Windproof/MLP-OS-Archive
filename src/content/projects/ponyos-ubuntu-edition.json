@@ -56,7 +56,33 @@
       },
       "references": [
         "https://launchpad.net/ponyos"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "プロジェクトの開始",
+          "description": "Launchpad に開始日が記録されています。"
+        },
+        "fr": {
+          "title": "Début du projet",
+          "description": "La date de début figure dans Launchpad."
+        },
+        "es": {
+          "title": "Inicio del proyecto",
+          "description": "La fecha de inicio consta en Launchpad."
+        },
+        "zh-CN": {
+          "title": "项目启动",
+          "description": "启动日期见 Launchpad 的记录。"
+        },
+        "zh-TW": {
+          "title": "專案啟動",
+          "description": "啟動日期見 Launchpad 的紀錄。"
+        },
+        "de": {
+          "title": "Projektstart",
+          "description": "In Launchpad verzeichnetes Startdatum."
+        }
+      }
     },
     {
       "category": "development-update",
@@ -68,7 +94,33 @@
       },
       "references": [
         "https://launchpad.net/ponyos"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "ACTIVE DEVELOPMENT",
+          "description": "この日に開発が活発に行われていたことが、当時のステータスとして記録されています。"
+        },
+        "fr": {
+          "title": "ACTIVE DEVELOPMENT",
+          "description": "Les archives indiquent qu’à cette date le projet était en développement actif."
+        },
+        "es": {
+          "title": "ACTIVE DEVELOPMENT",
+          "description": "El registro histórico indica que el proyecto estaba en desarrollo activo en esa fecha."
+        },
+        "zh-CN": {
+          "title": "ACTIVE DEVELOPMENT",
+          "description": "历史记录显示项目在这一天处于积极开发状态。"
+        },
+        "zh-TW": {
+          "title": "ACTIVE DEVELOPMENT",
+          "description": "歷史紀錄顯示專案在這一天處於積極開發狀態。"
+        },
+        "de": {
+          "title": "ACTIVE DEVELOPMENT",
+          "description": "An diesem Tag verzeichneter historischer Entwicklungsstatus."
+        }
+      }
     },
     {
       "category": "other",
@@ -80,7 +132,33 @@
       },
       "references": [
         "https://launchpad.net/ponyos"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "Launchpad への登録",
+          "description": "プロジェクトが Launchpad に登録されました。"
+        },
+        "fr": {
+          "title": "Inscription dans Launchpad",
+          "description": "Le projet a été enregistré dans Launchpad."
+        },
+        "es": {
+          "title": "Registro en Launchpad",
+          "description": "El proyecto se registró en Launchpad."
+        },
+        "zh-CN": {
+          "title": "在 Launchpad 注册",
+          "description": "项目在 Launchpad 上注册。"
+        },
+        "zh-TW": {
+          "title": "在 Launchpad 註冊",
+          "description": "專案在 Launchpad 上註冊。"
+        },
+        "de": {
+          "title": "Registrierung auf Launchpad",
+          "description": "Das Projekt wurde auf Launchpad registriert."
+        }
+      }
     }
   ],
   "evidence": [

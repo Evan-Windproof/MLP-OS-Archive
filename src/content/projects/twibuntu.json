@@ -67,7 +67,33 @@
       },
       "references": [
         "https://mlpforums.com/topic/150381-twibuntu-mlp-linux-pre-alpha-download/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "Pre-Alpha の公開告知",
+          "description": "Brony Lounge は Twibuntu を発表し、テスト用の 64 ビット Pre-Alpha 版を共有しました。"
+        },
+        "fr": {
+          "title": "Annonce publique de la version pré-alpha",
+          "description": "Brony Lounge a annoncé Twibuntu et partagé une version de test pré-alpha 64 bits."
+        },
+        "es": {
+          "title": "Anuncio público de la versión prealfa",
+          "description": "Brony Lounge anunció Twibuntu y compartió una compilación prealfa de 64 bits para realizar pruebas."
+        },
+        "zh-CN": {
+          "title": "公开发布 Pre-Alpha 的公告",
+          "description": "Brony Lounge 宣布了 Twibuntu，并分享了供测试的 64 位 Pre-Alpha 版本。"
+        },
+        "zh-TW": {
+          "title": "公開發布 Pre-Alpha 的公告",
+          "description": "Brony Lounge 宣布了 Twibuntu，並分享了供測試的 64 位元 Pre-Alpha 版本。"
+        },
+        "de": {
+          "title": "Öffentliche Ankündigung der Pre-Alpha",
+          "description": "Brony Lounge kündigte Twibuntu an und stellte einen 64-Bit-Pre-Alpha-Build zum Testen bereit."
+        }
+      }
     }
   ],
   "evidence": [

@@ -52,7 +52,33 @@
       },
       "references": [
         "https://mlpforums.com/topic/135464-ponydows-help-required/"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "PonyDows, help required",
+          "description": "最初の告知ではアルファ版が紹介され、Windows テーマの作成協力が呼びかけられました。"
+        },
+        "fr": {
+          "title": "PonyDows, help required",
+          "description": "L’annonce initiale décrivait une version alpha et sollicitait de l’aide pour les thèmes Windows."
+        },
+        "es": {
+          "title": "PonyDows, help required",
+          "description": "El anuncio inicial describió una versión alfa y pidió ayuda con los temas de Windows."
+        },
+        "zh-CN": {
+          "title": "PonyDows, help required",
+          "description": "最初的公告介绍了一个 Alpha 版本，并就 Windows 主题寻求协助。"
+        },
+        "zh-TW": {
+          "title": "PonyDows, help required",
+          "description": "最初的公告介紹了一個 Alpha 版本，並就 Windows 主題尋求協助。"
+        },
+        "de": {
+          "title": "PonyDows, help required",
+          "description": "Die erste Ankündigung beschrieb eine Alpha und bat um Hilfe bei Windows-Themen."
+        }
+      }
     }
   ],
   "evidence": [

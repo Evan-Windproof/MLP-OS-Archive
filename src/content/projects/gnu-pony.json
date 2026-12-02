@@ -105,7 +105,33 @@
       },
       "references": [
         "https://github.com/GNU-Pony/info"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "開発開始",
+          "description": "プロジェクトの README はこの日を開発開始日としています。"
+        },
+        "fr": {
+          "title": "Début du développement",
+          "description": "Le fichier README du projet indique que le développement a débuté à cette date."
+        },
+        "es": {
+          "title": "Inicio del desarrollo",
+          "description": "El README del proyecto sitúa el inicio del desarrollo en esa fecha."
+        },
+        "zh-CN": {
+          "title": "开始开发",
+          "description": "项目 README 将这一天记为开发起始日。"
+        },
+        "zh-TW": {
+          "title": "開始開發",
+          "description": "專案 README 將這一天記為開發起始日。"
+        },
+        "de": {
+          "title": "Entwicklungsbeginn",
+          "description": "Die README des Projekts nennt diesen Tag als Entwicklungsbeginn."
+        }
+      }
     }
   ]
 }

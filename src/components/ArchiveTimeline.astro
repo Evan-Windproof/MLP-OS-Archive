@@ -26,8 +26,13 @@ const groups = [
     {events.length ? (
       <ol class="archive-timeline">
         {events.map((event) => {
-          const title = archiveSourceText(event.title, locale, event.language);
-          const description = archiveSourceText(event.description, locale, event.language);
+          const translation = locale === 'en' ? undefined : event.translations?.[locale];
+          const title = translation
+            ? { text: translation.title, language: translation.title === event.title ? event.language : locale }
+            : archiveSourceText(event.title, locale, event.language);
+          const description = translation
+            ? { text: translation.description, language: locale }
+            : archiveSourceText(event.description, locale, event.language);
           return (
             <li class="feature-panel">
               <p>

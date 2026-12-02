@@ -104,7 +104,33 @@
       },
       "references": [
         "https://forum.osdev.org/viewtopic.php?t=38635"
-      ]
+      ],
+      "translations": {
+        "ja": {
+          "title": "OSDev での公開告知",
+          "description": "shikhin が OSDev フォーラムで PonyDOS を紹介しました。"
+        },
+        "fr": {
+          "title": "Annonce publique sur OSDev",
+          "description": "shikhin a présenté PonyDOS sur le forum OSDev."
+        },
+        "es": {
+          "title": "Anuncio público en OSDev",
+          "description": "shikhin presentó PonyDOS en el foro OSDev."
+        },
+        "zh-CN": {
+          "title": "在 OSDev 公开发布公告",
+          "description": "shikhin 在 OSDev 论坛上介绍了 PonyDOS。"
+        },
+        "zh-TW": {
+          "title": "在 OSDev 公開發布公告",
+          "description": "shikhin 在 OSDev 論壇上介紹了 PonyDOS。"
+        },
+        "de": {
+          "title": "Öffentliche Ankündigung im OSDev-Forum",
+          "description": "shikhin stellte PonyDOS im OSDev-Forum vor."
+        }
+      }
     }
   ]
 }
