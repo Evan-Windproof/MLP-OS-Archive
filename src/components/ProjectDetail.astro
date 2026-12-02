@@ -91,6 +91,20 @@ const projectLinks = [
     )}
   </section>
 
+  {project.discoveryHistory && (
+    <section class="feature-panel" aria-labelledby="discovery-history-title">
+      <h2 id="discovery-history-title">{t('discoveryHistoryTitle')}</h2>
+      <p>{t('discoveryHistoryAttribution')}</p>
+      <p>{project.discoveryHistory.text[locale]}</p>
+      {project.discoveryHistory.links && (
+        <>
+          <h3>{t('discoveryHistoryLinks')}</h3>
+          <SourceLinks {locale} urls={project.discoveryHistory.links} />
+        </>
+      )}
+    </section>
+  )}
+
   <section class="feature-panel">
     <h2>{t('technicalInformation')}</h2>
     <dl class="archive-facts">

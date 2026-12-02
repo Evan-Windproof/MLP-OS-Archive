@@ -2,6 +2,9 @@
 
 ## Unreleased — v1.0.0 launch preparation
 
+- Added seven-language discovery histories to nine project detail pages,
+  with separate links for the archive’s research process.
+
 - **Phase 6:** Added the localized Author’s Blog footer link and static 404
   pages. Added responsive sizes of the supplied Evan illustration, clarified
   corrections in the issue forms, and documented ongoing maintenance.

@@ -2,6 +2,17 @@
   "id": "ponydos",
   "name": "PonyDOS",
   "category": "independent-os",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "在 OSDev.org 论坛中搜索“Pony”关键词时发现。",
+      "zh-TW": "在 OSDev.org 論壇中搜尋「Pony」關鍵字時發現。",
+      "en": "Discovered by searching for the keyword “Pony” on the OSDev.org forum.",
+      "ja": "OSDev.org のフォーラムで「Pony」というキーワードを検索した際に発見しました。",
+      "es": "Fue descubierto al buscar la palabra clave «Pony» en el foro OSDev.org.",
+      "fr": "Découvert en recherchant le mot-clé « Pony » sur le forum OSDev.org.",
+      "de": "Bei einer Suche nach dem Stichwort „Pony“ im Forum OSDev.org entdeckt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "An independent hobby operating system for x86 real mode, written in assembly with a custom 512-byte kernel. It began as a parody of PonyOS.",

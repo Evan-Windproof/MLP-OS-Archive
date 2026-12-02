@@ -5,6 +5,17 @@
     "PonyOS"
   ],
   "category": "linux-distribution",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "使用 DeepSeek 搜索时发现。",
+      "zh-TW": "使用 DeepSeek 搜尋時發現。",
+      "en": "Discovered while searching with DeepSeek.",
+      "ja": "DeepSeek を使用して検索していた際に発見しました。",
+      "es": "Fue descubierto durante una búsqueda con DeepSeek.",
+      "fr": "Découvert lors d'une recherche effectuée avec DeepSeek.",
+      "de": "Bei einer Suche mit DeepSeek entdeckt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "An early My Little Pony-themed Linux distribution concept started in January 2013 by Jared Allard (RainbowDashDC), based on Ubuntu Server with the GNOME desktop.",

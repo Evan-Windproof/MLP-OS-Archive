@@ -2,6 +2,17 @@
   "id": "bronyos",
   "name": "BronyOS (P-DOS Prototype)",
   "category": "independent-os",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "通过 ChatGPT 查找到该项目。",
+      "zh-TW": "透過 ChatGPT 找到此專案。",
+      "en": "Discovered through ChatGPT.",
+      "ja": "ChatGPT を通じて発見しました。",
+      "es": "Fue descubierto mediante ChatGPT.",
+      "fr": "Découvert grâce à ChatGPT.",
+      "de": "Mithilfe von ChatGPT entdeckt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "An experimental independent operating system prototype documented by jmm98 in 2012. The discussion shows work on a C kernel, but a successful kernel boot has not been verified.",

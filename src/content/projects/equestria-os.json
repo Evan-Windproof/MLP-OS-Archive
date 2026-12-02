@@ -2,6 +2,17 @@
   "id": "equestria-os",
   "name": "Equestria OS",
   "category": "linux-distribution",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "使用 ChatGPT 评估 HoofTTY 的合法性时偶然发现。",
+      "zh-TW": "使用 ChatGPT 評估 HoofTTY 的合法性時偶然發現。",
+      "en": "Discovered by chance while using ChatGPT to assess the legality of HoofTTY.",
+      "ja": "ChatGPT を使用して HoofTTY の合法性を検討していた際に、偶然発見しました。",
+      "es": "Fue descubierto por casualidad mientras se utilizaba ChatGPT para evaluar la legalidad de HoofTTY.",
+      "fr": "Découvert par hasard lors de l'utilisation de ChatGPT pour évaluer la légalité de HoofTTY.",
+      "de": "Zufällig entdeckt, als ChatGPT zur Beurteilung der Rechtmäßigkeit von HoofTTY verwendet wurde."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "An Arch Linux distribution with a customized KDE Plasma 6 desktop, graphical system utilities, and themes inspired by My Little Pony and Equestria Girls.",

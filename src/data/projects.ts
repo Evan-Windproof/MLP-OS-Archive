@@ -1,4 +1,5 @@
 import { z } from 'astro/zod';
+import { locales } from '../i18n';
 
 export const projectCategories = [
   'independent-os',
@@ -159,6 +160,10 @@ export const projectSchema = z.strictObject({
   references: z.array(webUrl).min(1),
   historicalNotes: text.optional(),
   localizedHistory: localizedText.optional(),
+  discoveryHistory: z.strictObject({
+    text: z.record(z.enum(locales), text),
+    links: z.array(webUrl).min(1).optional(),
+  }).optional(),
 }).refine((record) => Object.hasOwn(record.description, record.originalLanguage), {
   path: ['description'],
   message: 'Include a description under the originalLanguage tag.',

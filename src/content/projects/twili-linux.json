@@ -2,6 +2,17 @@
   "id": "twili-linux",
   "name": "Twili Linux",
   "category": "linux-distribution",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "在 Google 搜索“MLP主题操作系统”时发现。",
+      "zh-TW": "在 Google 搜尋「MLP主题操作系统」時發現。",
+      "en": "Discovered while searching Google for “MLP主题操作系统”.",
+      "ja": "Google で「MLP主题操作系统」と検索した際に発見しました。",
+      "es": "Fue descubierto al buscar «MLP主题操作系统» en Google.",
+      "fr": "Découvert lors d'une recherche Google avec les mots-clés « MLP主题操作系统 ».",
+      "de": "Bei einer Google-Suche nach „MLP主题操作系统“ entdeckt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "An experimental My Little Pony-themed distribution based on Linux From Scratch, documented in 2012.",

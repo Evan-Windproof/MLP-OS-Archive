@@ -41,6 +41,17 @@ The [project schema](../src/data/projects.ts) is the build-time contract. The ca
 
 Optional fields include `aliases`, `developer`, `baseSystem`, `kernel`, `developmentYear`, `lastUpdated`, `sourceCodeUrl`, `officialWebsite`, `downloadUrl`, `documentation`, `license`, `screenshots`, and `historicalNotes`. See the [historical archive guide](HISTORICAL_ARCHIVE_GUIDE.md) for releases, events, date precision, screenshot provenance, download availability, and checksum rules. Omit undocumented details. For partial dates, record only the supported precision.
 
+### Discovery history
+
+Add the optional `discoveryHistory` field when the archive maintainer can describe
+how the project was found. Supply the account in `discoveryHistory.text` for all
+seven locales: `en`, `zh-CN`, `zh-TW`, `ja`, `es`, `fr`, and `de`.
+Preserve the original search terms and identify search engines or AI assistance
+when used. Add relevant HTTP(S) URLs under the optional `discoveryHistory.links`
+array. Reuse existing reference URLs where possible. These links describe the
+investigation and leave the project's verification evidence and status in their
+existing fields. Omit the whole field when no reliable account is available.
+
 Example (illustrative only):
 
 ```json

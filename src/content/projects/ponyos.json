@@ -2,6 +2,17 @@
   "id": "ponyos",
   "name": "PonyOS",
   "category": "independent-os",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "在 Google 搜索“最奇葩的操作系统”时，PonyOS 出现在搜索结果中。",
+      "zh-TW": "在 Google 搜尋「最奇葩的操作系统」時，PonyOS 出現在搜尋結果中。",
+      "en": "Discovered in Google search results while searching for “最奇葩的操作系统”.",
+      "ja": "Google で「最奇葩的操作系统」と検索した際、検索結果に表示されたことで発見しました。",
+      "es": "Fue descubierto entre los resultados de Google al buscar «最奇葩的操作系统».",
+      "fr": "Découvert dans les résultats de Google lors d'une recherche avec les mots-clés « 最奇葩的操作系统 ».",
+      "de": "Bei einer Google-Suche nach „最奇葩的操作系统“ wurde PonyOS in den Suchergebnissen entdeckt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "PonyOS is a standalone Unix-like hobby operating system by K. Lange (klange), made as a pony-themed April Fools’ variant of ToaruOS. It inherits ToaruOS’s user space and its own from-scratch kernel. PonyOS uses no Linux kernel.",

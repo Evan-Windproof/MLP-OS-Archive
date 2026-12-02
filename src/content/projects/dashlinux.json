@@ -5,6 +5,23 @@
     "Dash Linux"
   ],
   "category": "linux-distribution",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "这是一次特别具有纪念意义的发现。在 Reddit 的老社区 r/mylittlelinux 中翻阅历史帖子时，发现了一个 Google+ 链接。通过互联网档案馆查阅该链接的历史存档，确认了 DashLinux 的存在。随后又在 Bronies.de 上找到了当年开发者发布的原始讨论帖。",
+      "zh-TW": "這是一次特別具有紀念意義的發現。在 Reddit 的老社群 r/mylittlelinux 中翻閱歷史貼文時，發現了一個 Google+ 連結。透過網際網路檔案館查閱該連結的歷史存檔，確認了 DashLinux 的存在。隨後又在 Bronies.de 上找到了當年開發者發布的原始討論串。",
+      "en": "This discovery holds particular significance. While browsing old posts in the long-established Reddit community r/mylittlelinux, the archive maintainer found a Google+ link. Historical snapshots of the link in the Internet Archive confirmed the existence of DashLinux. Further investigation uncovered the original developer's discussion thread on Bronies.de.",
+      "ja": "この発見には特別な意味があります。Reddit の歴史あるコミュニティ r/mylittlelinux の過去の投稿を調べていた際、Google+ へのリンクを発見しました。Internet Archive に保存された過去のページを確認することで、DashLinux の存在を確認しました。その後、Bronies.de で当時の開発者によるオリジナルのスレッドも発見しました。",
+      "es": "Este descubrimiento tiene un significado especial. Al revisar antiguas publicaciones de la veterana comunidad de Reddit r/mylittlelinux, se encontró un enlace a Google+. Las copias históricas de dicho enlace conservadas en Internet Archive permitieron confirmar la existencia de DashLinux. Posteriormente, se encontró en Bronies.de el hilo original publicado por su desarrollador.",
+      "fr": "Cette découverte revêt une importance particulière. En consultant d'anciennes publications de la communauté Reddit r/mylittlelinux, un lien vers Google+ a été retrouvé. La consultation des versions historiques de cette page conservées par Internet Archive a permis de confirmer l'existence de DashLinux. Des recherches supplémentaires ont ensuite permis de retrouver sur Bronies.de le fil de discussion original publié par son développeur à l'époque.",
+      "de": "Diese Entdeckung hat eine besondere Bedeutung. Beim Durchsuchen alter Beiträge in der traditionsreichen Reddit-Community r/mylittlelinux wurde ein Link zu Google+ gefunden. Durch die Überprüfung historischer Archivaufnahmen dieses Links im Internet Archive konnte die Existenz von DashLinux bestätigt werden. Bei weiteren Nachforschungen wurde auf Bronies.de der ursprüngliche Diskussionsbeitrag des damaligen Entwicklers gefunden."
+    },
+    "links": [
+      "https://www.reddit.com/r/mylittlelinux/comments/2b81g7/dashlinux_a_debian_based_linux_distro_with_pony/",
+      "https://web.archive.org/web/*/https://plus.google.com/101708893667023062745",
+      "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
+      "https://www.bronies.de/showthread.php?tid=18013&highlight=DashLinux"
+    ]
+  },
   "originalLanguage": "en",
   "description": {
     "en": "A verified historical My Little Pony Linux distribution documented in 2014–2015. Later official project records identify Debian as its base and describe E17 integration; an earlier April 19, 2014 Bronies.de introduction for a DashLinux 1.4 build instead says it continued an earlier Arch Linux project, used components from Debian, Ubuntu, Mint and SteamOS, and ran Cinnamon. The relationship between these 1.4 records is unresolved. The archive has not recovered an original ISO.",

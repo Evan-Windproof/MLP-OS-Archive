@@ -2,6 +2,17 @@
   "id": "hooftty",
   "name": "HoofTTY",
   "category": "independent-os",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "本项目也是由 MLP OS Archive 的创建者本人开发的。",
+      "zh-TW": "本專案也是由 MLP OS Archive 的建立者本人開發的。",
+      "en": "This project was also developed by the creator of MLP OS Archive.",
+      "ja": "このプロジェクトも MLP OS Archive の設立者本人によって開発されました。",
+      "es": "Este proyecto también fue desarrollado por el propio creador de MLP OS Archive.",
+      "fr": "Ce projet a également été développé par le créateur de MLP OS Archive lui-même.",
+      "de": "Dieses Projekt wurde ebenfalls vom Gründer des MLP OS Archive selbst entwickelt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "A My Little Pony-inspired experimental x86-64 hobby operating system with a text-first shell, built on the Kernseed OS Phase 7 kernel foundation.",

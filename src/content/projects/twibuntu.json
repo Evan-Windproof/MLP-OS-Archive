@@ -5,6 +5,17 @@
     "Twibuntu (MLP Linux)"
   ],
   "category": "linux-distribution",
+  "discoveryHistory": {
+    "text": {
+      "zh-CN": "在 MLP Forums 中发现了由 PonyDows 同一位作者开发的这个项目。",
+      "zh-TW": "在 MLP Forums 中發現了由 PonyDows 同一位作者開發的這個專案。",
+      "en": "Discovered on MLP Forums as another project by the creator of PonyDows.",
+      "ja": "MLP Forums で PonyDows と同じ開発者による別のプロジェクトとして発見しました。",
+      "es": "Fue descubierto en MLP Forums como otro proyecto del mismo autor de PonyDows.",
+      "fr": "Découvert sur MLP Forums comme un autre projet du créateur de PonyDows.",
+      "de": "In den MLP Forums als weiteres Projekt desselben Entwicklers von PonyDows entdeckt."
+    }
+  },
   "originalLanguage": "en",
   "description": {
     "en": "A complete 64-bit Ubuntu 14.04-based Linux distribution with a My Little Pony theme, announced by Brony Lounge in 2016 as a Pre-Alpha release.",
