@@ -16,7 +16,7 @@ Reviewed on 2026-11-26. A lead on this page is not a catalog record.
 
 ## Gaps in published records
 
-- **DashLinux:** The [Reddit review link](https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/) and archived user report establish a partially verified record. The NCBronies review, the ISO holder’s original Reddit permalink, the base distribution and an original image remain unrecovered.
+- **DashLinux:** The [Reddit review link](https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/) and archived official records establish the historical project. A surviving [1.4 AMD64 ISO](https://archive.org/details/dashlinux-1.4-amd64) was recovered and booted in QEMU/KVM on 2026-12-14. Open questions: the NCBronies review, the ISO holder’s original Reddit permalink, exact base distribution/version, original checksum, build lineage and disk installation.
 
 - **Equestria OS:** The project site and package repository corroborate the Arch
   base. An older May download page survives separately from the November file
@@ -60,5 +60,4 @@ Reviewed on 2026-11-26. A lead on this page is not a catalog record.
   are catalog additions. Original publication dates, downloads, and permission
   to embed the previews remain unverified.
 
-No ISO or ZIP was mirrored or executed during this research. No independently
-measured file size or SHA-256 digest was recorded.
+The original November research did not mirror or execute an ISO or ZIP. The December 14 DashLinux recovery is documented above. No independently measured file size or SHA-256 digest has been recorded.
