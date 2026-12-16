@@ -11,6 +11,7 @@ export type ProjectCategory = (typeof projectCategories)[number];
 
 const developmentStatuses = [
   'active', 'maintenance', 'periodic', 'discontinued', 'archived', 'experimental', 'unknown',
+  'unknown-likely-abandoned',
 ] as const;
 
 const verificationStatuses = [
@@ -120,7 +121,7 @@ export const projectSchema = z.strictObject({
   maintenance: maintenance.optional(),
   developmentStatus: z.enum(developmentStatuses),
   verificationStatus: z.enum(verificationStatuses),
-  recordCompleteness: z.enum(['documented', 'incomplete', 'unknown']).optional(),
+  recordCompleteness: z.enum(['documented', 'fairly-complete', 'incomplete', 'unknown']).optional(),
   evidenceProvenance: z.enum([
     'first-party', 'independent-third-party', 'archived-historical', 'community', 'mixed', 'unknown',
   ]).optional(),
