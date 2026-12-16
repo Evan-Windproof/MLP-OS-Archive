@@ -104,6 +104,8 @@
   "developmentHistory": "Entwicklungsgeschichte",
   "projectScreenshots": "Screenshot-Nachweise",
   "screenshotGallery": "Screenshot-Galerie",
+  "screenshotSystem": "System-Screenshots",
+  "screenshotHistorical": "Screenshots historischer Quellen",
   "screenshotReferences": "Quellen ohne eingebettetes Bild",
   "screenshot-image-unverified": "Diese historische Bild-URL konnte nicht verifiziert werden. Siehe die Quellseite.",
   "screenshot-page-only": "Dieser Link öffnet die Quellseite. Eine direkte Bild-URL konnte nicht verifiziert werden.",

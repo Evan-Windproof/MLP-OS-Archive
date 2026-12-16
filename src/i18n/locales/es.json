@@ -104,6 +104,8 @@
   "developmentHistory": "Historial de desarrollo",
   "projectScreenshots": "Registros de capturas de pantalla",
   "screenshotGallery": "Galería de capturas de pantalla",
+  "screenshotSystem": "Capturas del sistema",
+  "screenshotHistorical": "Capturas de fuentes históricas",
   "screenshotReferences": "Referencias sin imagen incrustada",
   "screenshot-image-unverified": "No se pudo verificar esta URL histórica. Consulta la página de origen.",
   "screenshot-page-only": "El enlace abre la página de origen. No se pudo verificar una URL directa de la imagen.",

@@ -13,6 +13,12 @@ const t = translate(locale);
 const screenshots = project.screenshots ?? [];
 const images = screenshots.filter((item) => item.embed);
 const references = screenshots.filter((item) => !item.embed);
+const hasGroups = images.some((item) => item.group);
+const groups = [
+  { title: 'screenshotSystem' as const, items: images.filter((item) => item.group === 'system') },
+  { title: 'screenshotHistorical' as const, items: images.filter((item) => item.group === 'historical') },
+  { title: 'screenshotGallery' as const, items: images.filter((item) => !item.group) },
+].filter(({ items }) => items.length > 0);
 const { originalLanguage } = project;
 ---
 
@@ -21,9 +27,18 @@ const { originalLanguage } = project;
     <h2 id="screenshot-records-title">{t(images.length ? 'screenshotGallery' : 'projectScreenshots')}</h2>
     {images.length > 0 && (
       <>
-        <ul class="screenshot-grid" role="list">
-          {images.map((item) => <ScreenshotRecord {item} {locale} {originalLanguage} />)}
-        </ul>
+        {hasGroups ? groups.map(({ title, items }) => (
+          <div class="screenshot-group">
+            <h3>{t(title)}</h3>
+            <ul class="screenshot-grid" role="list">
+              {items.map((item) => <ScreenshotRecord {item} {locale} {originalLanguage} />)}
+            </ul>
+          </div>
+        )) : (
+          <ul class="screenshot-grid" role="list">
+            {images.map((item) => <ScreenshotRecord {item} {locale} {originalLanguage} />)}
+          </ul>
+        )}
         <dialog class="screenshot-lightbox" aria-label={t('screenshotGallery')}>
           <form method="dialog">
             <button autofocus>{t('screenshotClose')}</button>
@@ -117,3 +132,7 @@ const { originalLanguage } = project;
     dialog.addEventListener('close', () => opener?.focus());
   }
 </script>
+
+<style>
+  .screenshot-group + .screenshot-group { margin-top: 2rem; }
+</style>

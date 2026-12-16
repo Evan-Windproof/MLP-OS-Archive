@@ -104,6 +104,8 @@
   "developmentHistory": "Development history",
   "projectScreenshots": "Screenshot records",
   "screenshotGallery": "Screenshot gallery",
+  "screenshotSystem": "System screenshots",
+  "screenshotHistorical": "Historical research screenshots",
   "screenshotReferences": "References without an embedded image",
   "screenshot-image-unverified": "This historical image URL could not be verified. See the source page.",
   "screenshot-page-only": "This link opens the source page. A direct image URL could not be verified.",

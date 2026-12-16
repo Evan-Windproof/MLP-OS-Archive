@@ -20,7 +20,8 @@
       "https://web.archive.org/web/*/https://plus.google.com/101708893667023062745",
       "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
       "https://www.bronies.de/showthread.php?tid=18013&highlight=DashLinux",
-      "https://archive.org/details/dashlinux-1.4-amd64"
+      "https://archive.org/details/dashlinux-1.4-amd64",
+      "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/"
     ]
   },
   "originalLanguage": "en",
@@ -72,7 +73,8 @@
         "width": 1603,
         "height": 1138
       },
-      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/"
+      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
+      "group": "historical"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-review-thumbnail.webp",
@@ -90,24 +92,28 @@
         "width": 945,
         "height": 222
       },
-      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/"
+      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
+      "group": "historical"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-iso-user-report.webp",
       "credit": "Reddit · Prince_Polaris",
       "captions": {
-        "en": "Historical webpage capture of Prince_Polaris’s ISO and desktop report. The Reddit permalink has not been recovered.",
-        "zh-CN": "Prince_Polaris 关于 ISO 和桌面体验的历史网页截图，Reddit 帖子永久链接尚未取得。",
-        "zh-TW": "Prince_Polaris 關於 ISO 與桌面體驗的歷史網頁截圖，Reddit 貼文永久連結尚未取得。",
-        "ja": "Prince_Polaris による ISO とデスクトップの体験談を記録した歴史的なウェブページの画像。Reddit の恒久リンクは未確認です。",
-        "es": "Captura histórica del relato de Prince_Polaris sobre la ISO y el escritorio. El enlace permanente de Reddit aún no se ha recuperado.",
-        "fr": "Capture historique du témoignage de Prince_Polaris sur l’ISO et le bureau. Le lien permanent Reddit reste introuvable."
+        "en": "Historical webpage capture of Prince_Polaris’s ISO and desktop report.",
+        "zh-CN": "Prince_Polaris 关于 ISO 和桌面体验的历史网页截图。",
+        "zh-TW": "Prince_Polaris 關於 ISO 與桌面體驗的歷史網頁截圖。",
+        "ja": "Prince_Polaris による ISO とデスクトップの体験談を記録した歴史的なウェブページの画像。",
+        "es": "Captura histórica del relato de Prince_Polaris sobre la ISO y el escritorio.",
+        "fr": "Capture historique du témoignage de Prince_Polaris sur l’ISO et le bureau.",
+        "de": "Historische Webseitenaufnahme von Prince_Polaris’ Bericht über das ISO-Abbild und den Desktop."
       },
       "embed": true,
       "imageSize": {
         "width": 1018,
         "height": 1040
-      }
+      },
+      "group": "historical",
+      "sourceUrl": "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-bronies-1-4.webp",
@@ -127,7 +133,8 @@
         "height": 728
       },
       "sourceUrl": "https://www.bronies.de/showthread.php?tid=18013&highlight=DashLinux",
-      "description": "Historical capture of the first post; the screenshot is a partial view of the thread, not the complete 13-page discussion."
+      "description": "Historical capture of the first post; the screenshot is a partial view of the thread, not the complete 13-page discussion.",
+      "group": "historical"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-1-4-amd64-qemu.webp",
@@ -149,7 +156,8 @@
       "capturedAt": {
         "precision": "day",
         "value": "2026-12-14"
-      }
+      },
+      "group": "system"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-boot-menu.webp",
@@ -167,7 +175,8 @@
       "imageSize": {
         "width": 640,
         "height": 534
-      }
+      },
+      "group": "system"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-terminal.webp",
@@ -185,7 +194,8 @@
       "imageSize": {
         "width": 1241,
         "height": 1042
-      }
+      },
+      "group": "system"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-application-shortcuts.webp",
@@ -203,7 +213,8 @@
       "imageSize": {
         "width": 1702,
         "height": 997
-      }
+      },
+      "group": "system"
     },
     {
       "url": "/screenshots/dashlinux/dashlinux-firefox.webp",
@@ -221,7 +232,8 @@
       "imageSize": {
         "width": 1920,
         "height": 1151
-      }
+      },
+      "group": "system"
     }
   ],
   "releases": [
@@ -322,7 +334,8 @@
         "https://web.archive.org/web/20190317184226/https://plus.google.com/101708893667023062745",
         "https://web.archive.org/web/20141104174611/http://repo.dashlinux.org/",
         "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
-        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
+        "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/"
       ],
       "date": {
         "precision": "day",
@@ -1141,7 +1154,8 @@
         "value": "2019"
       },
       "references": [
-        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
+        "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/"
       ],
       "translations": {
         "ja": {
@@ -1256,7 +1270,8 @@
       },
       "references": [
         "https://www.reddit.com/r/mylittlelinux/comments/2ltmvt/review_dashlinux_14/",
-        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp"
+        "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
+        "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/"
       ],
       "translations": {
         "ja": {
@@ -1392,7 +1407,8 @@
     "https://web.archive.org/web/20190322/http://repo.dashlinux.org/",
     "https://www.bronies.de/showthread.php?tid=18013&highlight=DashLinux",
     "https://archive.org/details/dashlinux-1.4-amd64",
-    "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-1-4-amd64-qemu.webp"
+    "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-1-4-amd64-qemu.webp",
+    "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/"
   ],
   "evidence": [
     {
@@ -1407,7 +1423,7 @@
     {
       "kind": "recollection",
       "url": "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-iso-user-report.webp",
-      "note": "Prince_Polaris’s first-person Reddit account survives as an archived webpage capture. The original permalink is unknown."
+      "note": "Prince_Polaris’s first-person Reddit account survives as an archived webpage capture. The original Reddit permalink has since been supplied by the archive maintainer."
     },
     {
       "kind": "community",
@@ -1505,6 +1521,11 @@
       "kind": "independent",
       "url": "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-1-4-amd64-qemu.webp",
       "note": "Archive maintainer's QEMU desktop capture of the recovered DashLinux 1.4 AMD64 ISO; confirms a Cinnamon live desktop and software rendering warning, not disk installation."
+    },
+    {
+      "kind": "community",
+      "url": "https://www.reddit.com/r/mylittlelinux/comments/cz9ymv/any_of_yall_know_what_happened_to_dash_linux/",
+      "note": "Original Reddit thread identified by the archive maintainer; see the preserved capture for the ISO holder’s account."
     }
   ],
   "baseSystem": "Debian (E17); Cinnamon ISO: unconfirmed",

@@ -104,6 +104,8 @@
   "developmentHistory": "开发历史",
   "projectScreenshots": "截图资料",
   "screenshotGallery": "截图图库",
+  "screenshotSystem": "系统截图",
+  "screenshotHistorical": "历史资料截图",
   "screenshotReferences": "未嵌入的截图资料",
   "screenshot-image-unverified": "这个历史图片地址未能验证，请查看来源页面。",
   "screenshot-page-only": "此链接指向来源页面，直图地址尚未核实。",

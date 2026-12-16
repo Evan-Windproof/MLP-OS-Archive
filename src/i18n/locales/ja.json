@@ -104,6 +104,8 @@
   "developmentHistory": "開発の歴史",
   "projectScreenshots": "スクリーンショット資料",
   "screenshotGallery": "スクリーンショットギャラリー",
+  "screenshotSystem": "システムのスクリーンショット",
+  "screenshotHistorical": "歴史資料のスクリーンショット",
   "screenshotReferences": "画像を埋め込んでいない資料",
   "screenshot-image-unverified": "当時の画像URLを確認できませんでした。出典ページをご参照ください。",
   "screenshot-page-only": "リンク先は出典ページです。画像の直接URLは未確認です。",

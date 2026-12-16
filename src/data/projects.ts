@@ -140,6 +140,7 @@ export const projectSchema = z.strictObject({
   screenshots: z.array(z.strictObject({
     url: z.union([webUrl, z.string().regex(/^\/screenshots\/(?:[a-z0-9-]+\/)*[a-z0-9-]+\.webp$/)]),
     credit: text,
+    group: z.enum(['system', 'historical']).optional(),
     license: text.optional(),
     alt: text.optional(),
     captions: localizedText.optional(),
