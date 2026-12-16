@@ -136,7 +136,7 @@ const projectLinks = [
     <h2>{t('projectReleases')}</h2>
     {project.releases?.length ? (
       <ul class="archive-items">
-        {project.releases.map((release) => {
+        {[...project.releases].sort((a, b) => Number(Boolean(b.vmBootVerified)) - Number(Boolean(a.vmBootVerified))).map((release) => {
           const note = release.notes && archiveSourceText(release.notes, locale, project.originalLanguage);
           return (
             <li class:list={{ 'verified-release': release.vmBootVerified }}>
