@@ -98,7 +98,7 @@ const projectLinks = [
       <p>{t('discoveryHistoryAttribution')}</p>
       <p>{project.discoveryHistory.text[locale]}</p>
       {project.discoveryHistory.acknowledgment?.[locale] && (
-        <p><strong>{project.discoveryHistory.acknowledgment[locale]}</strong></p>
+        <p class="discovery-acknowledgment"><strong>{project.discoveryHistory.acknowledgment[locale]}</strong></p>
       )}
       {project.discoveryHistory.links && (
         <>
@@ -184,3 +184,9 @@ const projectLinks = [
     {remainingReferences.length > 0 && <SourceLinks {locale} urls={remainingReferences} />}
   </section>
 </div>
+
+<style>
+  .discovery-acknowledgment + h3 {
+    margin-top: 1.5rem;
+  }
+</style>
