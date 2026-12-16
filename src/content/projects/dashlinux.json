@@ -128,6 +128,24 @@
       },
       "sourceUrl": "https://www.bronies.de/showthread.php?tid=18013&highlight=DashLinux",
       "description": "Historical capture of the first post; the screenshot is a partial view of the thread, not the complete 13-page discussion."
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-1-4-amd64-qemu.webp",
+      "credit": "MLP OS Archive",
+      "captions": {
+        "en": "DashLinux 1.4 AMD64 running in QEMU.",
+        "zh-CN": "DashLinux 1.4 AMD64 在 QEMU 中运行。",
+        "zh-TW": "DashLinux 1.4 AMD64 在 QEMU 中執行。",
+        "ja": "QEMU 上で動作する DashLinux 1.4 AMD64。",
+        "es": "DashLinux 1.4 AMD64 ejecutándose en QEMU.",
+        "fr": "DashLinux 1.4 AMD64 en cours d’exécution dans QEMU.",
+        "de": "DashLinux 1.4 AMD64 läuft in QEMU."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 1920,
+        "height": 1178
+      }
     }
   ],
   "releases": [
