@@ -129,6 +129,7 @@
   "releaseSize": "Dateigröße",
   "originalDownload": "Download beim Herausgeber",
   "archivedDownload": "Archivierter Download",
+  "releaseVmBootVerified": "Archiviertes ISO verfügbar · Erfolgreich in QEMU gestartet",
   "event-project-created": "Projektstart",
   "event-first-release": "Erste Veröffentlichung",
   "event-major-release": "Hauptversion",

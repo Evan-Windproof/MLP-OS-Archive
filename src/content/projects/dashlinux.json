@@ -372,7 +372,8 @@
       "references": [
         "https://archive.org/details/dashlinux-1.4-amd64",
         "https://mlpos.evanwindproof.top/screenshots/dashlinux/dashlinux-1-4-amd64-qemu.webp"
-      ]
+      ],
+      "vmBootVerified": true
     }
   ],
   "events": [

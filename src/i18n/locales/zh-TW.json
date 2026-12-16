@@ -129,6 +129,7 @@
   "releaseSize": "檔案大小",
   "originalDownload": "發布者提供的下載",
   "archivedDownload": "封存下載",
+  "releaseVmBootVerified": "可下載的存檔映像檔 · 已在 QEMU 中成功開機",
   "event-project-created": "專案建立",
   "event-first-release": "首次發布",
   "event-major-release": "主要版本發布",

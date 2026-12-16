@@ -139,7 +139,8 @@ const projectLinks = [
         {project.releases.map((release) => {
           const note = release.notes && archiveSourceText(release.notes, locale, project.originalLanguage);
           return (
-            <li>
+            <li class:list={{ 'verified-release': release.vmBootVerified }}>
+              {release.vmBootVerified && <p class="verified-release-label"><span aria-hidden="true">✓</span> {t('releaseVmBootVerified')}</p>}
               <h3>{release.version}</h3>
               <p>
                 {release.date ? <time datetime={release.date.value}>{formatArchiveDate(release.date, locale)}</time> : t('timelineUndated')}
@@ -188,5 +189,21 @@ const projectLinks = [
 <style>
   .discovery-acknowledgment + h3 {
     margin-top: 1.5rem;
+  }
+  .archive-items > li.verified-release {
+    margin-block: 1.15rem;
+    padding: 1.2rem;
+    border: 1px solid #4f9876;
+    border-inline-start-width: 4px;
+    border-radius: var(--radius);
+    background: var(--mint);
+  }
+  .verified-release .verified-release-label {
+    margin: 0 0 .65rem;
+    color: var(--color-mint);
+    font-weight: 750;
+  }
+  .verified-release a {
+    color: var(--color-mint);
   }
 </style>

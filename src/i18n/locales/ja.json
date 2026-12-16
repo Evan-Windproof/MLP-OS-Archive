@@ -129,6 +129,7 @@
   "releaseSize": "ファイルサイズ",
   "originalDownload": "公開元からダウンロード",
   "archivedDownload": "アーカイブからダウンロード",
+  "releaseVmBootVerified": "ダウンロード可能な保存 ISO · QEMU で起動確認済み",
   "event-project-created": "プロジェクト開始",
   "event-first-release": "初回リリース",
   "event-major-release": "主要リリース",

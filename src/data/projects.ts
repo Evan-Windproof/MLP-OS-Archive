@@ -47,6 +47,7 @@ const release = z.strictObject({
   type: z.enum(['stable', 'pre-release', 'unknown']),
   originalDownloadUrl: webUrl.optional(),
   archivedDownloadUrl: webUrl.optional(),
+  vmBootVerified: z.literal(true).optional(),
   fileName: text.optional(),
   fileSizeBytes: z.number().int().positive().optional(),
   sha256: z.string().regex(/^[a-fA-F0-9]{64}$/).optional(),
