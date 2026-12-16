@@ -165,6 +165,7 @@ export const projectSchema = z.strictObject({
   localizedHistory: localizedText.optional(),
   discoveryHistory: z.strictObject({
     text: z.record(z.enum(locales), text),
+    acknowledgment: z.record(z.enum(locales), text).optional(),
     links: z.array(webUrl).min(1).optional(),
   }).optional(),
 }).refine((record) => Object.hasOwn(record.description, record.originalLanguage), {

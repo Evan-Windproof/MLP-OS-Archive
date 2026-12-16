@@ -97,6 +97,9 @@ const projectLinks = [
       <h2 id="discovery-history-title">{t('discoveryHistoryTitle')}</h2>
       <p>{t('discoveryHistoryAttribution')}</p>
       <p>{project.discoveryHistory.text[locale]}</p>
+      {project.discoveryHistory.acknowledgment?.[locale] && (
+        <p><strong>{project.discoveryHistory.acknowledgment[locale]}</strong></p>
+      )}
       {project.discoveryHistory.links && (
         <>
           <h3>{t('discoveryHistoryLinks')}</h3>
