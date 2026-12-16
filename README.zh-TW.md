@@ -80,7 +80,7 @@ shikhin 於 2023 年 3 月 31 日在 OSDev 宣布 PonyDOS。核心以相容 8028
 
 **1. [DashLinux](https://mlpos.evanwindproof.top/zh-TW/catalog/dashlinux/)**
 
-一款已查證的歷史 Debian 系《彩虹小馬》Linux 發行版，以輕量與速度為目標。官方資料記錄了 E17、小馬主題 GRUB、ponysay、x86/i386 與 AMD64 開發路線，以及 2014 年 6 月 11 日的 1.4 發布公告。一份留存的 [1.4 AMD64 ISO](https://archive.org/details/dashlinux-1.4-amd64) 已找回，並於 2026 年 12 月 14 日在 QEMU/KVM 中成功進入 Cinnamon 桌面。確切建置來源及原始校驗值尚未查證。
+一款已查證的歷史《彩虹小馬》Linux 發行版，以輕量與速度為目標；官方資料將其 E17 開發路線描述為 Debian 系。官方資料記錄了 E17、小馬主題 GRUB、ponysay、x86/i386 與 AMD64 開發路線，以及 2014 年 6 月 11 日的 1.4 發布公告。一份留存的 [1.4 AMD64 ISO](https://archive.org/details/dashlinux-1.4-amd64) 已找回，並於 2026 年 12 月 14 日在 QEMU/KVM 中成功進入 Cinnamon 桌面。確切建置來源及原始校驗值尚未查證。 官方資料將 E17 開發路線描述為 Debian 系；已找回的 Cinnamon 映像檔確切基礎發行版仍待確認。留存 ISO 由 Prince_Polaris 保存並分享。
 
 **2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 

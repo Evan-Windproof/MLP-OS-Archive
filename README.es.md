@@ -80,7 +80,7 @@ La verificación del archivo evalúa las pruebas sobre la identidad y el histori
 
 **1. [DashLinux](https://mlpos.evanwindproof.top/es/catalog/dashlinux/)**
 
-Distribución histórica verificada de My Little Pony basada en Debian y orientada a la ligereza y la velocidad. Las fuentes oficiales documentan E17, GRUB temático, ponysay, líneas de desarrollo x86/i386 y AMD64, y el anuncio de la versión 1.4 del 11 de junio de 2014. Se recuperó una [ISO 1.4 AMD64](https://archive.org/details/dashlinux-1.4-amd64) conservada y se inició hasta el escritorio Cinnamon en QEMU/KVM el 14 de diciembre de 2026. Su procedencia exacta y suma de comprobación original siguen sin verificarse.
+Distribución histórica verificada de My Little Pony orientada a la ligereza y la velocidad; los registros oficiales identifican Debian para la línea E17. Las fuentes oficiales documentan E17, GRUB temático, ponysay, líneas de desarrollo x86/i386 y AMD64, y el anuncio de la versión 1.4 del 11 de junio de 2014. Se recuperó una [ISO 1.4 AMD64](https://archive.org/details/dashlinux-1.4-amd64) conservada y se inició hasta el escritorio Cinnamon en QEMU/KVM el 14 de diciembre de 2026. Su procedencia exacta y suma de comprobación original siguen sin verificarse. Los documentos oficiales identifican Debian como base de la línea E17; la base exacta de la imagen Cinnamon recuperada no está confirmada. Prince_Polaris conservó y compartió la ISO.
 
 **2. [Derpy GNU/Linux](https://mlpos.evanwindproof.top/catalog/derpy-gnu-linux/)**
 

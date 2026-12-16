@@ -74,6 +74,7 @@ const projectLinks = [
         <dt>{t('testingStatusLabel')}</dt><dd>{t(`testing-${project.testingStatus ?? 'unknown'}`)}</dd>
       </dl>
       {testingNote && <p lang={testingLanguage}>{testingNote}</p>}
+      {project.testingCommand && <pre style="overflow-x: auto; white-space: pre; max-width: 100%;"><code>{project.testingCommand}</code></pre>}
       {affiliation && <p>{affiliation}</p>}
       {sameCreatorProjects.length > 0 && (
         <div>
