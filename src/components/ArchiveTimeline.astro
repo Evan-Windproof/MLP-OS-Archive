@@ -20,9 +20,14 @@ const groups = [
 ] as const;
 ---
 
-{groups.map(({ title, events }) => (
-  <section class="timeline-group" aria-labelledby={title}>
-    <Heading id={title}>{t(title)}</Heading>
+{groups.map(({ title, events }) => {
+  const collapsible = Boolean(projectId && title === 'timelineDated' && events.length);
+  const Group = collapsible ? 'details' : 'section';
+  return (
+  <Group class:list={['timeline-group', { 'timeline-collapsible': collapsible }]} aria-labelledby={title}>
+    {collapsible
+      ? <summary id={title}>{t(title)}</summary>
+      : <Heading id={title}>{t(title)}</Heading>}
     {events.length ? (
       <ol class="archive-timeline">
         {events.map((event) => {
@@ -48,5 +53,18 @@ const groups = [
         })}
       </ol>
     ) : <p>{t('timelineEmpty')}</p>}
-  </section>
-))}
+  </Group>
+  );
+})}
+
+<style>
+  .timeline-collapsible > summary {
+    cursor: pointer;
+    font-size: 1.22rem;
+    font-weight: 700;
+    letter-spacing: -.025em;
+  }
+  .timeline-collapsible:not([open]) > summary {
+    margin-bottom: 0;
+  }
+</style>
