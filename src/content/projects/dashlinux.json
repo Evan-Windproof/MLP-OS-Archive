@@ -150,6 +150,78 @@
         "precision": "day",
         "value": "2026-12-14"
       }
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-boot-menu.webp",
+      "credit": "MLP OS Archive",
+      "captions": {
+        "en": "DashLinux 1.4 boot menu in QEMU.",
+        "zh-CN": "DashLinux 1.4 在 QEMU 中的启动菜单。",
+        "zh-TW": "DashLinux 1.4 在 QEMU 中的開機選單。",
+        "ja": "QEMU 上の DashLinux 1.4 の起動メニュー。",
+        "es": "Menú de arranque de DashLinux 1.4 en QEMU.",
+        "fr": "Menu de démarrage de DashLinux 1.4 dans QEMU.",
+        "de": "Startmenü von DashLinux 1.4 in QEMU."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 640,
+        "height": 534
+      }
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-terminal.webp",
+      "credit": "MLP OS Archive",
+      "captions": {
+        "en": "Themed terminal in DashLinux.",
+        "zh-CN": "DashLinux 的主题终端。",
+        "zh-TW": "DashLinux 的主題終端機。",
+        "ja": "DashLinux のテーマ付き端末。",
+        "es": "Terminal personalizado de DashLinux.",
+        "fr": "Terminal personnalisé de DashLinux.",
+        "de": "Terminal mit eigenem Design in DashLinux."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 1241,
+        "height": 1042
+      }
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-application-shortcuts.webp",
+      "credit": "MLP OS Archive",
+      "captions": {
+        "en": "Application shortcuts in the DashLinux file manager.",
+        "zh-CN": "DashLinux 文件管理器中的应用快捷方式。",
+        "zh-TW": "DashLinux 檔案管理員中的應用程式捷徑。",
+        "ja": "DashLinux のファイルマネージャーに表示されたアプリのショートカット。",
+        "es": "Accesos directos a aplicaciones en el gestor de archivos de DashLinux.",
+        "fr": "Raccourcis d’applications dans le gestionnaire de fichiers de DashLinux.",
+        "de": "Anwendungsverknüpfungen im Dateimanager von DashLinux."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 1702,
+        "height": 997
+      }
+    },
+    {
+      "url": "/screenshots/dashlinux/dashlinux-firefox.webp",
+      "credit": "MLP OS Archive",
+      "captions": {
+        "en": "Firefox displaying the Google homepage in DashLinux.",
+        "zh-CN": "DashLinux 中的 Firefox 显示 Google 首页。",
+        "zh-TW": "DashLinux 中的 Firefox 顯示 Google 首頁。",
+        "ja": "DashLinux 上の Firefox に表示された Google のトップページ。",
+        "es": "Firefox muestra la página de inicio de Google en DashLinux.",
+        "fr": "Firefox affiche la page d’accueil de Google sous DashLinux.",
+        "de": "Firefox zeigt die Google-Startseite unter DashLinux."
+      },
+      "embed": true,
+      "imageSize": {
+        "width": 1920,
+        "height": 1151
+      }
     }
   ],
   "releases": [
